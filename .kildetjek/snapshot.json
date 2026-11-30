@@ -1,7 +1,8 @@
 {
  "http://www.vestjyskcamping.dk/": {
-  "status": 0,
-  "fejl": "ENOTFOUND"
+  "status": 200,
+  "hash": "225604aa1985",
+  "tider": []
  },
  "https://api.knaustabbert.de/api/dealer?country=DK": {
   "status": 200,
@@ -400,12 +401,13 @@
  },
  "https://oecc.dk/kontakt/": {
   "status": 200,
-  "hash": "c8e8f47a6fb1",
+  "hash": "e9455fb87f2f",
   "tider": [
    "Mandag / Tirsdag / Torsdag / Fredag: 10 -17",
    "Onsdag: Lukket",
    "Lørdag: 10 – 14",
-   "Søndag: 11 – 15"
+   "Søndag: 11 – 15",
+   "Juleferie: lørdag d. 12. december 2026 – vi åbner igen lørdag d. 2. januar 2027."
   ]
  },
  "https://oecc.dk/kontakt/lidt-om-oecc/": {
@@ -987,20 +989,18 @@
  },
  "https://www.campinggaarden-slagelse.dk/": {
   "status": 200,
-  "hash": "ec9617e0330e",
+  "hash": "f225ea271a0e",
   "tider": [
    "MA - TI: 09:00 - 17:00",
-   "TO - FR: 09:00 - 17:00",
-   "SØ: 10:00 - 16:00"
+   "TO - FR: 09:00 - 17:00"
   ]
  },
  "https://www.campinggaarden-slagelse.dk/campingvogne/opbevaring-af-vogne/": {
   "status": 200,
-  "hash": "5270b4ba2f87",
+  "hash": "e9b36b79858f",
   "tider": [
    "MA - TI: 09:00 - 17:00",
-   "TO - FR: 09:00 - 17:00",
-   "SØ: 10:00 - 16:00"
+   "TO - FR: 09:00 - 17:00"
   ],
   "ydelser": [
    "værksted",
@@ -1013,20 +1013,18 @@
  },
  "https://www.campinggaarden-slagelse.dk/info/firma-historie/": {
   "status": 200,
-  "hash": "ec9617e0330e",
+  "hash": "f225ea271a0e",
   "tider": [
    "MA - TI: 09:00 - 17:00",
-   "TO - FR: 09:00 - 17:00",
-   "SØ: 10:00 - 16:00"
+   "TO - FR: 09:00 - 17:00"
   ]
  },
  "https://www.campinggaarden-slagelse.dk/info/om-os/": {
   "status": 200,
-  "hash": "89c10b9e1bfc",
+  "hash": "262448731077",
   "tider": [
    "MA - TI: 09:00 - 17:00",
-   "TO - FR: 09:00 - 17:00",
-   "SØ: 10:00 - 16:00"
+   "TO - FR: 09:00 - 17:00"
   ],
   "maerker": [
    "Adria",
@@ -1035,11 +1033,10 @@
  },
  "https://www.campinggaarden-slagelse.dk/kontakt/": {
   "status": 200,
-  "hash": "213ca9f253a3",
+  "hash": "d0b9132ee47e",
   "tider": [
    "MA - TI: 09:00 - 17:00",
    "TO - FR: 09:00 - 17:00",
-   "SØ: 10:00 - 16:00",
    "MA - TI: 09:00 - 16:00",
    "TO: 09:00 - 16:00",
    "FR: 09:00 - 15:00",
@@ -1049,11 +1046,10 @@
  },
  "https://www.campinggaarden-slagelse.dk/vaerksted/dcu-test/": {
   "status": 200,
-  "hash": "5270b4ba2f87",
+  "hash": "e9b36b79858f",
   "tider": [
    "MA - TI: 09:00 - 17:00",
-   "TO - FR: 09:00 - 17:00",
-   "SØ: 10:00 - 16:00"
+   "TO - FR: 09:00 - 17:00"
   ],
   "ydelser": [
    "værksted",
@@ -1066,11 +1062,10 @@
  },
  "https://www.campinggaarden-slagelse.dk/vaerksted/forsikringsskade/": {
   "status": 200,
-  "hash": "5270b4ba2f87",
+  "hash": "e9b36b79858f",
   "tider": [
    "MA - TI: 09:00 - 17:00",
-   "TO - FR: 09:00 - 17:00",
-   "SØ: 10:00 - 16:00"
+   "TO - FR: 09:00 - 17:00"
   ],
   "ydelser": [
    "værksted",
@@ -1342,8 +1337,9 @@
  },
  "https://www.fredensborgcc.dk/": {
   "status": 200,
-  "hash": "ec462c56a87f",
+  "hash": "cad54ce5b14f",
   "tider": [
+   "G&aring;r p&aring; jule ferie fredag 11 dec. Kl. 17. Er tilbage mandag 11 Jan. Kl 10.",
    "MANDAG - TIRSDAG KL. 10 TIL KL. 17.",
    "ONSDAG LUKKET",
    "TORSDAG - FREDAG KL. 10 TIL KL. 17.",
@@ -1447,61 +1443,54 @@
  },
  "https://www.hbcc.dk/": {
   "status": 200,
-  "hash": "037df41e6e03",
+  "hash": "d4cb83d91cb0",
   "tider": [
    "Lør.–søn. 28.–29. nov. kl. 10–15 · Hverdage 30. nov.–4. dec. kl. 10–17 · Julelukket 5. dec.–4 januar kl. 10 ",
-   "10:00 - 17:00",
-   "10:00 - 15:00"
+   "10:00 - 17:00"
   ]
  },
  "https://www.hbcc.dk/autocampere/alle-autocampere/": {
   "status": 200,
-  "hash": "7ccb4569d179",
+  "hash": "c2069e9d209c",
   "tider": [
-   "10:00 - 17:00",
-   "10:00 - 15:00"
+   "10:00 - 17:00"
   ]
  },
  "https://www.hbcc.dk/campingvogne/adria/": {
   "status": 200,
-  "hash": "7ccb4569d179",
+  "hash": "c2069e9d209c",
   "tider": [
-   "10:00 - 17:00",
-   "10:00 - 15:00"
+   "10:00 - 17:00"
   ]
  },
  "https://www.hbcc.dk/campingvogne/brugte-campingvogne/": {
   "status": 200,
-  "hash": "7ccb4569d179",
+  "hash": "c2069e9d209c",
   "tider": [
-   "10:00 - 17:00",
-   "10:00 - 15:00"
+   "10:00 - 17:00"
   ]
  },
  "https://www.hbcc.dk/campingvogne/fendt/": {
   "status": 200,
-  "hash": "7ccb4569d179",
+  "hash": "c2069e9d209c",
   "tider": [
-   "10:00 - 17:00",
-   "10:00 - 15:00"
+   "10:00 - 17:00"
   ]
  },
  "https://www.hbcc.dk/om-os/kontakt/": {
   "status": 200,
-  "hash": "64073ff9c239",
+  "hash": "2e6f84fd1b20",
   "tider": [
    "Mandag - Fredag 10-17",
    "Weekend og helligdage 10-15",
-   "10:00 - 17:00",
-   "10:00 - 15:00"
+   "10:00 - 17:00"
   ]
  },
  "https://www.hbcc.dk/vaerksted/": {
   "status": 200,
-  "hash": "9abb546a13f2",
+  "hash": "de9f0f7e2ff9",
   "tider": [
-   "10:00 - 17:00",
-   "10:00 - 15:00"
+   "10:00 - 17:00"
   ],
   "ydelser": [
    "værksted",
@@ -1949,26 +1938,28 @@
  },
  "https://www.lunderskovcamping.dk/": {
   "status": 200,
-  "hash": "b247e0dd18e7",
+  "hash": "4550348f7d3a",
   "tider": [
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag LUKKET",
    "Søndag kl. 10.00 - 16.00",
-   "Lørdag lukket"
+   "Lørdag lukket",
+   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
   ]
  },
  "https://www.lunderskovcamping.dk/campingvogne/campingvogne-nye": {
   "status": 200,
-  "hash": "b4e3746b4d9a",
+  "hash": "9a7b696b8ef9",
   "tider": [
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00"
+   "Søndag kl. 10.00 - 16.00",
+   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
   ]
  },
  "https://www.lunderskovcamping.dk/information/kontakt": {
   "status": 200,
-  "hash": "e2f66e48dec9",
+  "hash": "b9a006e7d6d3",
   "tider": [
    "09:00 - 17:00",
    "10:00 - 16:00",
@@ -1977,7 +1968,8 @@
    "08:00 - 13:00",
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00"
+   "Søndag kl. 10.00 - 16.00",
+   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
   ],
   "ydelser": [
    "værksted",
@@ -1988,7 +1980,7 @@
  },
  "https://www.lunderskovcamping.dk/information/om-os": {
   "status": 200,
-  "hash": "3bb6f7a00774",
+  "hash": "86f77859b5e8",
   "tider": [
    "Hverdage kl. 9-17.",
    "L&oslash;rdage kl. 10-16.",
@@ -1997,16 +1989,18 @@
    "11. december 2026 kl. 12.00 til 4. januar 2027 kl. 9.00",
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00"
+   "Søndag kl. 10.00 - 16.00",
+   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
   ]
  },
  "https://www.lunderskovcamping.dk/information/vinteropbevaring": {
   "status": 200,
-  "hash": "fc6b90fd798a",
+  "hash": "7c54af584051",
   "tider": [
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00"
+   "Søndag kl. 10.00 - 16.00",
+   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
   ],
   "ydelser": [
    "værksted",
@@ -2017,11 +2011,12 @@
  },
  "https://www.lunderskovcamping.dk/Page31/vaerksted": {
   "status": 200,
-  "hash": "3322509075dd",
+  "hash": "337f25f1f228",
   "tider": [
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00"
+   "Søndag kl. 10.00 - 16.00",
+   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
   ],
   "ydelser": [
    "værksted",
@@ -2925,39 +2920,39 @@
  },
  "https://www.vejlecaravans.dk/": {
   "status": 200,
-  "hash": "e1bede6897be",
+  "hash": "b16b322d5f35",
   "tider": [
-   "Helligdage 10:00 - 16:00",
-   "Telefontid: 10:00 – 17:00"
+   "Weekend lukket i December",
+   "Telefontid: 10:00 – 15:30"
   ]
  },
  "https://www.vejlecaravans.dk/autocampere/nye-autocampere/": {
   "status": 200,
-  "hash": "e1bede6897be",
+  "hash": "b16b322d5f35",
   "tider": [
-   "Helligdage 10:00 - 16:00",
-   "Telefontid: 10:00 – 17:00"
+   "Weekend lukket i December",
+   "Telefontid: 10:00 – 15:30"
   ]
  },
  "https://www.vejlecaravans.dk/campingvogne/brugte-campingvogne/": {
   "status": 200,
-  "hash": "e1bede6897be",
+  "hash": "b16b322d5f35",
   "tider": [
-   "Helligdage 10:00 - 16:00",
-   "Telefontid: 10:00 – 17:00"
+   "Weekend lukket i December",
+   "Telefontid: 10:00 – 15:30"
   ]
  },
  "https://www.vejlecaravans.dk/info/om-os/": {
   "status": 200,
-  "hash": "e1bede6897be",
+  "hash": "b16b322d5f35",
   "tider": [
-   "Helligdage 10:00 - 16:00",
-   "Telefontid: 10:00 – 17:00"
+   "Weekend lukket i December",
+   "Telefontid: 10:00 – 15:30"
   ]
  },
  "https://www.vejlecaravans.dk/vaerksted/om-vaerkstedet/": {
   "status": 200,
-  "hash": "7796d6a1dfae",
+  "hash": "32791ed0d5e9",
   "tider": [
    "Mandag - torsdag: 07.00 - 15.30",
    "Fredag: 07.00 - 14.45",
@@ -2967,8 +2962,8 @@
    "Vask af Mellem vogn 5 - 6,5 meter 1495,00 kr. inkl. moms",
    "Vask af stor vogn 6,5 – 7,5 meter 1795,00 kr. inkl. moms",
    "Rabat for DCU medlem fra 1/9 - 28/2 = 15% og fra 1/3 - 31/8 = 5%. Rabatten gælder kun for DCU eftersyn (U1-U2-U3-U4-U5).",
-   "Helligdage 10:00 - 16:00",
-   "Telefontid: 10:00 – 17:00"
+   "Weekend lukket i December",
+   "Telefontid: 10:00 – 15:30"
   ],
   "ydelser": [
    "værksted",
