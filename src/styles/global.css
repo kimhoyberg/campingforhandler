@@ -246,6 +246,12 @@ p {
     padding: 4.5rem max(16px, 2vw) 2rem;
   }
 
+  /* Logo og titel bliver synlige over den åbne menu, ligesom luk-knappen. */
+  .har-menu .logo {
+    position: relative;
+    z-index: 60;
+  }
+
   .har-menu .site-nav.aaben .kun-mobil {
     display: block;
   }
