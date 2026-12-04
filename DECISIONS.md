@@ -41,6 +41,7 @@ Valg truffet undervejs, og hvorfor.
 
 ## Løbende vedligehold
 
+- **En planlagt Claude-opgave retter fundene.** Hver mandag kl. 7.37 (efter GitHub-workflowen kl. ca. 5.17) læser en planlagt opgave i Claude de åbne Kildetjek-issues, tjekker hver ændring på forhandlerens egen side, retter filerne, pusher til main og lukker issuet. Den gennemgår også de 3 forhandlere, der længst ikke er tjekket. Det, den ikke kan afgøre sikkert, bliver stående i issuet.
 - **Kildetjekket foreslår, det retter ikke.** Kun DCU-feltet rettes automatisk, fordi DCU's liste er entydig. Det sker kun, hvis listen kunne læses og indeholder mindst 8 centre, så en ændret DCU-side ikke kan nulstille alle forhandlere. Alt andet bliver til et issue, som et menneske tager stilling til. Ellers ville der blive skrevet gæt ind.
 - **Kun stabile ting sammenlignes:** om siden kan hentes, linjer med åbningstider, hvilke mærker en mærkeside nævner (som hele ord), og hvilke ydelser en værkstedsside nævner. Lagerlister og nyheder skifter hver uge og ville give falske alarmer.
 - **Dynamiske bannere ignoreres:** linjer som "I dag: 10–17" eller "Vi har lukket – på gensyn torsdag" skifter efter klokken og tælles ikke som ændrede åbningstider.
