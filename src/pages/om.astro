@@ -1,10 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 import { forhandlere, formatDato } from '../lib/data';
+import { SITE } from '../config';
 
 const nyeste = forhandlere.map((d) => d.sidstTjekket).sort().at(-1)!;
 const title = 'Om siden – sådan indsamler og tjekker vi oplysningerne';
-const description = 'Campingforhandler.dk er en uafhængig oversigt over danske campingvognsforhandlere. Læs hvordan vi finder, tjekker og opdaterer oplysningerne.';
+const description = 'Campingforhandler.dk er en gratis oversigt over danske campingvognsforhandlere. Læs hvordan vi finder, tjekker og opdaterer oplysningerne.';
 ---
 
 <Base {title} {description} crumbs={[{ navn: 'Forside', url: '/' }, { navn: 'Om siden', url: '/om/' }]}>
@@ -16,8 +17,15 @@ const description = 'Campingforhandler.dk er en uafhængig oversigt over danske 
 
   <h2>Hvem står bag?</h2>
   <p>
-    Siden er et uafhængigt projekt. Vi sælger ikke campingvogne, og forhandlerne betaler ikke for at være med. Der er ingen
-    reklamer og ingen cookies.
+    Siden drives af {SITE.drevetAf}. Vi sælger ikke campingvogne, og forhandlerne betaler ikke for at være med. Der er ingen
+    reklamer og ingen cookies. Skriv til <a href={`mailto:${SITE.rettelserEmail}`}>{SITE.rettelserEmail}</a>, hvis du har
+    spørgsmål.
+  </p>
+
+  <h2>Hvordan er listen sorteret?</h2>
+  <p>
+    Forhandlerne står i alfabetisk rækkefølge, også når du filtrerer. Ingen kan betale sig til en bedre placering. Vi giver
+    ikke karakterer eller anmeldelser – vi viser kun fakta med kilde.
   </p>
 
   <h2>Hvor kommer oplysningerne fra?</h2>
@@ -29,6 +37,11 @@ const description = 'Campingforhandler.dk er en uafhængig oversigt over danske 
     <li>CVR-registeret og DCU's liste over test- og servicecentre.</li>
     <li>Krak og De Gule Sider – kun hvis intet andet findes.</li>
   </ol>
+  <p>
+    Oversigter som Campingunivers og producenternes forhandlerlister bruger vi kun til at finde forhandlere. Oplysningerne
+    tjekker vi derefter hos forhandleren selv. Forhandlernes koordinater kommer fra OpenStreetMap
+    (<a href="https://www.openstreetmap.org/copyright" rel="noopener">© OpenStreetMap-bidragydere</a>).
+  </p>
   <p>
     Hver forhandlerside viser kilderne og datoen for, hvornår vi sidst tjekkede dem. Står der "Ukendt", har vi ikke fundet en
     sikker kilde. Vi gætter aldrig.
@@ -42,4 +55,5 @@ const description = 'Campingforhandler.dk er en uafhængig oversigt over danske 
 
   <h2>Er du forhandler?</h2>
   <p>Du kan altid få rettet dine oplysninger eller blive tilføjet. <a href="/ret-oplysninger/">Sådan gør du</a>.</p>
+  <p>Læs også om <a href="/privatliv/">privatliv og dine oplysninger</a>.</p>
 </Base>

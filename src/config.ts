@@ -2,8 +2,9 @@
 export const SITE = {
   navn: 'Campingforhandler.dk',
   url: 'https://campingforhandler.dk',
-  // Adressen som forhandlere skriver til for at rette deres oplysninger.
-  // PLADSHOLDER: skift til den rigtige postkasse, før siden går online.
+  // Hvem der driver siden (vises på /om/, /privatliv/ og i footeren).
+  drevetAf: 'OffMode',
+  // Adressen som forhandlere og besøgende skriver til for rettelser og spørgsmål om data.
   rettelserEmail: 'kim@kpeconsult.dk',
 };
 

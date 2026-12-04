@@ -17,8 +17,8 @@
     "torsdag": "10:00-17:00",
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
-    "soendag": "11:00-16:00",
-    "note": "Lukket om søndagen i december og januar samt påske- og pinselørdag."
+    "soendag": "lukket",
+    "note": "Juleferie fra 11. december 2026 kl. 17 til 10. januar 2027. Søndag 11–16 undtagen i december og januar. Lukket påske- og pinselørdag."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": null,
@@ -47,7 +47,7 @@
     {
       "url": "https://www.fredensborgcc.dk/",
       "hvad": "Adresse, telefon, e-mail, CVR og åbningstider",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-04"
     },
     {
       "url": "https://www.fredensborgcc.dk/campingvogne",
@@ -75,5 +75,5 @@
       "tjekketDato": "2026-11-26"
     }
   ],
-  "sidstTjekket": "2026-11-26"
+  "sidstTjekket": "2026-12-04"
 }

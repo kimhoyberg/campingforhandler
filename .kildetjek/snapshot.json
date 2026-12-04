@@ -757,7 +757,7 @@
  },
  "https://www.bije.dk/kontakt/aabningstider": {
   "status": 200,
-  "hash": "443f46a98c3d",
+  "hash": "d422dc26d69a",
   "tider": [
    "Kl. 7.30 - 15.30",
    "Kl. 7.30 - 15.00",
@@ -765,7 +765,8 @@
    "Kl. 10.00 - 17.00",
    "Kl. 10.00 - 14.00",
    "Kl. 10.00 - 16.00",
-   "I december har vi weekend lukket b&aring;de l&oslash;rdag og s&oslash;ndag"
+   "OBS Lukket Påske lørdag.",
+   "I december har vi weekend lukket både lørdag og søndag"
   ],
   "ydelser": [
    "værksted",
@@ -1253,77 +1254,91 @@
  },
  "https://www.ecc.dk/": {
   "status": 200,
-  "hash": "6bb2da7a50cb",
+  "hash": "cd2de40565b6",
   "tider": [
    "Hverdage: 10.00 til 17.00",
-   "S&oslash;ndag & helligdage: 11.00 til 16.00",
+   "Lørdag: Lukket",
+   "Søndag & helligdage: 11.00 til 16.00",
    "Mandag-torsdag: 7.00 til 14.30",
-   "Fredag: 7.00 til 13.00"
+   "Fredag: 7.00 til 13.00",
+   "Lørdag & søndag: Lukket"
   ]
  },
  "https://www.ecc.dk/aabningstider": {
   "status": 200,
-  "hash": "a6854fab3f1e",
+  "hash": "929287596d6f",
   "tider": [
    "Hverdage 10.00 - 17.00",
-   "S&oslash;ndag 11.00 - 16.00",
-   "V&aelig;rkstedet har telefon tid 07.00 - 10.00",
+   "Lørdag Lukket.",
+   "Søndag 11.00 - 16.00",
+   "Værkstedet har telefon tid 07.00 - 10.00",
    "Kr. himmelfartsdag 11.00 - 16.00",
-   "Vi i butikken g&aring;r p&aring; juleferie d. 11/12-26 kl 17.00 og er tilbage igen den 4/1-27",
-   "V&aelig;rkstedet g&aring;r p&aring; juleferie d 18/12-26 kl 12.00 og er tilbage igen d. 4/1-27",
+   "Vi i butikken går på juleferie d. 11/12-26 kl 17.00 og er tilbage igen den 4/1-27",
+   "Værkstedet går på juleferie d 18/12-26 kl 12.00 og er tilbage igen d. 4/1-27",
    "Hverdage: 10.00 til 17.00",
-   "S&oslash;ndag & helligdage: 11.00 til 16.00",
+   "Lørdag: Lukket",
+   "Søndag & helligdage: 11.00 til 16.00",
    "Mandag-torsdag: 7.00 til 14.30",
-   "Fredag: 7.00 til 13.00"
+   "Fredag: 7.00 til 13.00",
+   "Lørdag & søndag: Lukket"
   ]
  },
  "https://www.ecc.dk/campingvogne/brugte-vogne": {
   "status": 200,
-  "hash": "6bb2da7a50cb",
+  "hash": "cd2de40565b6",
   "tider": [
    "Hverdage: 10.00 til 17.00",
-   "S&oslash;ndag & helligdage: 11.00 til 16.00",
+   "Lørdag: Lukket",
+   "Søndag & helligdage: 11.00 til 16.00",
    "Mandag-torsdag: 7.00 til 14.30",
-   "Fredag: 7.00 til 13.00"
+   "Fredag: 7.00 til 13.00",
+   "Lørdag & søndag: Lukket"
   ]
  },
  "https://www.ecc.dk/campingvogne/nye-vogne": {
   "status": 200,
-  "hash": "6bb2da7a50cb",
+  "hash": "cd2de40565b6",
   "tider": [
    "Hverdage: 10.00 til 17.00",
-   "S&oslash;ndag & helligdage: 11.00 til 16.00",
+   "Lørdag: Lukket",
+   "Søndag & helligdage: 11.00 til 16.00",
    "Mandag-torsdag: 7.00 til 14.30",
-   "Fredag: 7.00 til 13.00"
+   "Fredag: 7.00 til 13.00",
+   "Lørdag & søndag: Lukket"
   ]
  },
  "https://www.ecc.dk/kontakt": {
   "status": 200,
-  "hash": "573f1f627cdd",
+  "hash": "cc71c57947b6",
   "tider": [
    "Hverdage: 10.00 til 17.00",
-   "S&oslash;ndag:11.00 til 16.00",
+   "Lørdag: Lukket",
+   "Søndag:11.00 til 16.00",
    "Helligdage 11.00 til 16.00",
    "Man - tors: 8.00 til 14.30",
    "Fredag: 8.00 til 13.00",
-   "S&oslash;ndag & helligdage: 11.00 til 16.00",
+   "Lørdag & søndag: Lukket",
+   "Søndag & helligdage: 11.00 til 16.00",
    "Mandag-torsdag: 7.00 til 14.30",
    "Fredag: 7.00 til 13.00"
   ]
  },
  "https://www.ecc.dk/vaerksted": {
   "status": 200,
-  "hash": "6a165f9196c7",
+  "hash": "8671ff435915",
   "tider": [
    "Arbejdstider: Mandag - Torsdag 07.00 - 14.30",
    "Fredag 07.00 -13.00",
    "Telefon 75 15 25 88 fra 07.00 - 10.00",
    "Hverdage: 10.00 til 17.00",
-   "S&oslash;ndag & helligdage: 11.00 til 16.00",
+   "Lørdag: Lukket",
+   "Søndag & helligdage: 11.00 til 16.00",
    "Mandag-torsdag: 7.00 til 14.30",
-   "Fredag: 7.00 til 13.00"
+   "Fredag: 7.00 til 13.00",
+   "Lørdag & søndag: Lukket"
   ],
   "ydelser": [
+   "værksted",
    "gastest",
    "fugttest",
    "forsikringsskade",
@@ -1331,19 +1346,22 @@
   ]
  },
  "https://www.fendt-caravan.com/en/find-your-dealer/dealer.html?country=dk": {
-  "status": 200,
+  "status": "robots",
   "hash": "225604aa1985",
   "tider": []
  },
  "https://www.fredensborgcc.dk/": {
   "status": 200,
-  "hash": "cad54ce5b14f",
+  "hash": "0a9730e76817",
   "tider": [
-   "G&aring;r p&aring; jule ferie fredag 11 dec. Kl. 17. Er tilbage mandag 11 Jan. Kl 10.",
+   "Vi holder juleferie fra og med fredag d. 11. december 2026 Kl. 17.00 til og med søndag d. 10. januar 2027.",
+   "Vi åbner igen mandag d. 11. januar 2027. Kl. 10.00",
    "MANDAG - TIRSDAG KL. 10 TIL KL. 17.",
    "ONSDAG LUKKET",
    "TORSDAG - FREDAG KL. 10 TIL KL. 17.",
-   "&quot;Kun uden for &aring;bningstid p&aring; hverdage inden kl. 17&quot;",
+   "LØRDAG LUKKET",
+   "SØN- OG HELLIGDAGE KL. 11 TIL KL. 16.",
+   "&quot;Kun uden for åbningstid på hverdage inden kl. 17&quot;",
    "MANDAG - TIRSDAG. KL. 10 TIL KL. 17.",
    "ONSDAG LUKKET.",
    "LØRDAG LUKKET.",
@@ -1377,8 +1395,11 @@
  },
  "https://www.fredensborgcc.dk/vaerksted": {
   "status": 200,
-  "hash": "d63e56901175",
+  "hash": "22467396525e",
   "tider": [
+   "Vi holder juleferie fra og med fredag d. 11. december 2026 Kl. 17.00",
+   "til og med søndag d. 10. januar 2027.",
+   "Vi åbner igen mandag d. 11. januar 2027. Kl. 10.00",
    "Tagtykkelse 27-39 mm.",
    "MANDAG - TIRSDAG. KL. 10 TIL KL. 17.",
    "ONSDAG LUKKET.",
@@ -1443,9 +1464,9 @@
  },
  "https://www.hbcc.dk/": {
   "status": 200,
-  "hash": "d4cb83d91cb0",
+  "hash": "122db465a43f",
   "tider": [
-   "Lør.–søn. 28.–29. nov. kl. 10–15 · Hverdage 30. nov.–4. dec. kl. 10–17 · Julelukket 5. dec.–4 januar kl. 10 ",
+   "3 & 4 december - kl. 10–17 · Julelukket 5. dec.–4 januar kl. 10 🎄",
    "10:00 - 17:00"
   ]
  },
@@ -1504,9 +1525,9 @@
  },
  "https://www.hinshoj.dk/": {
   "status": 200,
-  "hash": "d1e22cabda33",
+  "hash": "5e218301e77f",
   "tider": [
-   "I morgen: 10:00 - 17:00"
+   "I morgen: 00:00 - 00:00"
   ],
   "maerker": [
    "Dethleffs",
@@ -1520,36 +1541,35 @@
  },
  "https://www.hinshoj.dk/autocampere/nye-autocampere/": {
   "status": 200,
-  "hash": "8b9916ff7e80",
+  "hash": "1dadaca229b5",
   "tider": [
-   "I morgen: 10:00 - 17:00"
+   "I morgen: 00:00 - 00:00"
   ]
  },
  "https://www.hinshoj.dk/campingvogne/nye-campingvogne/": {
   "status": 200,
-  "hash": "8b9916ff7e80",
+  "hash": "1dadaca229b5",
   "tider": [
-   "I morgen: 10:00 - 17:00"
+   "I morgen: 00:00 - 00:00"
   ]
  },
  "https://www.hinshoj.dk/information/aabningstider/": {
   "status": 200,
-  "hash": "2102597c239a",
+  "hash": "665123735bd0",
   "tider": [
    "Mandag - Fredag kl. 10.00 - kl. 17.00",
    "Lørdag Lukket",
    "Søndag kl. 10.00 - kl. 16.00",
    "Søndag kl. 11.00 - kl. 16.00",
    "Kr. himmelfartsdag 10.00 - 16.00",
-   "Grundlovsdag 10.00 - 16.00",
-   "I morgen: 10:00 - 17:00"
+   "Grundlovsdag 10.00 - 16.00"
   ]
  },
  "https://www.hinshoj.dk/information/om-os/": {
   "status": 200,
-  "hash": "d1e22cabda33",
+  "hash": "5e218301e77f",
   "tider": [
-   "I morgen: 10:00 - 17:00"
+   "I morgen: 00:00 - 00:00"
   ],
   "maerker": [
    "Dethleffs",
@@ -1563,20 +1583,19 @@
  },
  "https://www.hinshoj.dk/kontakt/kontakt-os/": {
   "status": 200,
-  "hash": "4d2ccef9c8d8",
+  "hash": "b21f0e141866",
   "tider": [
-   "Tr&aelig;ffe tid Mandag til Fredag 10.00-12.00 og 13.00-17.00",
-   "I morgen: 10:00 - 17:00"
+   "Træffe tid Mandag til Fredag 10.00-12.00 og 13.00-17.00"
   ]
  },
  "https://www.hinshoj.dk/vaerksted/information/": {
   "status": 200,
-  "hash": "de40873e8d5a",
+  "hash": "0f7b2df41c55",
   "tider": [
-   "Du kan tr&aelig;ffe Bente mandag Kl. 10.00-14.00 Tirsdag - Fredag 13.00-17.00",
-   "I morgen: 10:00 - 17:00"
+   "Du kan træffe Bente mandag Kl. 10.00-14.00 Tirsdag - Fredag 13.00-17.00"
   ],
   "ydelser": [
+   "værksted",
    "gastest",
    "fugttest",
    "forsikringsskade",
@@ -1980,12 +1999,12 @@
  },
  "https://www.lunderskovcamping.dk/information/om-os": {
   "status": 200,
-  "hash": "86f77859b5e8",
+  "hash": "ffff3c055f8d",
   "tider": [
    "Hverdage kl. 9-17.",
-   "L&oslash;rdage kl. 10-16.",
-   "S&oslash;ndage kl. 10-16",
-   "S&oslash;ndage og helligdage kl. 10-16.",
+   "Lørdage kl. 10-16.",
+   "Søndage kl. 10-16",
+   "Søndage og helligdage kl. 10-16.",
    "11. december 2026 kl. 12.00 til 4. januar 2027 kl. 9.00",
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
@@ -2180,12 +2199,12 @@
  },
  "https://www.nhcamping.dk/om-os/aabningstider": {
   "status": 200,
-  "hash": "8583b1645d86",
+  "hash": "1438487c657b",
   "tider": [
    "Julelukket 10/12-26 til den 4/1-27",
-   "Sidste s&oslash;ndags &aring;ben i 2026 den.22/11-26, ses s&oslash;ndag den 9/1-27 igen",
+   "Sidste søndags åben i 2026 den.22/11-26, ses søndag den 9/1-27 igen",
    "Mandag - Fredag: 9.00 - 17.00",
-   "S&oslash;ndag: 11.00 - 16.00",
+   "Søndag: 11.00 - 16.00",
    "Mandag - Fredag: 8.00 - 16.00",
    "Man-Fre: 9.00 - 17.00",
    "Lør: Lukket",
@@ -2253,12 +2272,12 @@
  },
  "https://www.nnsalgogservice.dk/": {
   "status": 200,
-  "hash": "f62537d510a3",
+  "hash": "de2b85333634",
   "tider": [
    "10:00 - 17:00",
    "12:00 - 16:00",
-   "07:30 - 15:30",
-   "07:30 - 15:00"
+   "07:30 - 15:00",
+   "07:30 - 15:30"
   ],
   "maerker": [
    "Fendt",
@@ -2274,23 +2293,23 @@
  },
  "https://www.nnsalgogservice.dk/teltvogne/": {
   "status": 200,
-  "hash": "7dba0c7a1a13",
+  "hash": "5e33c02dd4f6",
   "tider": [
    "Så her man får en ny teltvogn med anneks for kr. 120.000,- det er et super godt tilbud.",
    "10:00 - 17:00",
    "12:00 - 16:00",
-   "07:30 - 15:30",
-   "07:30 - 15:00"
+   "07:30 - 15:00",
+   "07:30 - 15:30"
   ]
  },
  "https://www.nnsalgogservice.dk/vaerksted/": {
   "status": 200,
-  "hash": "ae025545c79c",
+  "hash": "8eebb93c4e98",
   "tider": [
    "10:00 - 17:00",
    "12:00 - 16:00",
-   "07:30 - 15:30",
-   "07:30 - 15:00"
+   "07:30 - 15:00",
+   "07:30 - 15:30"
   ],
   "ydelser": [
    "værksted",
@@ -2356,9 +2375,9 @@
  },
  "https://www.silkeborgcaravancenter.dk/Autocampere": {
   "status": 200,
-  "hash": "17310fea2743",
+  "hash": "1f21173c07fc",
   "tider": [
-   "I 2026 kan vi byde velkommen til det franske luksus m&aelig;rke Autostar som tilbyder autocampere hvor man lige f&aring;r lidt mere af det hele!",
+   "I 2026 kan vi byde velkommen til det franske luksus mærke Autostar som tilbyder autocampere hvor man lige får lidt mere af det hele!",
    "Priorsvej 9 - 11",
    "Salgsafdelingen: 10:00 - 17:00",
    "Værksted: 08:00 - 16:00"
@@ -2423,9 +2442,9 @@
  },
  "https://www.silkeborgcaravancenter.dk/Service/brugtvognstest": {
   "status": 200,
-  "hash": "bbfddba9f722",
+  "hash": "f63a19e6062d",
   "tider": [
-   "Karakter: Der gives en karakter for vognen p&aring; en skala fra 1 - 5, hvor 1 er bedst. Vognen forsynes med &aring;rsm&aelig;rke, DCU Testet.",
+   "Karakter: Der gives en karakter for vognen på en skala fra 1 - 5, hvor 1 er bedst. Vognen forsynes med årsmærke, DCU Testet.",
    "Priorsvej 9 - 11",
    "Salgsafdelingen: 10:00 - 17:00",
    "Værksted: 08:00 - 16:00"
@@ -2648,9 +2667,8 @@
  },
  "https://www.svendborgcampingcenter.dk/": {
   "status": 200,
-  "hash": "437e1549b8a1",
+  "hash": "2f369990280c",
   "tider": [
-   "Vi har søndagslukket fra og med søndag d.22.november året ud.",
    "10:00 - 17:00"
   ],
   "maerker": [

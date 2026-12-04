@@ -13,6 +13,7 @@ export const GET: APIRoute = () => {
     { loc: '/service/', lastmod: nyeste },
     { loc: '/om/', lastmod: nyeste },
     { loc: '/ret-oplysninger/', lastmod: nyeste },
+    { loc: '/privatliv/', lastmod: '2026-12-04' },
     ...forhandlere.map((d) => ({ loc: `/forhandler/${d.slug}/`, lastmod: d.sidstTjekket })),
     ...maerker.filter((m) => forhandlereForMaerke(m).length >= 2).map((m) => ({ loc: `/maerke/${m.slug}/`, lastmod: nyeste })),
     ...maerkeRegionKombinationer().map((k) => ({ loc: `/maerke/${k.maerke.slug}/${k.region.slug}/`, lastmod: nyeste })),

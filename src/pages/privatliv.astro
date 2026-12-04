@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
+
+const title = 'Privatliv – sådan behandler vi oplysninger';
+const description =
+  'Campingforhandler.dk bruger ingen cookies og samler ikke data om besøgende. Læs hvilke oplysninger om forhandlere vi viser, og hvordan du får dem rettet eller fjernet.';
+const mail = `mailto:${SITE.rettelserEmail}`;
+---
+
+<Base {title} {description} crumbs={[{ navn: 'Forside', url: '/' }, { navn: 'Privatliv', url: '/privatliv/' }]}>
+  <h1>Privatliv</h1>
+  <p class="lead">Kort fortalt: ingen cookies, ingen sporing og kun oplysninger, som forhandlerne selv har gjort offentlige.</p>
+
+  <h2>Hvem er ansvarlig?</h2>
+  <p>
+    {SITE.navn} drives af {SITE.drevetAf}. Skriv til <a href={mail}>{SITE.rettelserEmail}</a>, hvis du har spørgsmål til,
+    hvordan vi behandler oplysninger.
+  </p>
+
+  <h2>Når du besøger siden</h2>
+  <p>
+    Vi bruger ingen cookies og ingen statistik, og siden har ingen formularer. Vi ved derfor ikke, hvem du er, eller hvad du
+    kigger på.
+  </p>
+  <p>
+    Siden ligger hos GitHub Pages. Som alle webservere registrerer GitHub teknisk din IP-adresse af sikkerhedshensyn. Det kan vi
+    ikke se. Læs mere i
+    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener"
+      >GitHubs privatlivspolitik</a
+    >.
+  </p>
+  <p>
+    Vi bruger Google Search Console til at se, hvilke søgninger siden bliver vist på. Den viser kun samlede tal og sætter ingen
+    cookies på siden.
+  </p>
+  <p>
+    Trykker du på "Rutevejledning", åbner du Google Maps. Derefter gælder Googles egne regler.
+  </p>
+
+  <h2>Oplysninger om forhandlere</h2>
+  <p>
+    Vi viser firmaoplysninger, som forhandlerne selv har gjort offentlige: navn, adresse, telefon, e-mail, hjemmeside,
+    åbningstider, mærker, ydelser og CVR. Hvor oplysningerne kommer fra, står nederst på hver forhandlerside.
+  </p>
+  <p>
+    Nogle af oplysningerne kan være persondata, fx en e-mail med et navn i eller en enkeltmandsvirksomhed. Vi viser dem, fordi
+    det er en legitim interesse at hjælpe campister med at finde og kontakte forhandlere (databeskyttelsesforordningens artikel
+    6, stk. 1, litra f). Vi viser kun den e-mail, som forhandleren selv har som kontaktadresse.
+  </p>
+
+  <h2>Rettelse og sletning</h2>
+  <p>
+    Du har ret til at få at vide, hvad vi viser om dig, og til at få det rettet eller slettet. Du kan også gøre indsigelse mod,
+    at vi viser det. Skriv til <a href={mail}>{SITE.rettelserEmail}</a>. Vi retter fejl hurtigt og fjerner personoplysninger,
+    når du beder om det.
+  </p>
+  <p>
+    Skriver du til os, bruger vi kun din mail til at svare og rette siden. Vi gemmer den ikke længere, end det er nødvendigt.
+  </p>
+  <p>
+    Er du utilfreds med, hvordan vi behandler oplysninger, kan du klage til
+    <a href="https://www.datatilsynet.dk/" rel="noopener">Datatilsynet</a>.
+  </p>
+
+  <p class="small">Opdateret 4. december 2026.</p>
+</Base>

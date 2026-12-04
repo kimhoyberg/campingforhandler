@@ -38,7 +38,7 @@ const forrige = existsSync(snapshotFil) ? JSON.parse(readFileSync(snapshotFil, '
 const YDELSER = ['værksted', 'dcu', 'gastest', 'fugttest', 'forsikringsskade', 'mover', 'udlejning', 'opbevaring', 'autocamper', 'teltvogn', 'brugte'];
 const DAG = /\b(mandag|tirsdag|onsdag|torsdag|fredag|lørdag|søndag|hverdage|weekend|helligdag|man|tirs|ons|tors|fre|lør|søn)\b/i;
 // Linjer der skifter efter klokken ("I dag: 10–17", "Vi har lukket – på gensyn torsdag", "Åbner 10:00 onsdag")
-const DYNAMISK = /\b(dato:|i ?dag|på gensyn|åbner kl|åbner \d|åben til|åbent indtil|åbent nu|lukker om|har lukket|vi har åben|lukket ·)/i;
+const DYNAMISK = /\b(dato:|i ?dag|i ?morgen|på gensyn|åbner kl|åbner \d|åben til|åbent indtil|åbent nu|lukker om|har lukket|vi har åben|lukket ·)/i;
 const TIDSRUM = /\b\d{1,2}(?:[.:]\d{2})?\s*(?:-|–|til)\s*\d{1,2}(?:[.:]\d{2})?\b/;
 
 async function hent(url) {
@@ -54,12 +54,63 @@ async function hent(url) {
   }
 }
 
+// --- robots.txt: vi henter kun sider, som sitets ejer tillader robotter at hente ---
+const AGENT = 'campingforhandler';
+const robotsCache = new Map();
+async function robotsRegler(origin) {
+  if (robotsCache.has(origin)) return robotsCache.get(origin);
+  const p = (async () => {
+    const r = await hent(origin + '/robots.txt');
+    if (r.status !== 200) return []; // ingen robots.txt = alt er tilladt
+    const grupper = [];
+    let g = null;
+    let sidstAgent = false;
+    for (const raa of r.html.split(/\r?\n/)) {
+      const linje = raa.replace(/#.*/, '').trim();
+      const m = linje.match(/^([a-z-]+)\s*:\s*(.*)$/i);
+      if (!m) continue;
+      const felt = m[1].toLowerCase();
+      const vaerdi = m[2].trim();
+      if (felt === 'user-agent') {
+        if (!sidstAgent) grupper.push((g = { agenter: [], regler: [] }));
+        g.agenter.push(vaerdi.toLowerCase());
+        sidstAgent = true;
+      } else {
+        sidstAgent = false;
+        if (g && (felt === 'disallow' || felt === 'allow')) g.regler.push({ tillad: felt === 'allow', sti: vaerdi });
+      }
+    }
+    const egen = grupper.filter((x) => x.agenter.some((a) => a !== '*' && AGENT.includes(a)));
+    return (egen.length ? egen : grupper.filter((x) => x.agenter.includes('*'))).flatMap((x) => x.regler);
+  })();
+  robotsCache.set(origin, p);
+  return p;
+}
+function matcher(sti, moenster) {
+  const re = new RegExp('^' + moenster.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$/, '$'));
+  return re.test(sti);
+}
+async function tilladt(url) {
+  const u = new URL(url);
+  const sti = u.pathname + u.search;
+  let bedst = null;
+  for (const r of await robotsRegler(u.origin)) {
+    if (!r.sti) continue; // tom Disallow betyder "alt tilladt"
+    if (!matcher(sti, r.sti)) continue;
+    if (!bedst || r.sti.length > bedst.sti.length || (r.sti.length === bedst.sti.length && r.tillad)) bedst = r;
+  }
+  return !bedst || bedst.tillad;
+}
+
 function tekst(html) {
   return html
     .replace(/<(script|style|noscript|svg)[^>]*>[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<(br|\/p|\/div|\/li|\/tr|\/h\d|\/td|\/dt|\/dd)[^>]*>/gi, '\n')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ')
+    .replace(/&aring;/g, 'å').replace(/&Aring;/g, 'Å').replace(/&oslash;/g, 'ø').replace(/&Oslash;/g, 'Ø')
+    .replace(/&aelig;/g, 'æ').replace(/&AElig;/g, 'Æ').replace(/&amp;/g, '&')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&amp;/g, '&')
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
     .split('\n')
@@ -95,22 +146,29 @@ for (const { d } of forhandlere) {
 }
 
 const nu = {};
-const fund = { fejl: [], tider: [], maerker: [], ydelser: [], dcu: [], gamle: [] };
+const fund = { robots: [], fejl: [], tider: [], maerker: [], ydelser: [], dcu: [], gamle: [] };
 const koe = [...kilder.values()];
 await Promise.all(
   Array.from({ length: 6 }, async () => {
     while (koe.length) {
       const k = koe.shift();
-      const r = await hent(k.url);
       const prev = forrige[k.url];
+      if (!(await tilladt(k.url))) {
+        nu[k.url] = { ...(prev ?? {}), status: 'robots' };
+        if (prev?.status !== 'robots') fund.robots.push(k);
+        continue;
+      }
+      const r = await hent(k.url);
       if (r.status !== 200) {
         nu[k.url] = { ...(prev ?? {}), status: r.status, fejl: r.fejl ?? null };
         if (!prev || prev.status === 200) fund.fejl.push({ ...k, status: r.status || r.fejl });
         continue;
       }
       const ud = udtraek(r.html, k.hvad);
-      // Forsvinder alle tider på én gang, er siden oftest leveret halvt færdig. Behold de gamle tider.
-      if (!ud.tider.length && prev?.tider?.length) ud.tider = prev.tider;
+      // Forsvinder alle tider, mærker eller ydelser på én gang, er siden oftest leveret halvt færdig. Behold de gamle tider.
+      for (const felt of ['tider', 'maerker', 'ydelser']) {
+        if (ud[felt] && !ud[felt].length && prev?.[felt]?.length) ud[felt] = prev[felt];
+      }
       nu[k.url] = { status: 200, hash: hash(ud), ...ud };
       if (!prev || prev.status !== 200 || prev.hash === nu[k.url].hash) continue;
       const t = forskel(prev.tider, ud.tider);
@@ -166,6 +224,11 @@ const forste = Object.keys(forrige).length === 0;
 const hvem = (k) => k.forhandlere.join(', ');
 const r = [`# Kildetjek ${idag}`, ''];
 if (forste) r.push('Første kørsel: der er gemt et udgangspunkt. Ændringer vises fra næste kørsel.', '');
+if (fund.robots.length) {
+  r.push('## Sider som sitets robots.txt ikke tillader os at hente', '', 'Tjekkes ikke automatisk længere. Tjek dem i hånden, eller find en anden kilde.', '');
+  for (const k of fund.robots) r.push(`- **${hvem(k)}** – ${k.hvad}: ${k.url}`);
+  r.push('');
+}
 if (fund.fejl.length) {
   r.push('## Sider der ikke kan hentes', '');
   for (const k of fund.fejl) r.push(`- **${hvem(k)}** – ${k.hvad}: ${k.url} (svar: ${k.status})`);

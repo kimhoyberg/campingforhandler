@@ -58,8 +58,16 @@ Valg truffet undervejs, og hvorfor.
 - **JSON-LD-typen er `AutomotiveBusiness`.** CVR vises som `vatID` (DK + nummer).
 - **Open Graph-billede** (`public/og.png`) er lavet til siden og er ens for alle sider.
 
+## Jura og åbenhed
+
+- **Ingen påstand om uafhængighed.** Siden siger i stedet, hvad der er fakta: den drives af OffMode, forhandlerne betaler ikke for at være med, der er ingen reklamer, og listen er alfabetisk. Ingen karakterer eller anmeldelser – kun fakta med kilde.
+- **Privatliv** (`/privatliv/`): ingen cookies eller statistik. Nogle forhandleroplysninger er persondata (e-mails med navn, enkeltmandsvirksomheder). De vises på grundlag af legitim interesse, og siden forklarer, hvor de kommer fra, og hvordan man får dem rettet eller fjernet (GDPR artikel 14). Vi viser kun den e-mail, forhandleren selv bruger som kontaktadresse.
+- **OpenStreetMap:** koordinaterne kræver kreditering efter ODbL, så "© OpenStreetMap-bidragydere" står i footeren og på `/om/`. 41 punkter er et lille udtræk, så kravet om at dele data videre gælder ikke.
+- **Oversigter som tip, ikke kilde:** Campingunivers og producenternes lister bruges kun til at finde forhandlere. Fakta tjekkes hos forhandleren selv. Det holder os fri af databaseretten (ophavsretslovens § 71).
+- **robots.txt respekteres:** kildetjekket henter ikke sider, som sitets robots.txt forbyder, og melder det én gang. Fendts forhandlerliste er derfor ikke længere med i det ugentlige tjek.
+- **Undgå uden juridisk overvejelse:** anmeldelser, betalt synlighed uden tydelig mærkning og vurderinger som "bedste" eller "dyr".
+
 ## Pladsholdere, der skal udfyldes
 
-- **`SITE.rettelserEmail`** i `src/config.ts` er sat til `kim@kpeconsult.dk` indtil videre. Skift til `ret@campingforhandler.dk`, hvis der kommer mail på domænet.
-- **Statistik:** `ANALYTICS.provider` i `src/config.ts` er `null`, så der indlæses intet. Sæt den til `'plausible'` eller `'umami'` for at slå den til. Begge er cookiefri, så der skal ikke være et cookie-banner.
-- **"Hvem står bag"** på `/om/` beskriver siden som et uafhængigt projekt uden navn. Tilføj ejerens navn, hvis det ønskes.
+- **`SITE.rettelserEmail`** i `src/config.ts` er `kim@kpeconsult.dk` indtil videre. Skift til `ret@campingforhandler.dk`, hvis der kommer mail på domænet.
+- **Statistik:** `ANALYTICS.provider` i `src/config.ts` er `null`, så der indlæses intet. Sæt den til `'plausible'` eller `'umami'` for at slå den til. Begge er cookiefri, men så skal `/privatliv/` opdateres.
