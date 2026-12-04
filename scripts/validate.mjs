@@ -162,6 +162,14 @@ for (const [slug, d] of alle) {
   }
 }
 
+// aendringer.json skrives af kildetjekket: forhandlere med ændringer, som ikke er rettet endnu
+const aendringer = read(join(dataDir, 'aendringer.json')) ?? {};
+for (const [slug, a] of Object.entries(aendringer)) {
+  if (!alle.has(slug)) fejl('aendringer.json', `"${slug}" findes ikke`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(a?.siden ?? '')) fejl('aendringer.json', `"${slug}": siden skal være en dato`);
+  for (const f of a?.felter ?? []) if (!['tider', 'maerker', 'ydelser'].includes(f)) fejl('aendringer.json', `"${slug}": ukendt felt "${f}"`);
+}
+
 if (errors.length) {
   console.error(`\nDatatjek fejlede (${errors.length} fejl):\n`);
   for (const e of errors) console.error('  ✗ ' + e);

@@ -140,8 +140,9 @@ const kilder = new Map();
 for (const { d } of forhandlere) {
   for (const k of d.kilder) {
     if ((k.type ?? 'web') !== 'web' || !k.url || k.url.includes('nominatim.openstreetmap.org') || k.url === DCU_URL) continue;
-    if (!kilder.has(k.url)) kilder.set(k.url, { url: k.url, hvad: k.hvad, forhandlere: [] });
+    if (!kilder.has(k.url)) kilder.set(k.url, { url: k.url, hvad: k.hvad, forhandlere: [], slugs: [] });
     kilder.get(k.url).forhandlere.push(d.navn);
+    kilder.get(k.url).slugs.push(d.slug);
   }
 }
 
@@ -215,7 +216,31 @@ for (const { d } of forhandlere) {
   if (dage > FORAELDET_DAGE) fund.gamle.push({ navn: d.navn, dage });
 }
 
-// --- 4. Gem og skriv rapport ---
+// --- 4. Markér forhandlere med ændringer, som ingen har rettet endnu ---
+// Siden viser "kan være ændret", indtil forhandleren er tjekket igen (sidstTjekket >= siden).
+// Det kræver ingen AI: markeringen forsvinder af sig selv, når nogen har rettet filen.
+if (OPDATER) {
+  const fil = join(dataDir, 'aendringer.json');
+  const gamle = existsSync(fil) ? JSON.parse(readFileSync(fil, 'utf8')) : {};
+  const sidst = Object.fromEntries(forhandlere.map(({ d }) => [d.slug, d.sidstTjekket]));
+  const aendringer = {};
+  for (const [slug, a] of Object.entries(gamle)) {
+    if (sidst[slug] && sidst[slug] < a.siden) aendringer[slug] = a;
+  }
+  for (const [felt, liste] of [['tider', fund.tider], ['maerker', fund.maerker], ['ydelser', fund.ydelser]]) {
+    for (const k of liste) {
+      for (const slug of k.slugs ?? []) {
+        if (sidst[slug] >= idag) continue; // allerede tjekket i dag
+        const a = (aendringer[slug] ??= { siden: idag, felter: [] });
+        if (!a.felter.includes(felt)) a.felter.push(felt);
+      }
+    }
+  }
+  const sorteretA = Object.fromEntries(Object.entries(aendringer).sort(([a], [b]) => a.localeCompare(b)));
+  writeFileSync(fil, JSON.stringify(sorteretA, null, 2) + '\n');
+}
+
+// --- 5. Gem og skriv rapport ---
 mkdirSync(outDir, { recursive: true });
 const sorteret = Object.fromEntries(Object.entries(nu).sort(([a], [b]) => a.localeCompare(b)));
 writeFileSync(snapshotFil, JSON.stringify(sorteret, null, 1) + '\n');

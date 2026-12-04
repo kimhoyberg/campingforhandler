@@ -1,5 +1,5 @@
 import type { Forhandler, Uge } from './data';
-import { DAGE } from './data';
+import { DAGE, aabneAendringer } from './data';
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -84,7 +84,8 @@ export function businessLd(d: Forhandler) {
   if (d.hjemmeside) ld.sameAs = [d.hjemmeside];
   if (d.cvr) ld.vatID = `DK${d.cvr}`;
   if (d.etableret) ld.foundingDate = String(d.etableret);
-  const hours = openingHoursLd(d.aabningstider);
+  // Har forhandleren ændret tiderne, uden at de er rettet her, giver vi ikke Google de gamle tider.
+  const hours = aabneAendringer(d).includes('tider') ? [] : openingHoursLd(d.aabningstider);
   if (hours.length) ld.openingHoursSpecification = hours;
   return ld;
 }

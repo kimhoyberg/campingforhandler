@@ -1,6 +1,7 @@
 import maerkerData from '../data/maerker.json';
 import regionerData from '../data/regioner.json';
 import ydelserData from '../data/ydelser.json';
+import aendringerData from '../data/aendringer.json';
 
 export type Dag = 'mandag' | 'tirsdag' | 'onsdag' | 'torsdag' | 'fredag' | 'loerdag' | 'soendag';
 export type Uge = Record<Dag, string | null> & { note: string | null };
@@ -140,6 +141,14 @@ export function formatDato(iso: string): string {
 }
 
 /** Oplysninger ældre end et halvt år vises med en advarsel. */
+/** Felter, hvor kildetjekket har set en ændring på forhandlerens side, som ikke er rettet her endnu. */
+export type AendretFelt = 'tider' | 'maerker' | 'ydelser';
+const aendringer = aendringerData as Record<string, { siden: string; felter: AendretFelt[] }>;
+export const aabneAendringer = (d: Forhandler): AendretFelt[] => {
+  const a = aendringer[d.slug];
+  return a && d.sidstTjekket < a.siden ? a.felter : [];
+};
+
 export const FORAELDET_DAGE = 180;
 export const erForaeldet = (d: Forhandler) => (Date.now() - new Date(d.sidstTjekket).getTime()) / 864e5 > FORAELDET_DAGE;
 

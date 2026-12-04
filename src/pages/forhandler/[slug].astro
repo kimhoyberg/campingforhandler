@@ -13,6 +13,7 @@ import {
   harKombination,
   KILDETYPE_NAVN,
   erForaeldet,
+  aabneAendringer,
   type Forhandler,
 } from '../../lib/data';
 import { servicesFor } from '../../lib/services';
@@ -28,6 +29,9 @@ const region = regionByNavn(d.region);
 const services = servicesFor(d);
 const afdelinger = (d.sammeFirma ?? []).map((s) => forhandlere.find((x) => x.slug === s)!);
 
+const aendret = aabneAendringer(d);
+const aendretTekst = (hvad: string) =>
+  `Forhandlerens hjemmeside viser ændrede ${hvad}, som vi ikke har nået at rette her endnu. Tjek hjemmesiden, før du kører ud.`;
 const jaNej = (v: boolean | null) => (v === null ? 'Ukendt' : v ? 'Ja' : 'Nej');
 const maerkeLinks = (navne: string[] | null) =>
   (navne ?? []).map((n) => {
@@ -127,6 +131,7 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
 
   <section class="panel" aria-labelledby="h-tider">
     <h2 id="h-tider">Åbningstider</h2>
+    {aendret.includes('tider') && <p class="note">{aendretTekst('åbningstider')}</p>}
     <div class:list={['hours-grid', { two: d.aabningstiderVaerksted }]}>
       <Hours uge={d.aabningstider} titel={d.aabningstiderVaerksted ? 'Butik og salg' : 'Åbningstider'} />
       {d.aabningstiderVaerksted && <Hours uge={d.aabningstiderVaerksted} titel="Værksted" />}
@@ -135,6 +140,7 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
 
   <section class="panel" aria-labelledby="h-maerker">
     <h2 id="h-maerker">Mærker</h2>
+    {aendret.includes('maerker') && <p class="note">{aendretTekst('mærker')}</p>}
     <dl class="facts">
       <dt>Nye campingvogne</dt>
       <dd>
@@ -205,6 +211,7 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
 
   <section class="panel" aria-labelledby="h-vaerksted">
     <h2 id="h-vaerksted">Værksted og service</h2>
+    {aendret.includes('ydelser') && <p class="note">{aendretTekst('værkstedsydelser')}</p>}
     <dl class="facts">
       <dt>Værksted</dt>
       <dd>{jaNej(d.vaerksted)}</dd>

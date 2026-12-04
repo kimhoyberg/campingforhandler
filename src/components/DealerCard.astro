@@ -1,6 +1,6 @@
 ---
 import type { Forhandler } from '../lib/data';
-import { maerkerFor, maerkeByNavn, formatDato, regionByNavn, erForaeldet } from '../lib/data';
+import { maerkerFor, maerkeByNavn, formatDato, regionByNavn, erForaeldet, aabneAendringer } from '../lib/data';
 import { servicesFor } from '../lib/services';
 import Icon from './Icon.astro';
 
@@ -52,5 +52,9 @@ const features = [
       ))
     }
   </ul>
-  <p class="checked">Sidst tjekket {formatDato(d.sidstTjekket)}{erForaeldet(d) && ' – kan være forældet'}</p>
+  <p class="checked">
+    Sidst tjekket {formatDato(d.sidstTjekket)}{
+      aabneAendringer(d).includes('tider') ? ' – tider kan være ændret' : erForaeldet(d) && ' – kan være forældet'
+    }
+  </p>
 </li>

@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "kildetjek[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .kildetjek/snapshot.json src/data/forhandlere
+          git add .kildetjek/snapshot.json src/data/forhandlere src/data/aendringer.json
           if ! git diff --cached --quiet; then
             git commit -m "Kildetjek $(date +%F)"
             git push
