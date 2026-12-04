@@ -17,8 +17,8 @@
     "torsdag": "09:00-17:00",
     "fredag": "09:00-17:00",
     "loerdag": "lukket",
-    "soendag": "10:00-16:00",
-    "note": "Gælder salg og butik."
+    "soendag": "lukket",
+    "note": "Gælder salg og butik. Hjemmesiden skriver nu lukket lørdag og søndag; søndag var tidligere 10–16."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -54,12 +54,12 @@
     {
       "url": "https://www.campinggaarden-slagelse.dk/",
       "hvad": "Telefon, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-04"
     },
     {
       "url": "https://www.campinggaarden-slagelse.dk/kontakt/",
       "hvad": "Åbningstider salg og butik, e-mail",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-04"
     },
     {
       "url": "https://www.campinggaarden-slagelse.dk/info/om-os/",
@@ -97,5 +97,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-04"
 }

@@ -16,9 +16,9 @@
     "onsdag": "lukket",
     "torsdag": "10:00-17:00",
     "fredag": "10:00-17:00",
-    "loerdag": "10:00-14:00",
-    "soendag": "11:00-15:00",
-    "note": "Gælder butik og salg."
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "note": "Gælder butik og salg. Weekendlukket fra 1. december resten af året, og juleferie fra 12. december 2026 til 2. januar 2027. Normalt lørdag 10–14 og søndag 11–15."
   },
   "aabningstiderVaerksted": {
     "mandag": "10:00-16:30",
@@ -65,7 +65,7 @@
     {
       "url": "https://oecc.dk/",
       "hvad": "Adresse, telefon, mærker, webshop, medlemskab (sidefod)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-04"
     },
     {
       "url": "https://oecc.dk/kontakt/",
@@ -113,5 +113,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-04"
 }

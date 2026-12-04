@@ -18,7 +18,7 @@
     "fredag": null,
     "loerdag": null,
     "soendag": null,
-    "note": "Salgsafdelingens tider kunne ikke læses på hjemmesiden; den oplyser kun helligdage 10–16. Ring før besøg."
+    "note": "Salgsafdelingens tider kunne ikke læses på hjemmesiden. Weekendlukket i december. Ring før besøg."
   },
   "aabningstiderVaerksted": {
     "mandag": "07:00-15:30",
@@ -28,7 +28,7 @@
     "fredag": "07:00-14:45",
     "loerdag": null,
     "soendag": null,
-    "note": "Værkstedets telefon er åben man.–tors. 10–15.30 og fre. 10–14.45 (tast 5)."
+    "note": "Værkstedets telefon er åben 10–15.30 (tast 5)."
   },
   "nyeMaerkerCampingvogne": [
     "Dethleffs",
@@ -71,7 +71,7 @@
     {
       "url": "https://www.vejlecaravans.dk/vaerksted/om-vaerkstedet/",
       "hvad": "Værksted, åbningstider, DCU-tests, telefon",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-04"
     },
     {
       "url": "https://www.vejlecaravans.dk/campingvogne/brugte-campingvogne/",
@@ -109,5 +109,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-25"
+  "sidstTjekket": "2026-12-04"
 }

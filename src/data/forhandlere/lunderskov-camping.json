@@ -16,9 +16,9 @@
     "onsdag": "09:00-17:00",
     "torsdag": "09:00-17:00",
     "fredag": "09:00-17:00",
-    "loerdag": null,
+    "loerdag": "lukket",
     "soendag": "10:00-16:00",
-    "note": "Salgsafdelingen. Siden er uenig med sig selv om lørdag (både lukket og 10–16). Helligdage 10–16."
+    "note": "Salgsafdelingen. Juleferie fra 11. december 2026 kl. 12 til 4. januar 2027 kl. 9. Helligdage 10–16."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -64,12 +64,12 @@
     {
       "url": "https://www.lunderskovcamping.dk/",
       "hvad": "Telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-04"
     },
     {
       "url": "https://www.lunderskovcamping.dk/information/kontakt",
       "hvad": "Åbningstider salg og værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-04"
     },
     {
       "url": "https://www.lunderskovcamping.dk/information/om-os",
@@ -102,5 +102,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-04"
 }
