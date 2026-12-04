@@ -253,6 +253,10 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
     </dl>
   </section>
 
+  <p style="margin-top:1.75rem">
+    Er du {d.navn}, og er noget forkert? <a href={ret}>Send en rettelse</a>.
+  </p>
+
   <section aria-labelledby="h-kilder">
     <h2 id="h-kilder">Kilder</h2>
     <p class="small">
@@ -276,9 +280,6 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
         ))
       }
     </ul>
-    <p>
-      Er du {d.navn}, og er noget forkert? <a href={ret}>Send en rettelse</a>.
-    </p>
   </section>
 
   <section aria-labelledby="h-flere">
