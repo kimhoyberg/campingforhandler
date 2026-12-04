@@ -4,7 +4,7 @@ export const SITE = {
   url: 'https://campingforhandler.dk',
   // Adressen som forhandlere skriver til for at rette deres oplysninger.
   // PLADSHOLDER: skift til den rigtige postkasse, før siden går online.
-  rettelserEmail: 'ret@campingforhandler.dk',
+  rettelserEmail: 'kim@kpeconsult.dk',
 };
 
 // Cookiefri statistik (ingen cookie-banner nødvendig).
