@@ -28,11 +28,10 @@
  },
  "https://damsgaardscaravancenter.dk/": {
   "status": 200,
-  "hash": "6e591dfe7476",
+  "hash": "8fa885e950db",
   "tider": [
    "Kontakt os på tlf. +45 86 825 826 (hverdage kl. 10.00–17.00) eller på info@dccs.dk . Vi svarer inden for én hverdag.",
    "10:00 - 17:00",
-   "11:00 - 16:00",
    "10:00 - 16:00",
    "10:00 - 14:00"
   ],
@@ -43,38 +42,36 @@
  },
  "https://damsgaardscaravancenter.dk/campingvogne/nye-campingvogne": {
   "status": 200,
-  "hash": "00ae54a4e239",
+  "hash": "e260dd922cfa",
   "tider": [
    "Kontakt os på tlf. +45 86 825 826 (hverdage kl. 10.00–17.00) eller på info@dccs.dk . Vi svarer inden for én hverdag.",
    "10:00 - 17:00",
-   "11:00 - 16:00",
    "10:00 - 16:00",
    "10:00 - 14:00"
   ]
  },
  "https://damsgaardscaravancenter.dk/information/om-os": {
   "status": 200,
-  "hash": "00ae54a4e239",
+  "hash": "e260dd922cfa",
   "tider": [
    "Kontakt os på tlf. +45 86 825 826 (hverdage kl. 10.00–17.00) eller på info@dccs.dk . Vi svarer inden for én hverdag.",
    "10:00 - 17:00",
-   "11:00 - 16:00",
    "10:00 - 16:00",
    "10:00 - 14:00"
   ]
  },
  "https://damsgaardscaravancenter.dk/vaerksted/forsikringsskader": {
   "status": 200,
-  "hash": "f5d279909d19",
+  "hash": "0e973a8e669c",
   "tider": [
    "Kontakt os på tlf. +45 86 825 826 (hverdage kl. 10.00–17.00) eller på info@dccs.dk . Vi svarer inden for én hverdag.",
    "10:00 - 17:00",
-   "11:00 - 16:00",
    "10:00 - 16:00",
    "10:00 - 14:00"
   ],
   "maerker": [
-   "Camp-Let"
+   "Camp-Let",
+   "Fendt"
   ],
   "ydelser": [
    "værksted",
@@ -84,11 +81,10 @@
  },
  "https://damsgaardscaravancenter.dk/vaerksted/service-og-eftersyn": {
   "status": 200,
-  "hash": "c03910eb8a16",
+  "hash": "78cfbac979a2",
   "tider": [
    "Kontakt os på tlf. +45 86 825 826 (hverdage kl. 10.00–17.00) eller på info@dccs.dk . Vi svarer inden for én hverdag.",
    "10:00 - 17:00",
-   "11:00 - 16:00",
    "10:00 - 16:00",
    "10:00 - 14:00"
   ],
@@ -473,9 +469,10 @@
  },
  "https://viborg-caravancenter.dk/": {
   "status": 200,
-  "hash": "89717ad83890",
+  "hash": "07b4b71be5f0",
   "tider": [
    "Fuglevænget 6-10, 8800 Viborg",
+   "Vi holder juleferie til og med mandag d. 11. januar 2027.",
    "Hverdage: 10:00 - 16:30",
    "Onsdag og Lørdag: lukket",
    "Søndag: lukket",
@@ -1500,11 +1497,10 @@
  },
  "https://www.hbcc.dk/om-os/kontakt/": {
   "status": 200,
-  "hash": "2e6f84fd1b20",
+  "hash": "4304fcdf02f5",
   "tider": [
    "Mandag - Fredag 10-17",
-   "Weekend og helligdage 10-15",
-   "10:00 - 17:00"
+   "Weekend og helligdage 10-15"
   ]
  },
  "https://www.hbcc.dk/vaerksted/": {
@@ -2272,12 +2268,12 @@
  },
  "https://www.nnsalgogservice.dk/": {
   "status": 200,
-  "hash": "de2b85333634",
+  "hash": "f62537d510a3",
   "tider": [
    "10:00 - 17:00",
    "12:00 - 16:00",
-   "07:30 - 15:00",
-   "07:30 - 15:30"
+   "07:30 - 15:30",
+   "07:30 - 15:00"
   ],
   "maerker": [
    "Fendt",
@@ -2293,23 +2289,23 @@
  },
  "https://www.nnsalgogservice.dk/teltvogne/": {
   "status": 200,
-  "hash": "5e33c02dd4f6",
+  "hash": "7dba0c7a1a13",
   "tider": [
    "Så her man får en ny teltvogn med anneks for kr. 120.000,- det er et super godt tilbud.",
    "10:00 - 17:00",
    "12:00 - 16:00",
-   "07:30 - 15:00",
-   "07:30 - 15:30"
+   "07:30 - 15:30",
+   "07:30 - 15:00"
   ]
  },
  "https://www.nnsalgogservice.dk/vaerksted/": {
   "status": 200,
-  "hash": "8eebb93c4e98",
+  "hash": "ae025545c79c",
   "tider": [
    "10:00 - 17:00",
    "12:00 - 16:00",
-   "07:30 - 15:00",
-   "07:30 - 15:30"
+   "07:30 - 15:30",
+   "07:30 - 15:00"
   ],
   "ydelser": [
    "værksted",
@@ -3008,8 +3004,9 @@
  },
  "https://www.vonsildcamping.com/Autocampere/nye-autocampere": {
   "status": 200,
-  "hash": "607fa342e4ab",
+  "hash": "9763c29a8367",
   "tider": [
+   "• Sovepladser: 2–3 personer (enkeltsenge + mulighed for opredning i siddegruppe)",
    "Mandag-Fredag kl. 10.00-17.00",
    "Lørdag LUKKET",
    "Søndag kl. 10.00-16.00",
