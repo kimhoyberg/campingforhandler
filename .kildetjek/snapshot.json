@@ -894,15 +894,13 @@
  },
  "https://www.camping-specialisten.dk/information/åbningstider/": {
   "status": 200,
-  "hash": "1e889fc80211",
+  "hash": "85a5b2280a1d",
   "tider": [
    "Skærtorsdag d. 25. marts: 11.00 - 16:00",
    "Lørdag d. 27. marts: 11.00 - 16:00",
    "2. påskedag d. 29. marts: 11.00 - 16.00",
    "Kristi himmelfart d. 6. maj: 11:00 - 16:00",
    "2. pinsedag d. 17. maj: 11:00 - 16:00",
-   "09:30 - 17:00",
-   "11:00 - 16:00",
    "07:00 - 16:00",
    "07:00 - 12:30",
    "Mandag - Torsdag 9:30 - 15:30",
@@ -1127,10 +1125,8 @@
  },
  "https://www.campingparken.dk/kontakt-os/kontakt-salg/": {
   "status": 200,
-  "hash": "49828a054a9a",
+  "hash": "df176e12f458",
   "tider": [
-   "10:00 - 16:00",
-   "10:00 - 15:00",
    "Tjelevej 10-12"
   ]
  },
@@ -1733,8 +1729,9 @@
  },
  "https://www.kais-caravan.dk/": {
   "status": 200,
-  "hash": "8dcc706a2e9a",
+  "hash": "bd87a7b75d19",
   "tider": [
+   "Vi holder julelukket fra Fredag den 18 . december Kl 12,00 og frem til den 4. januar 2026, hvor vi vil være klar til en ny spændende campingsæson🤩",
    "09:00 - 17:30",
    "11:00 - 16:00"
   ],
@@ -1876,11 +1873,12 @@
  },
  "https://www.le-camping.dk/om-os/åbningstider/": {
   "status": 200,
-  "hash": "5e8dc6f66509",
+  "hash": "dd7759c33e38",
   "tider": [
+   "Fra 12/12-26 til 3/1-27 (begge dage incl.)",
    "Mandag - fredag kl. 9.30-17.00",
    "Lørdag - Lukket",
-   "Søndag - Lukket"
+   "Søndag kl. 12.00-16.00"
   ]
  },
  "https://www.le-camping.dk/om-os/kontakt-os/": {
@@ -1953,28 +1951,26 @@
  },
  "https://www.lunderskovcamping.dk/": {
   "status": 200,
-  "hash": "4550348f7d3a",
+  "hash": "b247e0dd18e7",
   "tider": [
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag LUKKET",
    "Søndag kl. 10.00 - 16.00",
-   "Lørdag lukket",
-   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
+   "Lørdag lukket"
   ]
  },
  "https://www.lunderskovcamping.dk/campingvogne/campingvogne-nye": {
   "status": 200,
-  "hash": "9a7b696b8ef9",
+  "hash": "b4e3746b4d9a",
   "tider": [
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00",
-   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
+   "Søndag kl. 10.00 - 16.00"
   ]
  },
  "https://www.lunderskovcamping.dk/information/kontakt": {
   "status": 200,
-  "hash": "b9a006e7d6d3",
+  "hash": "e2f66e48dec9",
   "tider": [
    "09:00 - 17:00",
    "10:00 - 16:00",
@@ -1983,8 +1979,7 @@
    "08:00 - 13:00",
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00",
-   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
+   "Søndag kl. 10.00 - 16.00"
   ],
   "ydelser": [
    "værksted",
@@ -1995,7 +1990,7 @@
  },
  "https://www.lunderskovcamping.dk/information/om-os": {
   "status": 200,
-  "hash": "ffff3c055f8d",
+  "hash": "b9584ec18b73",
   "tider": [
    "Hverdage kl. 9-17.",
    "Lørdage kl. 10-16.",
@@ -2004,18 +1999,16 @@
    "11. december 2026 kl. 12.00 til 4. januar 2027 kl. 9.00",
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00",
-   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
+   "Søndag kl. 10.00 - 16.00"
   ]
  },
  "https://www.lunderskovcamping.dk/information/vinteropbevaring": {
   "status": 200,
-  "hash": "7c54af584051",
+  "hash": "fc6b90fd798a",
   "tider": [
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00",
-   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
+   "Søndag kl. 10.00 - 16.00"
   ],
   "ydelser": [
    "værksted",
@@ -2026,12 +2019,11 @@
  },
  "https://www.lunderskovcamping.dk/Page31/vaerksted": {
   "status": 200,
-  "hash": "337f25f1f228",
+  "hash": "3322509075dd",
   "tider": [
    "Hverdage kl. 9.00 - 17.00",
    "Lørdag lukket",
-   "Søndag kl. 10.00 - 16.00",
-   "Juleferie: 11.12.26 kl. 12.00 til 04.01.27 kl. 9.00"
+   "Søndag kl. 10.00 - 16.00"
   ],
   "ydelser": [
    "værksted",
@@ -2043,11 +2035,9 @@
  },
  "https://www.moellegaarden.dk/": {
   "status": 200,
-  "hash": "4f75f9afcb2c",
+  "hash": "26a3dd5b1ead",
   "tider": [
-   "MANDAG TIL FREDAG: KL. 10.00-17.00",
-   "SØNDAG KL. 11.00-16.00",
-   "Mandag-fredag ​​... 7.30-16.00",
+   "Juleferie fra 12.12 til 7.1., begge dage inkl.",
    "12- 11- 2024",
    "22- 10- 2024",
    "21- 03- 2024",
@@ -2577,8 +2567,9 @@
  },
  "https://www.slagelsecamping.dk/": {
   "status": 200,
-  "hash": "5343c10dcf12",
+  "hash": "3e28886104a5",
   "tider": [
+   "23/12 26 - 03/01 2027",
    "Fredag d. 30. oktober kl. 11.00-17.00Lørdag d..."
   ]
  },
@@ -3066,9 +3057,10 @@
  },
  "https://www.vs-camping.dk/": {
   "status": 200,
-  "hash": "e4d242f5b6de",
+  "hash": "15617ab197a5",
   "tider": [
    "Vi holder lukket hver lørdag fra 1. oktober 2026 frem til 1. februar 2027",
+   "Vi er gået på juleferie fra lørdag den 12. december 2026 til og med søndag den 03. januar 2027.",
    "Hverdage 10:00 - 17:00",
    "Tirsdag Lukket",
    "10:00 - 14:00"

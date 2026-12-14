@@ -1,4 +1,16 @@
 {
+  "camping-parken-herning": {
+    "siden": "2026-12-14",
+    "felter": [
+      "tider"
+    ]
+  },
+  "camping-specialisten": {
+    "siden": "2026-12-14",
+    "felter": [
+      "tider"
+    ]
+  },
   "damsgaards-caravancenter": {
     "siden": "2026-12-07",
     "felter": [
@@ -12,8 +24,44 @@
       "tider"
     ]
   },
+  "kais-caravan": {
+    "siden": "2026-12-14",
+    "felter": [
+      "tider"
+    ]
+  },
+  "le-camping": {
+    "siden": "2026-12-14",
+    "felter": [
+      "tider"
+    ]
+  },
+  "lunderskov-camping": {
+    "siden": "2026-12-14",
+    "felter": [
+      "tider"
+    ]
+  },
+  "moellegaardens-camping": {
+    "siden": "2026-12-14",
+    "felter": [
+      "tider"
+    ]
+  },
+  "slagelse-camping-outdoor": {
+    "siden": "2026-12-14",
+    "felter": [
+      "tider"
+    ]
+  },
   "struer-caravan": {
     "siden": "2026-12-07",
+    "felter": [
+      "tider"
+    ]
+  },
+  "vestsjaellands-campingcenter": {
+    "siden": "2026-12-14",
     "felter": [
       "tider"
     ]
