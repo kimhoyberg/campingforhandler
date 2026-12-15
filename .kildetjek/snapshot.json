@@ -28,7 +28,7 @@
  },
  "https://damsgaardscaravancenter.dk/": {
   "status": 200,
-  "hash": "8fa885e950db",
+  "hash": "ed6a873591e3",
   "tider": [
    "Kontakt os på tlf. +45 86 825 826 (hverdage kl. 10.00–17.00) eller på info@dccs.dk . Vi svarer inden for én hverdag.",
    "10:00 - 17:00",
@@ -38,6 +38,14 @@
   "maerker": [
    "Camp-Let",
    "Fendt"
+  ],
+  "ydelser": [
+   "værksted",
+   "gastest",
+   "fugttest",
+   "forsikringsskade",
+   "autocamper",
+   "brugte"
   ]
  },
  "https://damsgaardscaravancenter.dk/campingvogne/nye-campingvogne": {
@@ -576,10 +584,9 @@
  },
  "https://www.aabycamp.dk/udlejning/book-udlejningsautocamper/": {
   "status": 200,
-  "hash": "31a7140c6512",
+  "hash": "05cf4fb6bc40",
   "tider": [
    "Telefonen er åben mandag - fredag kl. 10 - 17 udenfor vores åbningstider send en mail.",
-   "- 2-3 Sovepladser.",
    "Fra fredag kl. 15.00 til fredag kl. 10.00",
    "Afhentning sker på den dato og det tidspunkt, der er angivet i lejekontrakten, som udgangspunkt fredag kl. 15.00.",
    "Aflevering skal ske på den dato og det tidspunkt, der er angivet i lejekontrakten, som udgangspunkt fredag senest kl. 10.00.",
@@ -657,9 +664,8 @@
  },
  "https://www.as-kcc.dk/autocamper": {
   "status": 200,
-  "hash": "0b754992e1d6",
+  "hash": "0dcf0de0bc3a",
   "tider": [
-   "2–3 sovepladser",
    "NY demovogn der kun har kørt 850 km. 1. reg dato 26-08-2025.",
    "10.00-17.00",
    "10.00-16.00",
@@ -1081,11 +1087,9 @@
  },
  "https://www.campingparken.dk/autocamperudlejning": {
   "status": 200,
-  "hash": "dc37e2f3fa0e",
+  "hash": "298a1658740a",
   "tider": [
    "Man-fre kl. 10-16, s øndag kl. 10-15",
-   "Uge: 12-25 og 34-43: Kr. 8.500 pr. uge",
-   "Uge 26-33: Kr. 12.000 pr. uge",
    "Autocamperne bliver udleveret i Camping Parken Herning, Tjelevej 10-12, 7400 Herning. I lejeperioden kan du parkere din personbil hos os (på eget ansvar).",
    "Tjelevej 10-12"
   ],
@@ -1185,9 +1189,9 @@
  },
  "https://www.caravansalg.dk/": {
   "status": 200,
-  "hash": "8808c8253fa8",
+  "hash": "268e9ae7c93d",
   "tider": [
-   "ÅBENT tirsdage og torsdage kl.12-17",
+   "Butikken er lukket og åbner igen mandag d.4/1 kl.12",
    "Åbningstider: Mandag, tirsdag, torsdag kl.12-17 | Fredag og søndag kl.11-15 | Lørdag lukket | onsdag lukket ..formiddag og onsdag åbent efter aftale"
   ],
   "maerker": [
@@ -1388,12 +1392,11 @@
  },
  "https://www.fredensborgcc.dk/vaerksted": {
   "status": 200,
-  "hash": "22467396525e",
+  "hash": "43ceea339060",
   "tider": [
    "Vi holder juleferie fra og med fredag d. 11. december 2026 Kl. 17.00",
    "til og med søndag d. 10. januar 2027.",
    "Vi åbner igen mandag d. 11. januar 2027. Kl. 10.00",
-   "Tagtykkelse 27-39 mm.",
    "MANDAG - TIRSDAG. KL. 10 TIL KL. 17.",
    "ONSDAG LUKKET.",
    "TORSDAG - FREDAG KL. 10 TIL KL. 17.",
@@ -1771,11 +1774,8 @@
  },
  "https://www.kais-caravan.dk/udlejning/": {
   "status": 200,
-  "hash": "414243311531",
+  "hash": "fcc343c404a6",
   "tider": [
-   "Fra 01/01 - 31/05: Pris pr. uge - inkl. 2100 km. Kr. 7.800,-",
-   "Fra 01/06 - 31/08: Pris pr. uge - inkl. 2100 km. Kr. 9.800,-",
-   "Fra 01/09 - 31/12: Pris pr. uge - inkl. 2100 km. Kr. 7.800,-",
    "En uges leje gælder fra fredag kl. 16:00 til og med fredag kl. 12:00",
    "09:00 - 17:30",
    "11:00 - 16:00"
@@ -1805,10 +1805,10 @@
  },
  "https://www.kg-camping.dk/": {
   "status": 200,
-  "hash": "946834fde5a2",
+  "hash": "f72895448f96",
   "tider": [
    "10:00 - 17:00",
-   "10:00 - 16:00"
+   "Nåede du det ikke - så er webshoppen er altid åben - Tom og Morten holder julestue den 22. december kl. 14-16."
   ],
   "maerker": [
    "Adria",
@@ -1821,18 +1821,16 @@
  },
  "https://www.kg-camping.dk/brugte-campingvogne": {
   "status": 200,
-  "hash": "04f1dd69c1db",
+  "hash": "c2069e9d209c",
   "tider": [
-   "10:00 - 17:00",
-   "10:00 - 16:00"
+   "10:00 - 17:00"
   ]
  },
  "https://www.kg-camping.dk/nye-campingvogne": {
   "status": 200,
-  "hash": "946834fde5a2",
+  "hash": "ef0f7b9d971d",
   "tider": [
-   "10:00 - 17:00",
-   "10:00 - 16:00"
+   "10:00 - 17:00"
   ],
   "maerker": [
    "Adria",
@@ -2279,9 +2277,8 @@
  },
  "https://www.nnsalgogservice.dk/teltvogne/": {
   "status": 200,
-  "hash": "7dba0c7a1a13",
+  "hash": "ff7420ad35d5",
   "tider": [
-   "Så her man får en ny teltvogn med anneks for kr. 120.000,- det er et super godt tilbud.",
    "10:00 - 17:00",
    "12:00 - 16:00",
    "07:30 - 15:30",
@@ -2957,15 +2954,12 @@
  },
  "https://www.vejlecaravans.dk/vaerksted/om-vaerkstedet/": {
   "status": 200,
-  "hash": "32791ed0d5e9",
+  "hash": "5578d3dedab8",
   "tider": [
    "Mandag - torsdag: 07.00 - 15.30",
    "Fredag: 07.00 - 14.45",
    "Mandag - torsdag: 10.00 - 15.30",
    "Fredag: 10.00 - 14.45",
-   "Vask af lille vogn 0 - 5 meter 995,00 kr. inkl. moms",
-   "Vask af Mellem vogn 5 - 6,5 meter 1495,00 kr. inkl. moms",
-   "Vask af stor vogn 6,5 – 7,5 meter 1795,00 kr. inkl. moms",
    "Rabat for DCU medlem fra 1/9 - 28/2 = 15% og fra 1/3 - 31/8 = 5%. Rabatten gælder kun for DCU eftersyn (U1-U2-U3-U4-U5).",
    "Weekend lukket i December",
    "Telefontid: 10:00 – 15:30"
@@ -2995,9 +2989,8 @@
  },
  "https://www.vonsildcamping.com/Autocampere/nye-autocampere": {
   "status": 200,
-  "hash": "9763c29a8367",
+  "hash": "607fa342e4ab",
   "tider": [
-   "• Sovepladser: 2–3 personer (enkeltsenge + mulighed for opredning i siddegruppe)",
    "Mandag-Fredag kl. 10.00-17.00",
    "Lørdag LUKKET",
    "Søndag kl. 10.00-16.00",

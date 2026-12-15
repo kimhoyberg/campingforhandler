@@ -18,7 +18,7 @@
     "fredag": "09:30-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
-    "note": "Særlige tider på helligdage står på hjemmesiden."
+    "note": "Juleferie fra 11. december 2026 kl. 17 til og med 3. januar 2027. Særlige tider på helligdage står på hjemmesiden."
   },
   "aabningstiderVaerksted": {
     "mandag": "07:00-16:00",
@@ -70,57 +70,57 @@
     {
       "url": "https://www.camping-specialisten.dk/",
       "hvad": "Telefon, e-mail, adresse",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/information/åbningstider/",
       "hvad": "Åbningstider butik og værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/information/historie/",
       "hvad": "Historie (butikken i Aarhus er lukket)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/campingvogne/nye/",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/autocampere/nye/",
       "hvad": "Nye autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/vaerksted/priser/",
       "hvad": "Gastest, fugttest, brugtvognstest",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/vaerksted/truma-partner/",
       "hvad": "Truma-partner",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/vaerksted/udekoerende-servicevogn/",
       "hvad": "Servicevogn",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/lej-en-autocamper/udlejning-af-autocamper/",
       "hvad": "Udlejning",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.camping-specialisten.dk/information/opbevaring-af-campingvogn/",
       "hvad": "Opbevaring",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://api.knaustabbert.de/api/dealer?country=DK",
       "hvad": "Fundet i Knaus Tabberts forhandlerliste",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -133,5 +133,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

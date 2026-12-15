@@ -18,7 +18,7 @@
     "fredag": "11:00-15:00",
     "loerdag": "lukket",
     "soendag": "11:00-15:00",
-    "note": "Indtil juleaften kun åbent tirsdag og torsdag 12–17. Formiddage og onsdag efter aftale."
+    "note": "Formiddage og onsdag efter aftale. Butikken holder lukket til mandag 4. januar 2027 kl. 12; køb af vogn kan aftales med Anders på 27 11 22 27."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -53,7 +53,7 @@
     {
       "url": "https://www.caravansalg.dk/",
       "hvad": "Mærker, brugte vogne, skader og værksted, åbningstider før jul",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://caravansalg.dk/campingvogne/",
@@ -71,5 +71,5 @@
       "tjekketDato": "2026-11-26"
     }
   ],
-  "sidstTjekket": "2026-11-26"
+  "sidstTjekket": "2026-12-15"
 }

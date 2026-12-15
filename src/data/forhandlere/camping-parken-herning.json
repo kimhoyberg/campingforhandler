@@ -18,7 +18,7 @@
     "fredag": "10:00-16:00",
     "loerdag": "lukket",
     "soendag": "10:00-15:00",
-    "note": "Gælder salg og butik."
+    "note": "Gælder salg og butik. I december viser hjemmesiden ingen faste tider, og salgsafdelingen står som lukket. Ring før besøg."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -68,47 +68,47 @@
     {
       "url": "https://www.campingparken.dk/",
       "hvad": "Adresse, telefon, e-mail, CVR, medlemskaber (sidefod)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.campingparken.dk/kontakt-os/kontakt-salg/",
       "hvad": "Åbningstider salg",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.campingparken.dk/vaerksted/kontakt-og-aabningstider/",
       "hvad": "Åbningstider værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.campingparken.dk/kontakt-os/firmaprofil/",
       "hvad": "Autoriserede mærker",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.campingparken.dk/vaerksted/dcu-test-og-servicecenter/",
       "hvad": "DCU-testcenter, gastest, fugttest, brugtvognstest",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.campingparken.dk/vaerksted/skadecenter/",
       "hvad": "Forsikringsskader på alle mærker",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.campingparken.dk/autocamperudlejning",
       "hvad": "Udlejning af autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.campingparken.dk/campingvogne/brugte-campingvogne/",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.campingparken.dk/kontakt-os/camping-parkens-historie/",
       "hvad": "Historie (start i begyndelsen af 1960'erne)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -121,5 +121,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

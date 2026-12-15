@@ -28,7 +28,7 @@
     "fredag": "07:30-16:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Værkstedet ligger på Ferskenvej 5. Tiderne gælder 1. september – 28. februar; fra 1. marts til 31. august til 17.00."
+    "note": "Værkstedet ligger på Ferskenvej 5. Tiderne gælder 1. september – 28. februar; fra 1. marts til 31. august til 17.00. Juleferie 12. december – 3. januar."
   },
   "nyeMaerkerCampingvogne": [
     "Adria",
@@ -64,42 +64,42 @@
     {
       "url": "https://www.moellegaarden.dk/",
       "hvad": "Adresse, telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.moellegaarden.dk/om-os/åbningstider/",
       "hvad": "Åbningstider butik og værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.moellegaarden.dk/campingvogn/vore-vognmaerker/",
       "hvad": "Mærker",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.moellegaarden.dk/om-os/firmaets-historie/",
       "hvad": "Historie (første annonce i 1968)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.moellegaarden.dk/vaerksted/velkommen/",
       "hvad": "Værksted og DCU-testcenter",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.moellegaarden.dk/vaerksted/hvorfor-og-hvordan/",
       "hvad": "Gastest, fugttest, mover",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.moellegaarden.dk/vaerksted/skadecenter/",
       "hvad": "Forsikringsskader",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.moellegaarden.dk/inspiration/servicetur-til-campingpladser/",
       "hvad": "Servicevogn til campingpladser",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -112,5 +112,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

@@ -18,7 +18,7 @@
     "fredag": "11:00-16:30",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Fra sidefoden på hjemmesiden. Kontaktsiden viser også weekendtider for sæsonen, som ikke stemmer overens. Telefon og e-mail er fælles med Viborg."
+    "note": "Fra sidefoden på hjemmesiden. Juleferie til og med mandag 11. januar 2027. Kontaktsiden viser også weekendtider for sæsonen, som ikke stemmer overens. Telefon og e-mail er fælles med Viborg."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -47,22 +47,22 @@
     {
       "url": "https://viborg-caravancenter.dk/",
       "hvad": "Adresse, butikken i Struer, køb, salg og reparation",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://viborg-caravancenter.dk/kontakt",
       "hvad": "Åbningstider, telefon, e-mail",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://viborg-caravancenter.dk/campingvogne",
       "hvad": "Vogne, der står i Struer (nye Hobby og brugte)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.proff.dk/firma/viborg-caravan-center-aps/viborg/detailhandel/0605M2I10MN",
       "hvad": "CVR-nummer (samme firma som Viborg; Proff, set i søgeresultat)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "type": "redaktion",
@@ -81,5 +81,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

@@ -18,7 +18,7 @@
     "fredag": "10:00-17:00",
     "loerdag": "10:00-14:00",
     "soendag": "10:00-14:00",
-    "note": "Helligdage 10–14. Lukket alle lørdage fra 1. oktober 2026 til 1. februar 2027."
+    "note": "Helligdage 10–14. Lukket alle lørdage fra 1. oktober 2026 til 1. februar 2027. Juleferie 12. december 2026 – 3. januar 2027; ring til Mickhael på 30 52 03 15 på hverdage 10–15 for fremvisning."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -56,32 +56,32 @@
     {
       "url": "https://www.vs-camping.dk/",
       "hvad": "Ydelser, mover-montering, vintertider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.vs-camping.dk/kontakt/",
       "hvad": "Adresse, telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.vs-camping.dk/nye-modeller/",
       "hvad": "Nye mærker",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.vs-camping.dk/vaerksted/",
       "hvad": "Værkstedets ydelser",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.vs-camping.dk/om-os/",
       "hvad": "Historie, start i 2003",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://weinsberg.com/en-uk/support/dealer-search/dealers/vestsjaellands-campingcenter-aps-536b60747f/",
       "hvad": "Weinsberg forhandlersøgning (adresse bekræftet)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -94,5 +94,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

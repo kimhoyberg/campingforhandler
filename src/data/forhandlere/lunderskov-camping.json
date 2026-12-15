@@ -18,7 +18,7 @@
     "fredag": "09:00-17:00",
     "loerdag": "lukket",
     "soendag": "10:00-16:00",
-    "note": "Salgsafdelingen. Juleferie fra 11. december 2026 kl. 12 til 4. januar 2027 kl. 9. Helligdage 10–16."
+    "note": "Salgsafdelingen. Juleferie til 4. januar 2027 kl. 9. Helligdage 10–16."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -64,32 +64,32 @@
     {
       "url": "https://www.lunderskovcamping.dk/",
       "hvad": "Telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-12-04"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.lunderskovcamping.dk/information/kontakt",
       "hvad": "Åbningstider salg og værksted",
-      "tjekketDato": "2026-12-04"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.lunderskovcamping.dk/information/om-os",
       "hvad": "Medlem af Camping Outdoor Danmark",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.lunderskovcamping.dk/campingvogne/campingvogne-nye",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.lunderskovcamping.dk/Page31/vaerksted",
       "hvad": "Værksted, forsikringsskader",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.lunderskovcamping.dk/information/vinteropbevaring",
       "hvad": "Vinteropbevaring",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -102,5 +102,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-12-04"
+  "sidstTjekket": "2026-12-15"
 }

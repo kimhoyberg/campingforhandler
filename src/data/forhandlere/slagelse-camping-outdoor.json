@@ -18,7 +18,7 @@
     "fredag": null,
     "loerdag": null,
     "soendag": null,
-    "note": "Ukendt. Hjemmesiden viser åbningstiderne med et script, som ikke kunne læses. Ring før besøg."
+    "note": "Ukendt. Hjemmesiden viser åbningstiderne med et script, som ikke kunne læses. Julelukket 23. december 2026 – 3. januar 2027. Ring før besøg."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -54,62 +54,62 @@
     {
       "url": "https://www.slagelsecamping.dk/",
       "hvad": "Forside",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/kontakt/",
       "hvad": "Kontakt",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/campingvogne/nye-campingvogne/",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/campingvogne/brugte-campingvogne/",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/autocamper/benimar/",
       "hvad": "Benimar autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/autocamper/hobby/",
       "hvad": "Hobby autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/camplet/alle-teltvogne/",
       "hvad": "Camp-Let teltvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/leje/",
       "hvad": "Udlejning af autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/info/vinteropbevaring/",
       "hvad": "Vinteropbevaring",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/vaerksted/vaerksted/",
       "hvad": "Værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.slagelsecamping.dk/camping/vaerksted/test-af-truma-xt-mover/",
       "hvad": "Mover",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://data.hobby-caravan.de/dk/api/dealers",
       "hvad": "Fundet i Hobbys forhandlerliste",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -122,5 +122,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

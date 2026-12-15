@@ -16,9 +16,9 @@
     "onsdag": "10:00-17:00",
     "torsdag": "10:00-17:00",
     "fredag": "10:00-17:00",
-    "loerdag": null,
-    "soendag": null,
-    "note": "Weekendtider står ikke fast på siden. Julelukket 5. december – 4. januar."
+    "loerdag": "10:00-15:00",
+    "soendag": "10:00-15:00",
+    "note": "Helligdage 10–15. Julelukket til 4. januar 2027 kl. 10."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -51,42 +51,42 @@
     {
       "url": "https://www.hbcc.dk/",
       "hvad": "Telefon, e-mail, åbningstider, Sun Living",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.hbcc.dk/om-os/kontakt/",
       "hvad": "Kontakt",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.hbcc.dk/campingvogne/adria/",
       "hvad": "Adria",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.hbcc.dk/campingvogne/fendt/",
       "hvad": "Fendt",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.hbcc.dk/campingvogne/brugte-campingvogne/",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.hbcc.dk/autocampere/alle-autocampere/",
       "hvad": "Autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.hbcc.dk/vaerksted/",
       "hvad": "Værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://dk.adria-mobil.com/find-forhandler",
       "hvad": "Fundet i Adrias forhandlerliste",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -99,5 +99,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

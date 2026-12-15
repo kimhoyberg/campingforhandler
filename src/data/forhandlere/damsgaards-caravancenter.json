@@ -16,11 +16,20 @@
     "onsdag": "10:00-17:00",
     "torsdag": "10:00-17:00",
     "fredag": "10:00-17:00",
-    "loerdag": "10:00-16:00",
-    "soendag": "11:00-16:00",
-    "note": "Fra forhandlerens profil på DBA. Egen hjemmeside viser ikke tiderne i tekstform."
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "note": "Gælder butikken. Telefonen er åben på hverdage 10–17."
   },
-  "aabningstiderVaerksted": null,
+  "aabningstiderVaerksted": {
+    "mandag": "10:00-16:00",
+    "tirsdag": "10:00-16:00",
+    "onsdag": "10:00-16:00",
+    "torsdag": "10:00-16:00",
+    "fredag": "10:00-14:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "note": null
+  },
   "nyeMaerkerCampingvogne": [
     "Fendt"
   ],
@@ -53,32 +62,32 @@
   "kilder": [
     {
       "url": "https://damsgaardscaravancenter.dk/",
-      "hvad": "Mærker, webshop, medlemskab",
-      "tjekketDato": "2026-11-24"
+      "hvad": "Mærker, webshop, medlemskab, åbningstider for butik og værksted",
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://damsgaardscaravancenter.dk/information/om-os",
       "hvad": "Historie (grundlagt 2002), Truma-partner",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://damsgaardscaravancenter.dk/campingvogne/nye-campingvogne",
       "hvad": "Nye Fendt",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://damsgaardscaravancenter.dk/vaerksted/service-og-eftersyn",
       "hvad": "Gastest, fugttest, telefon",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://damsgaardscaravancenter.dk/vaerksted/forsikringsskader",
       "hvad": "Forsikringsskader på alle mærker",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dba.dk/mobility/item/26575498",
-      "hvad": "Åbningstider, CVR, link til hjemmeside (DBA-forhandlerprofil)",
+      "hvad": "CVR, link til hjemmeside (DBA-forhandlerprofil)",
       "tjekketDato": "2026-11-24"
     },
     {
@@ -92,5 +101,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

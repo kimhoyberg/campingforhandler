@@ -17,8 +17,8 @@
     "torsdag": "09:30-17:00",
     "fredag": "09:30-17:00",
     "loerdag": "lukket",
-    "soendag": "lukket",
-    "note": "Vintertider fra 1. november 2026. Juleferie 12. december 2026 – 3. januar 2027."
+    "soendag": "12:00-16:00",
+    "note": "Juleferie 12. december 2026 – 3. januar 2027. Tiderne gælder fra 4. januar 2027."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -68,47 +68,47 @@
     {
       "url": "https://www.le-camping.dk/",
       "hvad": "Mærker, adresse, telefon, etableret 1961",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.le-camping.dk/om-os/kontakt-os/",
       "hvad": "Kontakt og e-mail",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.le-camping.dk/om-os/åbningstider/",
       "hvad": "Åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.le-camping.dk/vaerksted/vaerkstedet-generelt/",
       "hvad": "Værksted, tider, DCU-værksted, ydelser",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.le-camping.dk/vaerksted/forsikringsskader/",
       "hvad": "Forsikringsskader",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.le-camping.dk/vaerksted/service-paa-campingpladsen/",
       "hvad": "Udekørende service",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.le-camping.dk/om-os/opbevaring-af-campingvogne-eller-autocampere/",
       "hvad": "Opbevaring",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.le-camping.dk/om-os/medlem-af-camping-outdoor-danmark/",
       "hvad": "Brancheforening",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.degulesider.dk/le+camping+frederikshavn/66208225/firma",
       "hvad": "CVR-nummer (De Gule Sider, sidste udvej; set i søgeresultat, ikke bekræftet i CVR)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -121,5 +121,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

@@ -18,7 +18,7 @@
     "fredag": "09:00-17:30",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
-    "note": null
+    "note": "Julelukket fra fredag 18. december kl. 12 til 4. januar."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -54,37 +54,37 @@
     {
       "url": "https://www.kais-caravan.dk/",
       "hvad": "Mærker, kontakt, CVR",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.kais-caravan.dk/om-os/find-os/",
       "hvad": "Adresse og åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.kais-caravan.dk/campingvogne/nye-og-brugte-campingvogne/",
       "hvad": "Nye og brugte campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.kais-caravan.dk/autocampere/nye-og-brugte-autocampere/",
       "hvad": "Autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.kais-caravan.dk/udlejning/",
       "hvad": "Udlejning",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.kais-caravan.dk/vaerksted/",
       "hvad": "Værksted, gastest, fugttest, forsikringsskader",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://api.knaustabbert.de/api/dealer?country=DK",
       "hvad": "Fundet i Knaus Tabberts forhandlerliste",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -97,5 +97,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

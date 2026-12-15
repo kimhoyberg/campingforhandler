@@ -57,32 +57,32 @@
     {
       "url": "https://www.vonsildcamping.com/",
       "hvad": "Telefon, e-mail, åbningstider, siden 1964",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.vonsildcamping.com/campingvogne/maerker",
       "hvad": "Mærker",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.vonsildcamping.com/Autocampere/nye-autocampere",
       "hvad": "Nye autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.vonsildcamping.com/campingvogne/brugte-campingvogne",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.vonsildcamping.com/vaerksted",
       "hvad": "Værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://api.knaustabbert.de/api/dealer?country=DK",
       "hvad": "Fundet i Knaus Tabberts forhandlerliste",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -95,5 +95,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

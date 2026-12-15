@@ -18,7 +18,7 @@
     "fredag": "10:00-16:30",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Lukket i weekenden resten af 2026. Siden viser også weekendtider for sæsonen, som ikke stemmer overens."
+    "note": "Lukket i weekenden resten af 2026. Juleferie til og med mandag 11. januar 2027. Siden viser også weekendtider for sæsonen, som ikke stemmer overens."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -52,27 +52,27 @@
     {
       "url": "https://viborg-caravancenter.dk/",
       "hvad": "Adresser, siden 1986, weekendlukket, lager",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://viborg-caravancenter.dk/kontakt",
       "hvad": "Telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://viborg-caravancenter.dk/værksted",
       "hvad": "Værkstedets ydelser og priser",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://viborg-caravancenter.dk/campingvogne",
       "hvad": "Nye og brugte vogne på lager",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.proff.dk/firma/viborg-caravan-center-aps/viborg/detailhandel/0605M2I10MN",
       "hvad": "CVR-nummer og stiftet 1986 (Proff, set i søgeresultat)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -91,5 +91,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }

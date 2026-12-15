@@ -18,7 +18,7 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "10:00-16:00",
-    "note": "Lørdag og helligdage normalt 10–16, men lørdagslukket september–december (undtagen ved åbent hus)."
+    "note": "Lørdag og helligdage normalt 10–16, men lørdagslukket september–december (undtagen ved åbent hus). Juleferie fra 16. december 2026 til 4. januar 2027."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -64,22 +64,22 @@
     {
       "url": "https://www.kg-camping.dk/",
       "hvad": "Mærker, åbningstider, telefon",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.kg-camping.dk/om-os/kontakt/",
       "hvad": "Åbningstider butik og værksted, e-mail",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.kg-camping.dk/nye-campingvogne",
       "hvad": "Autoriserede mærker, medlemskab",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.kg-camping.dk/brugte-campingvogne",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-15"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -92,5 +92,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-15"
 }
