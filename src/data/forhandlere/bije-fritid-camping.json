@@ -18,7 +18,7 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "10:00-16:00",
-    "note": "Lavsæson 1. september – 31. marts. I højsæsonen (1. april – 31. august) også åbent lørdag 10–14. Weekendlukket i december."
+    "note": "Lavsæson 1. september – 31. marts. I højsæsonen (1. april – 31. august) også åbent lørdag 10–14. Weekendlukket i december og juleferie 12. december 2026 – 3. januar 2027."
   },
   "aabningstiderVaerksted": {
     "mandag": "07:30-15:30",
@@ -69,37 +69,37 @@
     {
       "url": "https://www.bije.dk/",
       "hvad": "Mærker, adresse, telefon, e-mail, CVR",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bije.dk/kontakt/aabningstider",
       "hvad": "Åbningstider butik og værksted, CVR",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bije.dk/camping-vaerksted-nordsjaelland",
       "hvad": "Værksted, DCU-testcenter, forsikringsskader",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bije.dk/camping-vaerksted-nordsjaelland/priser",
       "hvad": "DCU-tests: gastest, fugttest, brugtvognstest, vejning",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bije.dk/camping-vaerksted-nordsjaelland/truma-servicepartner",
       "hvad": "Truma-service og movere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bije.dk/autocamper-udlejning",
       "hvad": "Udlejning af autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bije.dk/maerker/Hobby-campingvogne-autocampere",
       "hvad": "Hobby campingvogne og autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -112,5 +112,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-16"
 }

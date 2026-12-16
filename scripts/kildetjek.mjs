@@ -39,8 +39,8 @@ const YDELSER = ['værksted', 'dcu', 'gastest', 'fugttest', 'forsikringsskade', 
 const DAG = /\b(mandag|tirsdag|onsdag|torsdag|fredag|lørdag|søndag|hverdage|weekend|helligdag|man|tirs|ons|tors|fre|lør|søn)\b/i;
 // Linjer der skifter efter klokken ("I dag: 10–17", "Vi har lukket – på gensyn torsdag", "Åbner 10:00 onsdag")
 const DYNAMISK = /\b(dato:|i ?dag|i ?morgen|på gensyn|åbner kl|åbner \d|åben til|åbent indtil|åbent nu|lukker om|har lukket|vi har åben|lukket ·)/i;
-// Linjer med mål eller antal ("Sovepladser: 2–3 personer") ligner tidsrum, men er det ikke.
-const IKKE_TID = /sovepladser|personer|meter|\bkr\.?\s*\d|\d,-\s*kr\b|\bpers\b|\bkg\b|\bcm\b|\bmm\b/i;
+// Linjer med mål, antal eller bildata ("Sovepladser: 2–3 personer", "1. reg dato 26-08-2025") ligner tidsrum, men er det ikke.
+const IKKE_TID = /sovepladser|personer|meter|\bkm\b|reg\.? ?dato|\bkr\.?\s*\d|\d,-\s*kr\b|\bpers\b|\bkg\b|\bcm\b|\bmm\b/i;
 const TIDSRUM = /\b\d{1,2}(?:[.:]\d{2})?\s*(?:-|–|til)\s*\d{1,2}(?:[.:]\d{2})?\b/;
 
 async function hent(url) {

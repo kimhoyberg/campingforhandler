@@ -18,7 +18,7 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
-    "note": null
+    "note": "Juleferie 11. december 2026 – 3. januar 2027. Åbent igen 4. januar kl. 10; fremvisning efter aftale."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -43,7 +43,7 @@
     "Giottiline"
   ],
   "teltvogne": null,
-  "saelgerBrugte": null,
+  "saelgerBrugte": true,
   "saelgerAutocampere": true,
   "vaerksted": true,
   "ydelser": [
@@ -65,32 +65,32 @@
     {
       "url": "https://www.bronderslevcaravan.dk/",
       "hvad": "Adresse, telefon, e-mail, CVR, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bronderslevcaravan.dk/vaerksted/åbningstider/",
       "hvad": "Værkstedets åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bronderslevcaravan.dk/vaerksted/service-og-reparation/",
       "hvad": "Service, gastest, fugttest",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bronderslevcaravan.dk/vaerksted/forsikringsskade/",
       "hvad": "Forsikringsskader",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bronderslevcaravan.dk/campingvogne/campingvogne/",
-      "hvad": "Mærker: campingvogne",
-      "tjekketDato": "2026-11-24"
+      "hvad": "Mærker: campingvogne, nye og brugte vogne",
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://www.bronderslevcaravan.dk/autocampere/autocampere/",
       "hvad": "Mærker: autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-16"
     },
     {
       "url": "https://api.knaustabbert.de/api/dealer?country=DK",
@@ -108,5 +108,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-16"
 }
