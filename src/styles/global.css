@@ -1006,3 +1006,22 @@ main {
 .tjek li {
   margin-bottom: 0.5rem;
 }
+
+/* Mobil: "Nærmest dig" står øverst, før de fire filtre */
+@media (max-width: 39.99rem) {
+  .filter {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .filter .naer {
+    order: -1;
+    margin: 0 0 1.25rem;
+  }
+
+  .filter .naer label {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+}
