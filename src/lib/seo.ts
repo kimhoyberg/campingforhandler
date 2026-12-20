@@ -9,6 +9,9 @@ export const abs = (path: string) => new URL(BASE + path, import.meta.env.SITE).
 /** Fjerner undermappen fra en sti, så den kan bruges med abs(). */
 export const udenBase = (pathname: string) => (BASE && pathname.startsWith(BASE) ? pathname.slice(BASE.length) || '/' : pathname);
 
+/** Udgiveren af siden – bruges i WebSite og artikler. */
+export const UDGIVER = { '@type': 'Organization', name: 'OffMode' };
+
 export interface Crumb {
   navn: string;
   url: string;
@@ -84,6 +87,10 @@ export function businessLd(d: Forhandler) {
   if (d.hjemmeside) ld.sameAs = [d.hjemmeside];
   if (d.cvr) ld.vatID = `DK${d.cvr}`;
   if (d.etableret) ld.foundingDate = String(d.etableret);
+  const brands = [...new Set([...(d.nyeMaerkerCampingvogne ?? []), ...(d.nyeMaerkerAutocampere ?? []), ...(d.teltvogne ?? [])])];
+  if (brands.length) ld.brand = brands.map((name) => ({ '@type': 'Brand', name }));
+  ld.hasMap = `https://www.google.com/maps/search/?api=1&query=${d.breddegrad},${d.laengdegrad}`;
+  ld.mainEntityOfPage = { '@type': 'WebPage', '@id': url, dateModified: d.sidstTjekket, inLanguage: 'da-DK' };
   // Har forhandleren ændret tiderne, uden at de er rettet her, giver vi ikke Google de gamle tider.
   const hours = aabneAendringer(d).includes('tider') ? [] : openingHoursLd(d.aabningstider);
   if (hours.length) ld.openingHoursSpecification = hours;

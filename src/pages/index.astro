@@ -4,7 +4,7 @@ import DealerList from '../components/DealerList.astro';
 import RelatedLinks from '../components/RelatedLinks.astro';
 import { forhandlere, maerker, regioner, forhandlereForMaerke, forhandlereForRegion, antal } from '../lib/data';
 import { services, forhandlereForService } from '../lib/services';
-import { itemListLd, abs } from '../lib/seo';
+import { itemListLd, abs, UDGIVER } from '../lib/seo';
 import { SITE } from '../config';
 
 const aktiveMaerker = maerker.filter((m) => forhandlereForMaerke(m).length > 0);
@@ -21,6 +21,8 @@ const website = {
   name: SITE.navn,
   url: abs('/'),
   inLanguage: 'da-DK',
+  description,
+  publisher: UDGIVER,
 };
 ---
 

@@ -49,3 +49,29 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Fortæl Bing og andre IndexNow-søgemaskiner om sider, der er ændret de seneste to døgn.
+  # (Bing bruges også af flere AI-søgninger.) Fejler det, påvirker det ikke udrulningen.
+  indexnow:
+    needs: deploy
+    if: vars.CUSTOM_DOMAIN
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Send ændrede adresser til IndexNow
+        env:
+          HOST: ${{ vars.CUSTOM_DOMAIN }}
+          KEY: a58fa4c319cfce20f18c929618109417
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request, datetime
+          host, key = os.environ['HOST'], os.environ['KEY']
+          xml = urllib.request.urlopen(f'https://{host}/sitemap.xml', timeout=30).read().decode()
+          graense = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
+          urls = [u for u, d in re.findall(r'<loc>(.*?)</loc><lastmod>(.*?)</lastmod>', xml) if d >= graense]
+          print(len(urls), 'ændrede sider')
+          if urls:
+              body = json.dumps({'host': host, 'key': key, 'keyLocation': f'https://{host}/{key}.txt', 'urlList': urls}).encode()
+              req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+              print('IndexNow svarede', urllib.request.urlopen(req, timeout=30).status)
+          PY

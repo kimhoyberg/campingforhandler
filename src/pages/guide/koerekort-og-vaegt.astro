@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { abs } from '../../lib/seo';
+import { abs, UDGIVER } from '../../lib/seo';
 
 const title = 'Hvor tung en campingvogn må du trække? Kørekort, vægt og beregner';
 const description =
@@ -32,6 +32,8 @@ const jsonLd = [
     inLanguage: 'da-DK',
     dateModified: opdateret,
     mainEntityOfPage: abs(url),
+    author: UDGIVER,
+    publisher: UDGIVER,
   },
   {
     '@context': 'https://schema.org',

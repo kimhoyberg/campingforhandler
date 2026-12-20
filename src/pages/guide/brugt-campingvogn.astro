@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { abs } from '../../lib/seo';
+import { abs, UDGIVER } from '../../lib/seo';
 import { forhandlereForService, serviceBySlug } from '../../lib/services';
 
 const title = 'Køb af brugt campingvogn: tjekliste og dine rettigheder';
@@ -22,6 +22,8 @@ const jsonLd = [
     inLanguage: 'da-DK',
     dateModified: opdateret,
     mainEntityOfPage: abs(url),
+    author: UDGIVER,
+    publisher: UDGIVER,
   },
 ];
 ---
