@@ -1,0 +1,91 @@
+---
+import Base from '../../layouts/Base.astro';
+import { abs } from '../../lib/seo';
+import { forhandlereForService, serviceBySlug } from '../../lib/services';
+
+const title = 'Køb af brugt campingvogn: tjekliste og dine rettigheder';
+const description =
+  'Det skal du tjekke, før du køber en brugt campingvogn: fugt, gas, dæk, papirer og restgæld. Plus hvad reklamationsretten dækker hos en forhandler.';
+const opdateret = '2026-12-20';
+const url = '/guide/brugt-campingvogn/';
+const dcu = serviceBySlug('dcu-testcenter');
+const fugt = serviceBySlug('fugttest');
+const antalDcu = dcu ? forhandlereForService(dcu).length : 0;
+const antalFugt = fugt ? forhandlereForService(fugt).length : 0;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'Køb af brugt campingvogn: tjekliste og dine rettigheder',
+    description,
+    inLanguage: 'da-DK',
+    dateModified: opdateret,
+    mainEntityOfPage: abs(url),
+  },
+];
+---
+
+<Base
+  {title}
+  {description}
+  crumbs={[
+    { navn: 'Forside', url: '/' },
+    { navn: 'Guides', url: '/guide/' },
+    { navn: 'Brugt campingvogn', url },
+  ]}
+  {jsonLd}
+>
+  <h1>Køb af brugt campingvogn</h1>
+  <p class="lead">
+    En brugt vogn kan være en god handel. Brug et kvarter på tjeklisten, og få vognen testet, før du skriver under.
+  </p>
+
+  <h2>Tjekliste når du ser vognen</h2>
+  <ul class="tjek">
+    <li><strong>Fugt.</strong> Det vigtigste punkt. Mærk efter bløde vægge og gulv, især i hjørner, under vinduer og ved lemme. Se efter skjolder og lugt efter muggen luft.</li>
+    <li><strong>Udvendigt.</strong> Revner, buler og utætte fuger på tag og samlinger. Se under vognen efter rust på stel og trækstang.</li>
+    <li><strong>Dæk.</strong> Gamle dæk kan se fine ud. Find produktionsdatoen på siden af dækket.</li>
+    <li><strong>Gas, el og vand.</strong> Tænd for køleskab, komfur, varme og vandpumpe. Prøv lys og stikkontakter.</li>
+    <li><strong>Lys og bremser.</strong> Kobl vognen på og tjek alle lygter. Prøv håndbremsen og påløbsbremsen.</li>
+    <li><strong>Servicebog.</strong> Er vognen blevet efterset? Spørg også til tidligere reparationer.</li>
+    <li><strong>Fortelt og udstyr.</strong> Følger der fortelt eller mover med, så slå teltet op og prøv moveren.</li>
+    <li><strong>Vægt.</strong> Passer vognens tilladte totalvægt til din bil og dit kørekort? <a href="/guide/koerekort-og-vaegt/">Brug beregneren</a>.</li>
+  </ul>
+
+  <h2>Få den testet</h2>
+  <p>
+    Et testcenter eller et værksted kan måle fugt og tjekke gas, dæk, lys og bremser – det, du ikke selv kan se. Viser testen
+    fejl, kan du kræve dem rettet eller forhandle prisen ned.
+  </p>
+  <p>
+    Se de {antalDcu} <a href="/service/dcu-testcenter/">forhandlere med DCU-testcenter</a> og de {antalFugt}
+    <a href="/service/fugttest/">forhandlere, der laver fugttest</a>.
+  </p>
+
+  <h2>Tjek for restgæld</h2>
+  <p>
+    Gæld i en vogn følger med vognen, hvis den er tinglyst. Slå vognens stelnummer op på
+    <a href="https://www.tinglysning.dk/" rel="noopener">tinglysning.dk</a>. Er der gæld, så bed sælger om kvittering fra
+    långiveren for, at gælden er betalt, før du betaler.
+  </p>
+
+  <h2>Forhandler eller privat?</h2>
+  <p>
+    Køber du hos en forhandler, har du altid reklamationsret – også på en brugt vogn. Det kan forhandleren ikke skrive sig ud af
+    med "købt som beset". Vil forhandleren undgå at hæfte for en bestemt fejl, skal den fejl stå konkret i aftalen, og du skal
+    acceptere netop den. Ved privat handel gælder det ikke på samme måde.
+  </p>
+  <p>
+    FDM har et
+    <a href="https://fdm.dk/guides/teknik-og-udstyr/guide-til-koeb-af-brugt-campingvogn" rel="noopener"
+      >tillæg til forhandlerens slutseddel</a
+    >, som du kan bruge, når du skriver under.
+  </p>
+
+  <p class="small" style="margin-top:2rem">
+    Vejledende oversigt – ikke juridisk rådgivning. Bygger blandt andet på FDM's guide til køb af brugt campingvogn. Sidst tjekket 20.
+    december 2026.
+  </p>
+  <p><a href="/service/brugte-campingvogne/">Forhandlere med brugte vogne</a> · <a href="/guide/">Flere guides</a></p>
+</Base>

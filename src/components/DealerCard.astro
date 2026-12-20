@@ -12,6 +12,8 @@ const { d } = Astro.props;
 const maerker = maerkerFor(d);
 const services = servicesFor(d).map((s) => s.slug);
 const region = regionByNavn(d.region);
+// Åben på dagen ifølge de faste tider (ikke "lukket" og ikke ukendt).
+const aaben = (t: string | null) => (t && t !== 'lukket' ? '1' : '0');
 
 const features = [
   d.vaerksted === true && { icon: 'vaerksted' as const, text: 'Værksted' },
@@ -27,9 +29,13 @@ const features = [
   data-maerker={maerker.map((m) => maerkeByNavn(m)?.slug).join(' ')}
   data-region={region.slug}
   data-services={services.join(' ')}
+  data-loer={aaben(d.aabningstider.loerdag)}
+  data-soen={aaben(d.aabningstider.soendag)}
+  data-lat={d.breddegrad}
+  data-lon={d.laengdegrad}
 >
   <h3><a href={`/forhandler/${d.slug}/`}>{d.navn}</a></h3>
-  <p class="place">{d.by} · {d.region}</p>
+  <p class="place">{d.by} · {d.region}<span class="afstand"></span></p>
   {
     maerker.length > 0 ? (
       <ul class="chips" aria-label="Nye mærker">

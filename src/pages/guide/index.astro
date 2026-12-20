@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = 'Guides til køb af campingvogn';
+const description = 'Korte guides om kørekort, vægt og køb af brugt campingvogn – med beregner for bil og vogn.';
+const guides = [
+  {
+    url: '/guide/koerekort-og-vaegt/',
+    navn: 'Hvor tung en campingvogn må du trække?',
+    tekst: 'Kørekort B, B+ og BE forklaret kort – med en beregner for din bil og vogn. Også om elbil og campingvogn.',
+  },
+  {
+    url: '/guide/brugt-campingvogn/',
+    navn: 'Køb af brugt campingvogn',
+    tekst: 'Tjekliste til fremvisningen, test for fugt, restgæld og dine rettigheder hos en forhandler.',
+  },
+];
+---
+
+<Base {title} {description} crumbs={[{ navn: 'Forside', url: '/' }, { navn: 'Guides', url: '/guide/' }]}>
+  <h1>Guides</h1>
+  <p class="lead">Det, der er godt at vide, før du køber campingvogn.</p>
+  <ul class="cards">
+    {
+      guides.map((g) => (
+        <li class="card">
+          <h3>
+            <a href={g.url}>{g.navn}</a>
+          </h3>
+          <p>{g.tekst}</p>
+        </li>
+      ))
+    }
+  </ul>
+</Base>

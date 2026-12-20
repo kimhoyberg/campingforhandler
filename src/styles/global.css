@@ -494,6 +494,54 @@ a.chip:hover {
 }
 
 /* Filter */
+.naer {
+  margin-top: 0.75rem;
+}
+
+.naer label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.naer-felt {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.naer input,
+.beregner input,
+.beregner select {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.04);
+  padding: 0.6rem 0.85rem;
+  min-height: 48px;
+}
+
+.naer input {
+  flex: 1 1 10rem;
+  max-width: 16rem;
+}
+
+.naer input:focus-visible,
+.beregner input:focus-visible,
+.beregner select:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.naer .small {
+  margin: 0.35rem 0 0;
+}
+
 .filter {
   margin: 1.5rem 0 0.5rem;
 }
@@ -650,7 +698,17 @@ a.chip:hover {
 
 @media (min-width: 40rem) {
   .filter fieldset {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filter legend {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 64rem) {
+  .filter fieldset {
+    grid-template-columns: repeat(4, 1fr);
   }
 
   .filter legend {
@@ -886,4 +944,65 @@ main {
 
 [hidden] {
   display: none !important;
+}
+
+/* Guides og beregner */
+.beregner .felter {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 40rem) {
+  .beregner .felter {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.beregner label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.beregner input,
+.beregner select {
+  width: 100%;
+}
+
+.beregner .svar {
+  margin-top: 1rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.75rem;
+}
+
+.svar p {
+  max-width: none;
+  margin: 0.4rem 0;
+}
+
+.svar .stor {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.svar .ok::first-letter {
+  color: var(--accent);
+}
+
+.svar .nej {
+  color: var(--warn-text);
+}
+
+.faq dt {
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.faq dd {
+  margin: 0.25rem 0 0;
+}
+
+.tjek li {
+  margin-bottom: 0.5rem;
 }

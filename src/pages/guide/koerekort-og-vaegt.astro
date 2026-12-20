@@ -1,0 +1,258 @@
+---
+import Base from '../../layouts/Base.astro';
+import { abs } from '../../lib/seo';
+
+const title = 'Hvor tung en campingvogn må du trække? Kørekort, vægt og beregner';
+const description =
+  'Se om din bil og dit kørekort må trække campingvognen. Reglerne for B, B+ og BE forklaret kort – og en beregner, der regner det ud for dig.';
+const opdateret = '2026-12-20';
+const url = '/guide/koerekort-og-vaegt/';
+
+const faq = [
+  {
+    q: 'Hvor tung en campingvogn må jeg trække med et almindeligt B-kørekort?',
+    a: 'Op til 750 kg tilladt totalvægt, hvis bilen må trække det. Er vognen tungere, må bilens og vognens tilladte totalvægt tilsammen højst være 3.500 kg.',
+  },
+  {
+    q: 'Hvad giver B+ (kode 96)?',
+    a: 'Med B+ må bilens og vognens tilladte totalvægt tilsammen være op til 4.250 kg.',
+  },
+  {
+    q: 'Hvad giver BE?',
+    a: 'Med BE må vognen have en tilladt totalvægt på op til 3.500 kg, så vogntoget kan veje op til 7.000 kg.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'Hvor tung en campingvogn må du trække?',
+    description,
+    inLanguage: 'da-DK',
+    dateModified: opdateret,
+    mainEntityOfPage: abs(url),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+
+<Base
+  {title}
+  {description}
+  crumbs={[
+    { navn: 'Forside', url: '/' },
+    { navn: 'Guides', url: '/guide/' },
+    { navn: 'Kørekort og vægt', url },
+  ]}
+  {jsonLd}
+>
+  <h1>Hvor tung en campingvogn må du trække?</h1>
+  <p class="lead">
+    To ting bestemmer det: dit kørekort og hvad bilen er godkendt til. Skriv tallene fra registreringsattesterne herunder, så
+    regner vi det ud.
+  </p>
+
+  <section class="panel beregner" aria-labelledby="h-beregner">
+    <h2 id="h-beregner">Beregner</h2>
+    <form id="beregner">
+      <div class="felter">
+        <div>
+          <label for="b-kort">Dit kørekort</label>
+          <select id="b-kort">
+            <option value="B">B – almindeligt kørekort</option>
+            <option value="Bgl">B – taget før 1. maj 2009</option>
+            <option value="B96">B+ (kode 96)</option>
+            <option value="BE">BE (trailerkørekort)</option>
+          </select>
+        </div>
+        <div>
+          <label for="b-bil">Bilens tilladte totalvægt (kg)</label>
+          <input id="b-bil" type="number" inputmode="numeric" min="500" max="3500" step="1" placeholder="fx 2100" />
+        </div>
+        <div>
+          <label for="b-paahaeng">Bilens største påhængsvægt med bremser (kg)</label>
+          <input id="b-paahaeng" type="number" inputmode="numeric" min="0" max="3500" step="1" placeholder="fx 1800" />
+        </div>
+        <div>
+          <label for="b-vogn">Campingvognens tilladte totalvægt (kg)</label>
+          <input id="b-vogn" type="number" inputmode="numeric" min="100" max="3500" step="1" placeholder="fx 1500" />
+        </div>
+      </div>
+      <p class="small">Du finder tallene på registreringsattesterne eller i Motorregistret ud fra nummerpladen.</p>
+    </form>
+    <div id="b-svar" class="svar" aria-live="polite" hidden></div>
+  </section>
+
+  <h2>Almindeligt B-kørekort</h2>
+  <p>
+    Med B må du altid trække en vogn på op til 750 kg tilladt totalvægt – hvis bilen er godkendt til det. De fleste
+    campingvogne vejer mere. Så gælder en anden regel: Bilens tilladte totalvægt og vognens tilladte totalvægt må
+    <strong>tilsammen højst være 3.500 kg</strong>.
+  </p>
+  <p>
+    Eksempel: Bilen må veje 2.000 kg og vognen 1.600 kg. Det giver 3.600 kg, og det er for meget med B. Det er de tilladte
+    vægte fra attesterne, der tæller – ikke hvad bil og vogn faktisk vejer på turen.
+  </p>
+
+  <h2>Kørekort taget før 1. maj 2009</h2>
+  <p>
+    Har du taget kørekort før 1. maj 2009, må du i Danmark regne med bilens største påhængsvægt i stedet for vognens tilladte
+    totalvægt. Til gengæld må vognen så ikke lastes tungere end det tal. Reglen gælder kun i Danmark – ikke på ferien
+    sydpå.
+  </p>
+
+  <h2>B+ og BE</h2>
+  <ul>
+    <li>
+      <strong>B+ (kode 96):</strong> Bil og vogn må tilsammen have en tilladt totalvægt på op til 4.250 kg. Det rækker til
+      mange familiebiler med en mellemstor vogn.
+    </li>
+    <li>
+      <strong>BE:</strong> Vognen må have en tilladt totalvægt på op til 3.500 kg, så vogntoget kan nå 7.000 kg. Kræver
+      teori, køretimer og en prøve.
+    </li>
+  </ul>
+
+  <h2>Bilen sætter også en grænse</h2>
+  <p>
+    Uanset kørekort må vognen aldrig veje mere, end bilen må trække. Tallet står på bilens attest som påhængsvægt med bremser.
+    Har vognen en højere tilladt totalvægt, må du godt køre med den – du må bare ikke laste den tungere end bilens grænse.
+    Husk, at gas, vand, fortelt og bagage tæller med.
+  </p>
+
+  <h2>Elbil og campingvogn</h2>
+  <p>
+    Elbiler er tunge, så bilens totalvægt sluger meget af de 3.500 kg. Mange med elbil får derfor brug for B+ eller BE. På
+    turen kan du regne med cirka halv rækkevidde med vogn bagpå. Vælg en bil, der lader hurtigt, og planlæg ladestop, hvor der
+    er plads til vognen. Flere forhandlere har lette vogne, der passer til elbiler.
+  </p>
+
+  <h2>Kort fortalt</h2>
+  <dl class="faq">
+    {
+      faq.map((f) => (
+        <>
+          <dt>{f.q}</dt>
+          <dd>{f.a}</dd>
+        </>
+      ))
+    }
+  </dl>
+
+  <p class="small" style="margin-top:2rem">
+    Vejledende oversigt – ikke juridisk rådgivning. Reglerne er hentet fra FDM's guides om
+    <a href="https://fdm.dk/guides/regler/trailerkoerekort" rel="noopener">trailerkørekort</a> og
+    <a href="https://fdm.dk/guides/teknik-og-udstyr/saa-tung-en-trailer-eller-campingvogn-maa-din-bil" rel="noopener"
+      >vægt på trailer og campingvogn</a
+    >, hvor du også finder FDM's egen beregner med regler for udlandet. Sidst tjekket 20. december 2026.
+  </p>
+  <p><a href="/">Find en forhandler nær dig</a> · <a href="/guide/">Flere guides</a></p>
+
+  <script>
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const kort = $<HTMLSelectElement>('b-kort');
+    const bil = $<HTMLInputElement>('b-bil');
+    const paahaeng = $<HTMLInputElement>('b-paahaeng');
+    const vogn = $<HTMLInputElement>('b-vogn');
+    const svar = $<HTMLDivElement>('b-svar');
+    const kg = (n: number) => `${n.toLocaleString('da-DK')} kg`;
+    const tal = (el: HTMLInputElement) => (el.value.trim() === '' ? null : Math.round(Number(el.value)));
+
+    function linje(ok: boolean, tekst: string) {
+      const p = document.createElement('p');
+      p.className = ok ? 'ok' : 'nej';
+      p.textContent = `${ok ? '✓' : '✕'} ${tekst}`;
+      return p;
+    }
+
+    function beregn() {
+      const k = kort.value;
+      const B = tal(bil);
+      const P = tal(paahaeng);
+      const V = tal(vogn);
+      svar.replaceChildren();
+      if (B === null && P === null && V === null) {
+        svar.hidden = true;
+        return;
+      }
+      svar.hidden = false;
+
+      // Største tilladte totalvægt på vognen, som kørekortet tillader med denne bil
+      if (B !== null && B > 3500) {
+        svar.append(linje(false, 'Bilen må højst have en tilladt totalvægt på 3.500 kg for at køre den på kørekort til bil.'));
+        return;
+      }
+      let maxKort: number | null = null;
+      if (B !== null) {
+        if (k === 'BE') maxKort = 3500;
+        else if (k === 'B96') maxKort = Math.max(750, 4250 - B);
+        else maxKort = Math.max(750, 3500 - B);
+      }
+
+      if (maxKort !== null) {
+        const navn = k === 'BE' ? 'BE' : k === 'B96' ? 'B+' : 'B';
+        const p = document.createElement('p');
+        p.className = 'stor';
+        const graense = P !== null ? Math.min(maxKort, P) : maxKort;
+        p.textContent =
+          k === 'Bgl'
+            ? `Med B og denne bil må vognen normalt højst have en tilladt totalvægt på ${kg(maxKort)}. Med kørekort fra før 1. maj 2009 må en tungere vogn bruges i Danmark, hvis bilens påhængsvægt holder sig inden for de 3.500 kg.`
+            : `Med ${navn} og denne bil må vognen højst have en tilladt totalvægt på ${kg(maxKort)}.`;
+        svar.append(p);
+        if (P !== null && P < maxKort && V === null)
+          svar.append(linje(true, `Bilen må dog kun trække ${kg(P)}, så vognen må højst veje ${kg(graense)} med last.`));
+      }
+
+      if (V === null) return;
+
+      // Kørekort
+      if (B !== null) {
+        let kortOk: boolean;
+        let tekst: string;
+        if (V <= 750) {
+          kortOk = true;
+          tekst = 'Vognen er højst 750 kg, så dit kørekort rækker.';
+        } else if (k === 'BE') {
+          kortOk = V <= 3500;
+          tekst = kortOk ? 'BE dækker vogne op til 3.500 kg.' : 'Vognen er over 3.500 kg – det dækker kørekort til bil ikke.';
+        } else if (k === 'B96') {
+          kortOk = B + V <= 4250;
+          tekst = `Bil og vogn giver tilsammen ${kg(B + V)}. Grænsen med B+ er 4.250 kg.`;
+        } else if (k === 'Bgl' && P !== null && P < V) {
+          kortOk = B + P <= 3500;
+          tekst = kortOk
+            ? `Med kørekort fra før 1. maj 2009 må du regne med bilens påhængsvægt: ${kg(B)} + ${kg(P)} = ${kg(B + P)}. Det er inden for 3.500 kg, men kun i Danmark – og vognen må højst lastes til ${kg(P)}.`
+            : `Selv med bilens påhængsvægt bliver det ${kg(B + P)}. Grænsen er 3.500 kg.`;
+        } else {
+          kortOk = B + V <= 3500;
+          tekst = `Bil og vogn giver tilsammen ${kg(B + V)}. Grænsen med B er 3.500 kg.`;
+        }
+        svar.append(linje(kortOk, tekst));
+        if (!kortOk && k !== 'BE')
+          svar.append(linje(false, k === 'B96' ? 'Du skal have BE eller en lettere vogn.' : 'Du skal have B+ eller BE – eller en lettere vogn.'));
+      }
+
+      // Bilens påhængsvægt
+      if (P !== null) {
+        if (V <= P) svar.append(linje(true, `Bilen må trække ${kg(P)}, og vognen vejer højst ${kg(V)} fuldt lastet.`));
+        else
+          svar.append(
+            linje(true, `Vognen må veje ${kg(V)}, men bilen må kun trække ${kg(P)}. Du må køre med den, hvis du højst laster den til ${kg(P)}.`),
+          );
+      }
+      const note = document.createElement('p');
+      note.className = 'small';
+      note.textContent = 'Vejledende. Tjek altid attesterne. Andre lande kan have andre regler.';
+      svar.append(note);
+    }
+
+    for (const el of [kort, bil, paahaeng, vogn]) el.addEventListener('input', beregn);
+    $<HTMLFormElement>('beregner').addEventListener('submit', (e) => e.preventDefault());
+    beregn();
+  </script>
+</Base>

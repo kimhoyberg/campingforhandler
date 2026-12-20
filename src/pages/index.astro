@@ -55,7 +55,23 @@ const website = {
           {aktiveServices.map((s) => <option value={s.slug}>{s.kort}</option>)}
         </select>
       </div>
+      <div>
+        <label for="f-weekend">Åbent i weekenden</label>
+        <select id="f-weekend" name="weekend">
+          <option value="">Alle dage</option>
+          <option value="loer">Åbent lørdag</option>
+          <option value="soen">Åbent søndag</option>
+        </select>
+      </div>
     </fieldset>
+    <div class="naer">
+      <label for="f-postnr">Nærmest dig</label>
+      <div class="naer-felt">
+        <input id="f-postnr" name="postnr" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="4" pattern="[0-9]{4}" placeholder="Dit postnummer" />
+        <button type="button" class="btn secondary" id="minpos">Brug min placering</button>
+      </div>
+      <p class="small" id="naer-status" aria-live="polite">Sorterer listen efter afstand i luftlinje. Din placering bliver i din browser.</p>
+    </div>
     <div class="actions">
       <p class="count" id="antal" aria-live="polite">{antal(forhandlere.length, 'forhandler', 'forhandlere')}</p>
       <button type="reset" class="linkbtn" id="nulstil" style="visibility:hidden">Nulstil filter</button>
@@ -71,7 +87,7 @@ const website = {
   <h2 class="sr-only" style="margin-top:1.25rem">Forhandlere</h2>
   <DealerList liste={forhandlere} id="liste" />
   <p class="empty" id="ingen" hidden>
-    Ingen forhandlere passer på alle tre valg. Prøv at fjerne et af dem – eller se alle forhandlere i <a href="/region/"
+    Ingen forhandlere passer på alle dine valg. Prøv at fjerne et af dem – eller se alle forhandlere i <a href="/region/"
       >din region</a
     >.
   </p>
@@ -84,29 +100,108 @@ const website = {
     const antal = document.getElementById('antal')!;
     const ingen = document.getElementById('ingen')!;
     const nulstil = document.getElementById('nulstil')!;
-    const felter = ['maerke', 'region', 'service'] as const;
+    const felter = ['maerke', 'region', 'service', 'weekend'] as const;
     const sel = (n: string) => form.elements.namedItem(n) as HTMLSelectElement;
 
+    // Nærmest dig: sorterer kortene efter afstand i luftlinje fra et postnummer eller fra browserens placering.
+    // Placeringen sendes ingen steder hen; postnumrenes koordinater hentes fra sidens egen fil.
+    const liste = document.getElementById('liste')!;
+    const postnrFelt = form.elements.namedItem('postnr') as HTMLInputElement;
+    const status = document.getElementById('naer-status')!;
+    const standardStatus = status.textContent;
+    let punkt: { lat: number; lon: number; postnr?: string } | null = null;
+    let postnumre: Record<string, [number, number]> | null = null;
+
+    const km = (a: { lat: number; lon: number }, lat: number, lon: number) => {
+      const r = Math.PI / 180;
+      const dLat = (lat - a.lat) * r;
+      const dLon = (lon - a.lon) * r;
+      const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(lat * r) * Math.sin(dLon / 2) ** 2;
+      return 12742 * Math.asin(Math.sqrt(h));
+    };
+
+    function saetPunkt(p: typeof punkt, tekst?: string) {
+      punkt = p;
+      const raekke = cards.map((c, i) => ({ c, i, d: p ? km(p, Number(c.dataset.lat), Number(c.dataset.lon)) : 0 }));
+      if (p) raekke.sort((a, b) => a.d - b.d);
+      for (const { c, d } of raekke) {
+        liste.appendChild(c);
+        const span = c.querySelector('.afstand');
+        if (span) span.textContent = p ? ` · ca. ${d < 10 ? d.toFixed(1).replace('.', ',') : Math.round(d)} km` : '';
+      }
+      status.textContent = tekst ?? standardStatus;
+    }
+
+    async function fraPostnr(skrivUrl = true) {
+      const v = postnrFelt.value.trim();
+      if (!/^\d{4}$/.test(v)) {
+        if (v === '') saetPunkt(null);
+        else status.textContent = 'Skriv et postnummer med fire cifre.';
+        opdater(skrivUrl);
+        return;
+      }
+      try {
+        postnumre ??= (await (await fetch('/data/postnumre.json')).json()) as Record<string, [number, number]>;
+      } catch {
+        status.textContent = 'Postnumrene kunne ikke hentes lige nu. Prøv igen om lidt.';
+        return;
+      }
+      const k = postnumre[v];
+      if (!k) {
+        status.textContent = `Vi kender ikke postnummer ${v}. Tjek, at det er skrevet rigtigt.`;
+        return;
+      }
+      saetPunkt({ lat: k[0], lon: k[1], postnr: v }, `Sorteret efter afstand fra ${v} i luftlinje.`);
+      opdater(skrivUrl);
+    }
+
+    postnrFelt.addEventListener('input', () => {
+      if (/^\d{4}$/.test(postnrFelt.value.trim()) || postnrFelt.value.trim() === '') fraPostnr();
+    });
+    postnrFelt.addEventListener('change', () => fraPostnr());
+
+    document.getElementById('minpos')!.addEventListener('click', () => {
+      if (!('geolocation' in navigator)) {
+        status.textContent = 'Din browser kan ikke oplyse placeringen. Skriv dit postnummer i stedet.';
+        return;
+      }
+      status.textContent = 'Finder din placering …';
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          postnrFelt.value = '';
+          saetPunkt({ lat: pos.coords.latitude, lon: pos.coords.longitude }, 'Sorteret efter afstand fra din placering i luftlinje.');
+          opdater();
+        },
+        () => {
+          status.textContent = 'Placeringen kunne ikke findes. Skriv dit postnummer i stedet.';
+        },
+        { maximumAge: 600000, timeout: 10000 },
+      );
+    });
+
     function opdater(skrivUrl = true) {
-      const [m, r, s] = felter.map((f) => sel(f).value);
+      const [m, r, s, w] = felter.map((f) => sel(f).value);
       let vist = 0;
       for (const c of cards) {
         const ok =
           (!m || (c.dataset.maerker ?? '').split(' ').includes(m)) &&
           (!r || c.dataset.region === r) &&
-          (!s || (c.dataset.services ?? '').split(' ').includes(s));
+          (!s || (c.dataset.services ?? '').split(' ').includes(s)) &&
+          (!w || (w === 'loer' ? c.dataset.loer : c.dataset.soen) === '1');
         c.hidden = !ok;
         if (ok) vist++;
       }
       antal.textContent = `${vist} ${vist === 1 ? 'forhandler' : 'forhandlere'}`;
       ingen.hidden = vist > 0;
       // visibility i stedet for hidden, så knappen altid fylder det samme og ikke skubber indholdet
-      nulstil.style.visibility = m || r || s ? 'visible' : 'hidden';
+      nulstil.style.visibility = m || r || s || w || punkt ? 'visible' : 'hidden';
       if (skrivUrl) {
         const p = new URLSearchParams();
         if (m) p.set('maerke', m);
         if (r) p.set('region', r);
         if (s) p.set('service', s);
+        if (w) p.set('weekend', w);
+        if (punkt && punkt.postnr) p.set('postnr', punkt.postnr);
         const q = p.toString();
         try {
           history.replaceState(null, '', q ? `?${q}` : location.pathname);
@@ -130,9 +225,19 @@ const website = {
     form.addEventListener('change', () => opdater());
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      opdater();
+      fraPostnr();
     });
-    form.addEventListener('reset', () => setTimeout(() => opdater()));
+    form.addEventListener('reset', () =>
+      setTimeout(() => {
+        saetPunkt(null);
+        opdater();
+      }),
+    );
+    const startPostnr = start.get('postnr');
+    if (startPostnr && /^\d{4}$/.test(startPostnr)) {
+      postnrFelt.value = startPostnr;
+      fraPostnr(false);
+    }
     opdater(false);
   </script>
 </Base>
