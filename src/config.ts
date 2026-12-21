@@ -24,3 +24,11 @@ export const ANALYTICS: {
   umamiSrc: 'https://cloud.umami.is/script.js',
   umamiWebsiteId: 'INDSÆT-UMAMI-WEBSITE-ID',
 };
+
+// Anonym klikstatistik pr. forhandler (visninger og klik på ring, rute, hjemmeside og e-mail).
+// Tællerne ligger hos Abacus, en gratis tælletjeneste uden konto. Sæt til null for at slå det fra.
+// Tallene hentes hver uge af .github/workflows/klikstatistik.yml og gemmes i statistik/.
+export const KLIK: { url: string; navnerum: string } | null = {
+  url: 'https://abacus.jasoncameron.dev',
+  navnerum: 'campingforhandler-dk',
+};

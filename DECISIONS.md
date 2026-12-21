@@ -73,3 +73,10 @@ Valg truffet undervejs, og hvorfor.
 
 - **`SITE.rettelserEmail`** i `src/config.ts` er `kim@kpeconsult.dk` indtil videre. Skift til `ret@campingforhandler.dk`, hvis der kommer mail på domænet.
 - **Statistik:** `ANALYTICS.provider` i `src/config.ts` er `null`, så der indlæses intet. Sæt den til `'plausible'` eller `'umami'` for at slå den til. Begge er cookiefri, men så skal `/privatliv/` opdateres.
+
+## Klikstatistik (december 2026)
+
+- Forhandlersiderne tæller anonymt visninger og klik på Ring, Rute, Hjemmeside og E-mail. Tællerne ligger hos Abacus (gratis, ingen konto). Der er ingen cookies, og der gemmes kun et tal pr. forhandler og handling.
+- Workflowen `Klikstatistik` henter tallene hver mandag og gemmer dem i `statistik/klik.json` og `statistik/README.md`. Når de ligger i repoet, mister vi ingen historik, hvis Abacus skulle lukke.
+- Tællerne kan aflæses af alle, og i teorien kan de også pustes op. De er et pejlemærke, ikke et regnskab.
+- Slås fra med `KLIK = null` i `src/config.ts`. Husk så også at rette /privatliv/.

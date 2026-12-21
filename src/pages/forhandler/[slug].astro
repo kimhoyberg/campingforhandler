@@ -18,7 +18,7 @@ import {
 } from '../../lib/data';
 import { servicesFor } from '../../lib/services';
 import { abs, businessLd } from '../../lib/seo';
-import { SITE } from '../../config';
+import { SITE, KLIK } from '../../config';
 
 export function getStaticPaths() {
   return forhandlere.map((d) => ({ params: { slug: d.slug }, props: { d } }));
@@ -114,15 +114,15 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
   <div class="cta">
     {
       d.telefon && (
-        <a class="btn" href={telefonHref(d.telefon)}>
+        <a class="btn" href={telefonHref(d.telefon)} data-klik="tel">
           <Icon name="telefon" /> Ring {d.telefon}
         </a>
       )
     }
-    <a class="btn secondary" href={rutevejledning(d)} rel="noopener"><Icon name="rute" /> Rutevejledning</a>
+    <a class="btn secondary" href={rutevejledning(d)} rel="noopener" data-klik="rute"><Icon name="rute" /> Rutevejledning</a>
     {
       d.hjemmeside && (
-        <a class="btn secondary" href={d.hjemmeside} rel="noopener">
+        <a class="btn secondary" href={d.hjemmeside} rel="noopener" data-klik="web">
           <Icon name="web" /> Hjemmeside
         </a>
       )
@@ -246,11 +246,11 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
       <dt>Region</dt>
       <dd><a href={`/region/${region.slug}/`}>{d.region}</a></dd>
       <dt>Telefon</dt>
-      <dd>{d.telefon ? <a href={telefonHref(d.telefon)}>{d.telefon}</a> : 'Ukendt'}</dd>
+      <dd>{d.telefon ? <a href={telefonHref(d.telefon)} data-klik="tel">{d.telefon}</a> : 'Ukendt'}</dd>
       <dt>E-mail</dt>
-      <dd>{d.email ? <a href={`mailto:${d.email}`}>{d.email}</a> : 'Ukendt'}</dd>
+      <dd>{d.email ? <a href={`mailto:${d.email}`} data-klik="mail">{d.email}</a> : 'Ukendt'}</dd>
       <dt>Hjemmeside</dt>
-      <dd>{d.hjemmeside ? <a href={d.hjemmeside} rel="noopener">{d.hjemmeside.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a> : 'Ikke fundet'}</dd>
+      <dd>{d.hjemmeside ? <a href={d.hjemmeside} rel="noopener" data-klik="web">{d.hjemmeside.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a> : 'Ikke fundet'}</dd>
       <dt>Brancheforening</dt>
       <dd>{d.brancheforening?.length ? d.brancheforening.join(', ') : 'Ukendt'}</dd>
       <dt>CVR</dt>
@@ -312,4 +312,24 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
       }
     </ul>
   </section>
+  {
+    KLIK && (
+      <script is:inline define:vars={{ klikUrl: `${KLIK.url}/hit/${KLIK.navnerum}/`, slug: d.slug }}>
+        // Anonym optælling: kun et tal pr. forhandler og handling. Ingen cookies, intet om den besøgende.
+        (function () {
+          if (navigator.webdriver || !/campingforhandler\.dk$/.test(location.hostname)) return;
+          var send = function (hvad) {
+            try {
+              fetch(klikUrl + slug + '_' + hvad, { mode: 'no-cors', keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer' });
+            } catch (e) {}
+          };
+          send('vis');
+          document.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[data-klik]');
+            if (a) send(a.getAttribute('data-klik'));
+          });
+        })();
+      </script>
+    )
+  }
 </Base>
