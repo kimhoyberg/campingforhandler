@@ -5,7 +5,7 @@ export const SITE = {
   // Hvem der driver siden (vises på /om/, /privatliv/ og i footeren).
   drevetAf: 'OffMode',
   // Adressen som forhandlere og besøgende skriver til for rettelser og spørgsmål om data.
-  rettelserEmail: 'kim@kpeconsult.dk',
+  rettelserEmail: 'hey@kimhoyberg.com',
 };
 
 // Cookiefri statistik (ingen cookie-banner nødvendig).

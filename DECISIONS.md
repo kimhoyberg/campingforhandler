@@ -71,7 +71,7 @@ Valg truffet undervejs, og hvorfor.
 
 ## Pladsholdere, der skal udfyldes
 
-- **`SITE.rettelserEmail`** i `src/config.ts` er `kim@kpeconsult.dk` indtil videre. Skift til `ret@campingforhandler.dk`, hvis der kommer mail på domænet.
+- **`SITE.rettelserEmail`** i `src/config.ts` er `hey@kimhoyberg.com` indtil videre. Skift til `ret@campingforhandler.dk`, hvis der kommer mail på domænet.
 - **Statistik:** `ANALYTICS.provider` i `src/config.ts` er `null`, så der indlæses intet. Sæt den til `'plausible'` eller `'umami'` for at slå den til. Begge er cookiefri, men så skal `/privatliv/` opdateres.
 
 ## Klikstatistik (december 2026)
