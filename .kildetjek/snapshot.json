@@ -623,14 +623,17 @@
  },
  "https://www.as-kcc.dk/": {
   "status": 200,
-  "hash": "986f602b78d8",
+  "hash": "342fb0dc108d",
   "tider": [
    "20-01-2025",
    "03-01-2022",
+   "fra d. 23/12-26 kl. 17 til d. 4/1-27 kl. 10",
    "10.00-17.00",
    "10.00-16.00",
+   "fra d. 18/12-26 kl. 16 til d. 4/1-27 kl. 8",
    "8.00-16.00",
    "8.00-15.30",
+   "fra d. 18/12-26 kl. 17 til d. 4/1-27 kl. 8",
    "9.00-16.00"
   ],
   "maerker": [
@@ -643,12 +646,19 @@
  },
  "https://www.as-kcc.dk/Aabningstider": {
   "status": 200,
-  "hash": "62d4bb19aafc",
+  "hash": "8dc9d1e4c832",
   "tider": [
+   "Vi holder julelukket i salgs- og udstyrsafdelingen fra d. 23/12-26 kl. 17",
+   "til d. 4/1-27 kl. 10",
    "10.00-17.00",
    "10.00-16.00",
+   "Vi holder julelukket på værkstedet og i bogholderiet fra d. 18/12-26 kl. 16",
+   "til d. 4/1-27 kl. 8",
    "8.00-16.00",
    "8.00-15.30",
+   "fra d. 23/12-26 kl. 17 til d. 4/1-27 kl. 10",
+   "fra d. 18/12-26 kl. 16 til d. 4/1-27 kl. 8",
+   "fra d. 18/12-26 kl. 17 til d. 4/1-27 kl. 8",
    "9.00-16.00"
   ],
   "ydelser": [
@@ -664,24 +674,30 @@
  },
  "https://www.as-kcc.dk/autocamper": {
   "status": 200,
-  "hash": "232943a9a968",
+  "hash": "c3e4b1bb238d",
   "tider": [
+   "fra d. 23/12-26 kl. 17 til d. 4/1-27 kl. 10",
    "10.00-17.00",
    "10.00-16.00",
+   "fra d. 18/12-26 kl. 16 til d. 4/1-27 kl. 8",
    "8.00-16.00",
    "8.00-15.30",
+   "fra d. 18/12-26 kl. 17 til d. 4/1-27 kl. 8",
    "9.00-16.00"
   ]
  },
  "https://www.as-kcc.dk/Campingvogne-til-salg/nye-campingvogne": {
   "status": 200,
-  "hash": "efe1bdd35b4f",
+  "hash": "ce63b391c65d",
   "tider": [
    "✔️ Pladser: 4 sove, 5–6 sidde",
+   "fra d. 23/12-26 kl. 17 til d. 4/1-27 kl. 10",
    "10.00-17.00",
    "10.00-16.00",
+   "fra d. 18/12-26 kl. 16 til d. 4/1-27 kl. 8",
    "8.00-16.00",
    "8.00-15.30",
+   "fra d. 18/12-26 kl. 17 til d. 4/1-27 kl. 8",
    "9.00-16.00"
   ]
  },
