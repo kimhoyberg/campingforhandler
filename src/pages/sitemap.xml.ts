@@ -14,6 +14,7 @@ export const GET: APIRoute = () => {
     { loc: '/om/', lastmod: nyeste },
     { loc: '/ret-oplysninger/', lastmod: nyeste },
     { loc: '/privatliv/', lastmod: '2026-12-20' },
+    { loc: '/aabent-hus/', lastmod: nyeste },
     { loc: '/guide/', lastmod: '2026-12-20' },
     { loc: '/guide/koerekort-og-vaegt/', lastmod: '2026-12-20' },
     { loc: '/guide/brugt-campingvogn/', lastmod: '2026-12-20' },

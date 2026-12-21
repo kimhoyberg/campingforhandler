@@ -1,0 +1,68 @@
+{
+  "slug": "lkc-jelling",
+  "navn": "LKC",
+  "adresse": "Skovbøllingvej 17",
+  "postnr": "7300",
+  "by": "Jelling",
+  "region": "Syddanmark",
+  "breddegrad": 55.797639,
+  "laengdegrad": 9.419134,
+  "telefon": "75 85 18 81",
+  "email": "lkc.butik@gmail.com",
+  "hjemmeside": "https://www.lkchandel.dk/",
+  "aabningstider": {
+    "mandag": "10:00-16:00",
+    "tirsdag": "10:00-16:00",
+    "onsdag": "10:00-16:00",
+    "torsdag": "10:00-16:00",
+    "fredag": "10:00-14:00",
+    "loerdag": "10:00-14:00",
+    "soendag": "lukket",
+    "note": "Også efter aftale. Helligdage lukket."
+  },
+  "aabningstiderVaerksted": null,
+  "nyeMaerkerCampingvogne": null,
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": null,
+  "saelgerBrugte": true,
+  "saelgerAutocampere": null,
+  "vaerksted": null,
+  "ydelser": [],
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "19411885",
+  "etableret": 1997,
+  "sammeFirma": null,
+  "beskrivelse": "Brugtvognsforhandler ved Jelling med campingvogne, fortelte, tilbehør og reservedele på en stor plads. Køber også brugte campingvogne og klarer nummerplader samme dag. Startede som knallertforretning i Lindved i 1997.",
+  "kilder": [
+    {
+      "url": "https://www.lkchandel.dk/kontakt",
+      "hvad": "Adresse, telefon, e-mail og åbningstider",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.lkchandel.dk/",
+      "hvad": "Campingvogne, fortelte og tilbehør, opkøb, nummerplader",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.lkchandel.dk/om-os",
+      "hvad": "Historie (startet 1997)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "DCU's liste over test- og servicecentre (ikke på listen)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?street=Skovb%C3%B8llingvej+17&postalcode=7300&country=Denmark&format=jsonv2",
+      "hvad": "Koordinater (OpenStreetMap Nominatim) ud fra adressen",
+      "tjekketDato": "2026-12-21"
+    }
+  ],
+  "sidstTjekket": "2026-12-21"
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "hvalsoe-campingvaerksted",
+  "navn": "Hvalsø Campingværksted",
+  "adresse": "Tjørneager 5",
+  "postnr": "4330",
+  "by": "Hvalsø",
+  "region": "Sjælland",
+  "breddegrad": 55.592925,
+  "laengdegrad": 11.852786,
+  "telefon": "21 95 10 66",
+  "email": "info@dkcv.dk",
+  "hjemmeside": "https://dkcv.dk/",
+  "aabningstider": {
+    "mandag": "10:00-16:00",
+    "tirsdag": "10:00-12:00",
+    "onsdag": "10:00-16:00",
+    "torsdag": "10:00-16:00",
+    "fredag": "10:00-13:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "note": "Også åbent efter aftale. Svarer ikke på sms."
+  },
+  "aabningstiderVaerksted": null,
+  "nyeMaerkerCampingvogne": null,
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": null,
+  "saelgerBrugte": true,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "mover-montering",
+    "montering af ekstraudstyr"
+  ],
+  "dcuTestcenter": false,
+  "udlejning": true,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "34858748",
+  "etableret": 2015,
+  "sammeFirma": null,
+  "beskrivelse": "Campingværksted med butik i Hvalsø, tidligere Det Kørende Campingværksted. Laver gastest, fugttest, service og forsikringsskader og monterer mover og andet udstyr. Sælger brugte vogne og udlejer campingvogne hele året.",
+  "kilder": [
+    {
+      "url": "https://dkcv.dk/kontakt/",
+      "hvad": "Adresse, telefon, e-mail og åbningstider",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://dkcv.dk/",
+      "hvad": "Værkstedets ydelser, vogne til salg og udlejning",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://dkcv.dk/om-os/",
+      "hvad": "Historie (startet 2015, i Hvalsø siden 2020)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "DCU's liste over test- og servicecentre (ikke på listen)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?street=Tj%C3%B8rneager+5&postalcode=4330&country=Denmark&format=jsonv2",
+      "hvad": "Koordinater (OpenStreetMap Nominatim) ud fra adressen",
+      "tjekketDato": "2026-12-21"
+    }
+  ],
+  "sidstTjekket": "2026-12-21"
+}

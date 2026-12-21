@@ -3,6 +3,7 @@ import { forhandlere, maerker, regioner, forhandlereForMaerke, forhandlereForReg
 import { services, servicesFor, forhandlereForService } from './services';
 import { abs } from './seo';
 import { SITE } from '../config';
+import { arrangementer, forhandlerFor, periode, tidTekst, stedFor } from './arrangementer';
 
 const kl = (t: string) => t.replace(/^0?(\d{1,2}):(\d{2})$/, (_, h, m) => (m === '00' ? h : `${h}.${m}`));
 const tid = (v: string | null) =>
@@ -58,6 +59,14 @@ export function llmsTxt(): string {
     ...services
       .filter((s) => forhandlereForService(s).length > 0)
       .map((s) => `- [${s.titel}](${abs(`/service/${s.slug}/`)}): ${forhandlereForService(s).length}`),
+    '',
+    '## Åbent hus og messer',
+    `- [Kalender](${abs('/aabent-hus/')})`,
+    ...arrangementer.map((a) => {
+      const d = forhandlerFor(a);
+      const s = stedFor(a);
+      return `- ${a.titel}${d ? ` hos ${d.navn}` : ''}: ${periode(a)}${tidTekst(a) ? ` ${tidTekst(a)}` : ''}, ${s.adresse}, ${s.postnr} ${s.by}`;
+    }),
     '',
     '## Guides',
     `- [Hvor tung en campingvogn må du trække?](${abs('/guide/koerekort-og-vaegt/')}): kørekort B, B+ og BE, påhængsvægt, elbil – med beregner`,

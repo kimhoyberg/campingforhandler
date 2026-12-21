@@ -1025,3 +1025,50 @@ main {
     margin-bottom: 0.5rem;
   }
 }
+
+/* Kalender for åbent hus og messer */
+.kalender {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.arrangement {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+}
+
+.arrangement h3 {
+  margin: 0.15rem 0 0.35rem;
+}
+
+.arrangement .hvornaar {
+  margin: 0;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.arrangement .hvor {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+}
+
+.arrangement .hvor .chip {
+  margin-right: 0.35rem;
+}
+
+.arrangement p {
+  max-width: none;
+}
+
+.arrangement-note {
+  max-width: none;
+  background: var(--accent-soft);
+  color: var(--accent-soft-text);
+  border-radius: 10px;
+  padding: 0.65rem 0.85rem;
+}

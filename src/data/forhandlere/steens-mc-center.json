@@ -1,0 +1,68 @@
+{
+  "slug": "steens-mc-center",
+  "navn": "Steen's MC-Center",
+  "adresse": "Dornen 16",
+  "postnr": "6715",
+  "by": "Esbjerg N",
+  "region": "Syddanmark",
+  "breddegrad": 55.52512,
+  "laengdegrad": 8.456418,
+  "telefon": "40 37 90 10",
+  "email": null,
+  "hjemmeside": "https://www.steens-mc.dk/",
+  "aabningstider": {
+    "mandag": "09:30-17:00",
+    "tirsdag": "09:30-17:00",
+    "onsdag": "09:30-17:00",
+    "torsdag": "09:30-17:00",
+    "fredag": "09:30-17:00",
+    "loerdag": "lukket",
+    "soendag": "12:00-14:00",
+    "note": "Fra forhandlerens profil på DBA; egen hjemmeside viser ikke tiderne i tekstform. Lukket mellem jul og nytår og på helligdage, men åbent efter aftale. Telefon alle dage 9–21."
+  },
+  "aabningstiderVaerksted": null,
+  "nyeMaerkerCampingvogne": null,
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": null,
+  "saelgerBrugte": true,
+  "saelgerAutocampere": true,
+  "vaerksted": null,
+  "ydelser": [],
+  "dcuTestcenter": false,
+  "udlejning": true,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "10909406",
+  "etableret": null,
+  "sammeFirma": null,
+  "beskrivelse": "Brugtvognsforhandler i Esbjerg N med campingvogne, autocampere, biler og motorcykler. Udlejer autocampere og trailere og køber autocampere kontant.",
+  "kilder": [
+    {
+      "url": "https://www.steens-mc.dk/",
+      "hvad": "Campingvogne, autocampere, udlejning, telefon",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.steens-mc.dk/kontakt/kontakt-os/",
+      "hvad": "Lukket mellem jul og nytår, telefontid",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.dba.dk/mobility/dealer/3016982/steens-mc-center",
+      "hvad": "Adresse, åbningstider, CVR (DBA-forhandlerprofil)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "DCU's liste over test- og servicecentre (ikke på listen)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?street=Dornen+16&postalcode=6715&country=Denmark&format=jsonv2",
+      "hvad": "Koordinater (OpenStreetMap Nominatim) ud fra adressen",
+      "tjekketDato": "2026-12-21"
+    }
+  ],
+  "sidstTjekket": "2026-12-21"
+}

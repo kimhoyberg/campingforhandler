@@ -190,3 +190,21 @@ Fundet undervejs, men ikke tjekket eller tilføjet endnu:
 - **Hovedstaden** har nu Bijé og Fredensborg Camping Center. Heller ikke Knaus Tabberts liste har nogen forhandler i Hovedstaden. JP Caravan i Hedehusene er nævnt som lukket i en ældre oversigt. Ingen af de seks producenters lister (Knaus Tabbert/Weinsberg, Hobby, Fendt, Adria, Kabe, Dethleffs) har andre forhandlere i regionen. Tilbage er Krak og De Gule Sider, som blokerer robotter, og manuel søgning.
 
 Når nye mærker tilføjes i `maerker.json`, melder kildetjekket én gang, at mærket er "nyt" på sider, der allerede nævnte det (fx Tabbert hos Østsjællands Camping Center). Det er ikke en ændring hos forhandleren.
+
+## Runde 7: DBA's forhandlerprofiler (21. december 2026)
+
+Alle 52 virksomheder, der har campingvogne til salg som forhandler på DBA, er gennemgået. 46 var allerede med eller sælger ikke campingvogne (bilforhandlere, byggemarked o.l.).
+
+| Forhandler | Region | Bemærkning |
+|---|---|---|
+| Sørens Camping, Herning | Midtjylland | Hjemmesiden svarede ikke i runde 6, men gør nu. Camp-Let-center med brugte vogne og værksted. |
+| Campingkim.dk, Viborg | Midtjylland | Nye Caravelair og Silver, værksted og skadesværksted. Weekend efter aftale. |
+| Hvalsø Campingværksted | Sjælland | Tidligere Det Kørende Campingværksted. Hjemmeside på dkcv.dk. Forsiden viser telefontider (10–17); kontaktsidens åbningstider er brugt. |
+| LKC, Jelling | Syddanmark | Brugte campingvogne og fortelte. |
+| Steen's MC-Center, Esbjerg N | Syddanmark | Sælger også autocampere, biler og MC. Hjemmesiden viser ikke adresse og tider i tekstform, så de er fra DBA-profilen. |
+
+**Ikke taget med:**
+- **Caravan-Eksperten**: Egen side skriver 8382 Hinnerup uden vejnavn, DBA skriver Mødalvej 15 B, 8471 Sabro. Adressen er ikke sikker. Åbent efter aftale.
+- **Campingeksport**, Viborg: opkøber vogne til eksport og sælger ikke til private.
+- **Vestfyns Caravan v/Ellebæk Group**: hjemmesiden handler om biler og veteranbiler, ikke campingvogne.
+- **IA Camping** (Haderup), **Storstrøms Camping Service** (Nørre Alslev), **Damholthandel** (Ikast) og **DMCT** (Brørup): ingen egen hjemmeside på DBA-profilen. Kan tages med, hvis de får en, eller hvis forhandleren selv bekræfter oplysningerne.

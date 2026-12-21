@@ -1,0 +1,41 @@
+[
+  {
+    "id": "kronjyllands-foedselsdag-2027",
+    "titel": "Fødselsdagsweekend",
+    "type": "aabent-hus",
+    "forhandler": "kronjyllands-camping-center",
+    "sted": null,
+    "fra": "2027-01-09",
+    "til": "2027-01-10",
+    "tid": "10:00-16:00",
+    "beskrivelse": "Kronjyllands Camping Center fejrer fødselsdag og starter det nye campingår med tilbud på nye og brugte campingvogne og autocampere.",
+    "kilde": "https://www.as-kcc.dk/Om-os/Nyheder-og-Kaldender/event-38",
+    "tjekketDato": "2026-12-21"
+  },
+  {
+    "id": "lunderskov-nytaarskur-2027",
+    "titel": "Nytårskur",
+    "type": "aabent-hus",
+    "forhandler": "lunderskov-camping",
+    "sted": null,
+    "fra": "2027-01-09",
+    "til": "2027-01-10",
+    "tid": "10:00-16:00",
+    "beskrivelse": "Lunderskov Camping holder nytårskur lørdag og søndag.",
+    "kilde": "https://www.lunderskovcamping.dk/nyheder-kalender",
+    "tjekketDato": "2026-12-21"
+  },
+  {
+    "id": "ferie-for-alle-2027",
+    "titel": "Ferie for alle",
+    "type": "messe",
+    "forhandler": null,
+    "sted": { "navn": "MCH Messecenter Herning", "adresse": "Vardevej 1", "postnr": "7400", "by": "Herning" },
+    "fra": "2027-02-26",
+    "til": "2027-02-28",
+    "tid": null,
+    "beskrivelse": "Nordens største ferie- og rejsemesse med campingvogne, autocampere og udstyr. Flere forhandlere deltog i 2026.",
+    "kilde": "https://www.visitherning.com/herning/things-to-do/ferie-for-alle-2027-gdk1154392",
+    "tjekketDato": "2026-12-21"
+  }
+]

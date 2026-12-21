@@ -1,0 +1,88 @@
+{
+  "slug": "campingkim",
+  "navn": "Campingkim.dk",
+  "adresse": "Livøvej 7D",
+  "postnr": "8800",
+  "by": "Viborg",
+  "region": "Midtjylland",
+  "breddegrad": 56.450982,
+  "laengdegrad": 9.36929,
+  "telefon": "51 84 39 84",
+  "email": "mail@campingkim.dk",
+  "hjemmeside": "https://www.campingkim.dk/",
+  "aabningstider": {
+    "mandag": "08:00-16:00",
+    "tirsdag": "08:00-16:00",
+    "onsdag": "08:00-16:00",
+    "torsdag": "08:00-16:00",
+    "fredag": "08:00-16:00",
+    "loerdag": null,
+    "soendag": null,
+    "note": "Butikken ligger på værkstedet i hal 4. Weekend og helligdage efter aftale; ring til Kim på 52 39 53 93 for fremvisning."
+  },
+  "aabningstiderVaerksted": {
+    "mandag": "08:00-16:00",
+    "tirsdag": "08:00-16:00",
+    "onsdag": "08:00-16:00",
+    "torsdag": "08:00-16:00",
+    "fredag": "08:00-16:00",
+    "loerdag": null,
+    "soendag": null,
+    "note": "Værkstedet ligger i hal 5."
+  },
+  "nyeMaerkerCampingvogne": [
+    "Caravelair",
+    "Silver"
+  ],
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": null,
+  "saelgerBrugte": true,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "forsikringsskader",
+    "service alle mærker"
+  ],
+  "dcuTestcenter": false,
+  "udlejning": true,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "39404001",
+  "etableret": null,
+  "sammeFirma": null,
+  "beskrivelse": "Værksted og forhandler i Viborg med nye Caravelair- og Silver-vogne og brugte campingvogne. Værkstedet reparerer campingvogne og autocampere af alle mærker og laver forsikringsskader. Udlejer også autocampere.",
+  "kilder": [
+    {
+      "url": "https://www.campingkim.dk/kontakt",
+      "hvad": "Adresse, telefon, e-mail og åbningstider",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.campingkim.dk/nye-campingvogne",
+      "hvad": "Nye Caravelair og Silver",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.campingkim.dk/",
+      "hvad": "Brugte vogne, skadesværksted, udlejning af autocamper",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.dba.dk/mobility/dealer/5184413/campingkimdk-aps",
+      "hvad": "Link til hjemmeside (DBA-forhandlerprofil)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "DCU's liste over test- og servicecentre (ikke på listen)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?street=Liv%C3%B8vej+7D&postalcode=8800&country=Denmark&format=jsonv2",
+      "hvad": "Koordinater (OpenStreetMap Nominatim) ud fra adressen",
+      "tjekketDato": "2026-12-21"
+    }
+  ],
+  "sidstTjekket": "2026-12-21"
+}

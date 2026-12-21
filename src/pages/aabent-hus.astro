@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import RelatedLinks from '../components/RelatedLinks.astro';
+import { arrangementer, forhandlerFor, periode, tidTekst, maanedNavn, stedFor, eventLd, TYPE_NAVN } from '../lib/arrangementer';
+import { formatDato } from '../lib/data';
+import { SITE } from '../config';
+
+const aar = [...new Set(arrangementer.map((a) => a.fra.slice(0, 4)))].join(' og ') || String(new Date().getFullYear());
+const title = `Åbent hus og campingmesser ${aar} – kalender`;
+const description = `Kommende åbent hus hos campingvognsforhandlerne og campingmesser i Danmark. ${arrangementer.length} arrangementer med dato, tid og sted – tjekket hos arrangøren.`;
+const maaneder = [...new Set(arrangementer.map(maanedNavn))];
+---
+
+<Base
+  {title}
+  {description}
+  crumbs={[
+    { navn: 'Forside', url: '/' },
+    { navn: 'Åbent hus og messer', url: '/aabent-hus/' },
+  ]}
+  jsonLd={arrangementer.map(eventLd)}
+>
+  <h1>Åbent hus og messer</h1>
+  <p class="lead">
+    Her samler vi forhandlernes åbent hus og de store campingmesser. Det er her, nyhederne står fremme, og tilbuddene er
+    størst.
+  </p>
+
+  {
+    arrangementer.length === 0 ? (
+      <p class="empty">Der er ingen kommende arrangementer lige nu. Kig forbi igen – listen bliver opdateret hver uge.</p>
+    ) : (
+      maaneder.map((m) => (
+        <section class="kalender-maaned">
+          <h2>{m}</h2>
+          <ul class="kalender">
+            {arrangementer
+              .filter((a) => maanedNavn(a) === m)
+              .map((a) => {
+                const d = forhandlerFor(a);
+                const s = stedFor(a);
+                return (
+                  <li class="arrangement" id={a.id} data-til={a.til}>
+                    <p class="hvornaar">
+                      {periode(a)}
+                      {tidTekst(a) && <> · {tidTekst(a)}</>}
+                    </p>
+                    <h3>
+                      {a.titel}
+                      {d && <> hos <a href={`/forhandler/${d.slug}/`}>{d.navn}</a></>}
+                    </h3>
+                    <p class="hvor">
+                      <span class="chip">{TYPE_NAVN[a.type]}</span> {s.navn !== d?.navn && <>{s.navn}, </>}
+                      {s.adresse}, {s.postnr} {s.by}
+                    </p>
+                    <p>{a.beskrivelse}</p>
+                    <p class="small">
+                      Kilde: <a href={a.kilde} rel="noopener nofollow">{new URL(a.kilde).hostname.replace(/^www\./, '')}</a>, tjekket{' '}
+                      {formatDato(a.tjekketDato)}. Tjek altid hos arrangøren, før du kører ud.
+                    </p>
+                  </li>
+                );
+              })}
+          </ul>
+        </section>
+      ))
+    )
+  }
+
+  <p class="small" style="margin-top:1.5rem">
+    Holder du åbent hus, eller mangler vi et arrangement? Skriv til
+    <a href={`mailto:${SITE.rettelserEmail}?subject=${encodeURIComponent('Arrangement til kalenderen')}`}>{SITE.rettelserEmail}</a>.
+    Det er gratis at komme med.
+  </p>
+
+  <RelatedLinks />
+
+  <script>
+    // Siden bygges ugentligt. Skjul arrangementer, der er slut, så listen altid er aktuel.
+    const idag = new Date().toISOString().slice(0, 10);
+    for (const li of document.querySelectorAll<HTMLElement>('.arrangement')) if ((li.dataset.til ?? '') < idag) li.hidden = true;
+    for (const sec of document.querySelectorAll<HTMLElement>('.kalender-maaned'))
+      if (!sec.querySelector('.arrangement:not([hidden])')) sec.hidden = true;
+  </script>
+</Base>

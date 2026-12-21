@@ -170,6 +170,23 @@ for (const [slug, a] of Object.entries(aendringer)) {
   for (const f of a?.felter ?? []) if (!['tider', 'maerker', 'ydelser'].includes(f)) fejl('aendringer.json', `"${slug}": ukendt felt "${f}"`);
 }
 
+// arrangementer.json: åbent hus og messer
+const arr = read(join(dataDir, 'arrangementer.json')) ?? [];
+const ider = new Set();
+for (const a of arr) {
+  const h = `arrangementer.json: "${a?.id}"`;
+  if (!a?.id || ider.has(a.id)) fejl('arrangementer.json', `id mangler eller findes to gange: "${a?.id}"`);
+  ider.add(a?.id);
+  if (!a.titel) fejl(h, 'titel mangler');
+  if (!['aabent-hus', 'messe', 'andet'].includes(a.type)) fejl(h, `ukendt type "${a.type}"`);
+  if (a.forhandler !== null && !alle.has(a.forhandler)) fejl(h, `forhandleren "${a.forhandler}" findes ikke`);
+  if (a.forhandler === null && !a.sted?.navn) fejl(h, 'sted skal udfyldes, når der ikke er en forhandler');
+  if (!DATO.test(a.fra ?? '') || !DATO.test(a.til ?? '') || a.til < a.fra) fejl(h, 'fra og til skal være datoer, og til må ikke ligge før fra');
+  if (a.tid !== null && !/^\d{2}:\d{2}-\d{2}:\d{2}$/.test(a.tid ?? '')) fejl(h, 'tid skal være "10:00-16:00" eller null');
+  if (!/^https?:\/\//.test(a.kilde ?? '')) fejl(h, 'kilde skal være en adresse');
+  if (!DATO.test(a.tjekketDato ?? '')) fejl(h, 'tjekketDato skal være en dato');
+}
+
 if (errors.length) {
   console.error(`\nDatatjek fejlede (${errors.length} fejl):\n`);
   for (const e of errors) console.error('  ✗ ' + e);

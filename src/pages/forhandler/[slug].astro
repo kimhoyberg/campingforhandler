@@ -17,6 +17,7 @@ import {
   type Forhandler,
 } from '../../lib/data';
 import { servicesFor } from '../../lib/services';
+import { arrangementerFor, periode, tidTekst, TYPE_NAVN } from '../../lib/arrangementer';
 import { abs, businessLd } from '../../lib/seo';
 import { SITE, KLIK } from '../../config';
 
@@ -30,6 +31,7 @@ const services = servicesFor(d);
 const afdelinger = (d.sammeFirma ?? []).map((s) => forhandlere.find((x) => x.slug === s)!);
 
 const aendret = aabneAendringer(d);
+const kommende = arrangementerFor(d);
 const aendretTekst = (hvad: string) =>
   `Forhandlerens hjemmeside viser ændrede ${hvad}, som vi ikke har nået at rette her endnu. Tjek hjemmesiden, før du kører ud.`;
 const jaNej = (v: boolean | null) => (v === null ? 'Ukendt' : v ? 'Ja' : 'Nej');
@@ -128,6 +130,24 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
       )
     }
   </div>
+
+  {
+    kommende.map((a) => (
+      <p class="arrangement-note" data-til={a.til}>
+        <strong>{TYPE_NAVN[a.type]}:</strong> <a href={`/aabent-hus/#${a.id}`}>{a.titel}</a> {periode(a)}
+        {tidTekst(a) && <> {tidTekst(a)}</>}
+      </p>
+    ))
+  }
+  {
+    kommende.length > 0 && (
+      <script is:inline>
+        document.querySelectorAll('.arrangement-note').forEach(function (p) {
+          if (p.dataset.til < new Date().toISOString().slice(0, 10)) p.hidden = true;
+        });
+      </script>
+    )
+  }
 
   <section class="panel" aria-labelledby="h-tider">
     <h2 id="h-tider">Åbningstider</h2>

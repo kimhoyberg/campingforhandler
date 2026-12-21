@@ -1,0 +1,90 @@
+{
+  "slug": "soerens-camping",
+  "navn": "Sørens Camping",
+  "adresse": "Teglvænget 7-9",
+  "postnr": "7400",
+  "by": "Herning",
+  "region": "Midtjylland",
+  "breddegrad": 56.135292,
+  "laengdegrad": 8.927899,
+  "telefon": "97 16 14 18",
+  "email": "info@scamping.dk",
+  "hjemmeside": "https://scamping.dk/",
+  "aabningstider": {
+    "mandag": "10:00-17:00",
+    "tirsdag": "10:00-17:00",
+    "onsdag": "10:00-17:00",
+    "torsdag": "10:00-17:00",
+    "fredag": "10:00-17:00",
+    "loerdag": "10:00-14:00",
+    "soendag": "10:00-16:00",
+    "note": "Butik og salg. Julelukket fra 11. december til 4. januar kl. 10."
+  },
+  "aabningstiderVaerksted": {
+    "mandag": "10:00-14:00",
+    "tirsdag": "10:00-14:00",
+    "onsdag": "10:00-14:00",
+    "torsdag": "10:00-14:00",
+    "fredag": "10:00-14:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "note": null
+  },
+  "nyeMaerkerCampingvogne": null,
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": [
+    "Camp-Let"
+  ],
+  "saelgerBrugte": true,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "mover-montering",
+    "montering af ekstraudstyr"
+  ],
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "28496583",
+  "etableret": 2005,
+  "sammeFirma": null,
+  "beskrivelse": "Campingbutik i Herning med brugte campingvogne og autoriseret Camp-Let-center. Værkstedet reparerer campingvogne, teltvogne og autocampere og laver gastest, fugttest og forsikringsskader. Stor butik med fortelte og udstyr.",
+  "kilder": [
+    {
+      "url": "https://scamping.dk/kontakt/",
+      "hvad": "Adresse, telefon, e-mail og åbningstider for butik og værksted",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://scamping.dk/",
+      "hvad": "Camp-Let-center, brugte vogne, etableret 2005, juleferie",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://scamping.dk/vaerksted/",
+      "hvad": "Værkstedets ydelser",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.dba.dk/mobility/dealer/8311522/sorens-camping-aps",
+      "hvad": "CVR og link til hjemmeside (DBA-forhandlerprofil)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "DCU's liste over test- og servicecentre (ikke på listen)",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?street=Teglv%C3%A6nget+9&postalcode=7400&country=Denmark&format=jsonv2",
+      "hvad": "Koordinater (OpenStreetMap Nominatim) ud fra adressen",
+      "tjekketDato": "2026-12-21"
+    }
+  ],
+  "sidstTjekket": "2026-12-21"
+}
