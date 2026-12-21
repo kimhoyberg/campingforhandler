@@ -20,13 +20,11 @@ const guides = [
 <Base {title} {description} crumbs={[{ navn: 'Forside', url: '/' }, { navn: 'Guides', url: '/guide/' }]}>
   <h1>Guides</h1>
   <p class="lead">Det, der er godt at vide, før du køber campingvogn.</p>
-  <ul class="cards">
+  <ul class="tiles wide">
     {
       guides.map((g) => (
-        <li class="card">
-          <h3>
-            <a href={g.url}>{g.navn}</a>
-          </h3>
+        <li class="tile">
+          <a href={g.url}>{g.navn}</a>
           <p>{g.tekst}</p>
         </li>
       ))

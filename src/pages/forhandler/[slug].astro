@@ -311,14 +311,14 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
 
   <section aria-labelledby="h-flere">
     <h2 id="h-flere">Flere forhandlere</h2>
-    <ul class="linklist">
-      <li><a href={`/region/${region.slug}/`}>Alle forhandlere i {d.region}</a></li>
+    <ul class="chips">
+      <li><a class="chip" href={`/region/${region.slug}/`}>Alle forhandlere i {d.region}</a></li>
       {
         alleMaerker.slice(0, 4).map((n) => {
           const m = maerkeByNavn(n)!;
           return (
             <li>
-              <a href={`/maerke/${m.slug}/`}>Alle {n}-forhandlere i Danmark</a>
+              <a class="chip" href={`/maerke/${m.slug}/`}>Alle {n}-forhandlere i Danmark</a>
             </li>
           );
         })
@@ -326,7 +326,7 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
       {
         services.slice(0, 3).map((s) => (
           <li>
-            <a href={`/service/${s.slug}/`}>{s.titel}</a>
+            <a class="chip" href={`/service/${s.slug}/`}>{s.titel}</a>
           </li>
         ))
       }

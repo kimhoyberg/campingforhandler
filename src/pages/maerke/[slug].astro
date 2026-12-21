@@ -31,17 +31,18 @@ const description = `Se hvem der forhandler nye ${m.navn} ${m.type} i Danmark: $
   <Fragment slot="foer">
     {
       kombi.length > 0 && (
-        <p>
-          Se også:{' '}
-          {kombi.map((k, i) => (
-            <>
-              {i > 0 && ', '}
-              <a href={`/maerke/${m.slug}/${k.region.slug}/`}>
-                {m.navn} i {k.region.navn}
-              </a>
-            </>
-          ))}
-        </p>
+        <div class="genveje">
+          <span>Se også</span>
+          <ul class="chips">
+            {kombi.map((k) => (
+              <li>
+                <a class="chip" href={`/maerke/${m.slug}/${k.region.slug}/`}>
+                  {m.navn} i {k.region.navn}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       )
     }
   </Fragment>

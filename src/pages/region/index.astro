@@ -10,12 +10,12 @@ const description = `Find forhandlere af campingvogne i din del af Danmark: ${li
 <Base {title} {description} crumbs={[{ navn: 'Forside', url: '/' }, { navn: 'Regioner', url: '/region/' }]}>
   <h1>Regioner</h1>
   <p class="lead">Vælg din region for at se forhandlere tæt på dig.</p>
-  <ul class="linklist">
+  <ul class="tiles">
     {
       liste.map(({ r, n }) => (
-        <li>
-          {n > 0 ? <a href={`/region/${r.slug}/`}>{r.navn}</a> : r.navn}{' '}
-          <span class="small">({antal(n, 'forhandler', 'forhandlere')})</span>
+        <li class="tile">
+          {n > 0 ? <a href={`/region/${r.slug}/`}>{r.navn}</a> : <strong>{r.navn}</strong>}
+          <p>{antal(n, 'forhandler', 'forhandlere')}</p>
         </li>
       ))
     }

@@ -34,15 +34,18 @@ const description = `${liste.length === 1 ? 'Forhandler' : 'Forhandlere'} af cam
   <Fragment slot="foer">
     {
       kombi.length > 0 && (
-        <p>
-          Mærker med flere forhandlere i {r.navn}:{' '}
-          {kombi.map((k, i) => (
-            <>
-              {i > 0 && ', '}
-              <a href={`/maerke/${k.maerke.slug}/${r.slug}/`}>{k.maerke.navn}</a>
-            </>
-          ))}
-        </p>
+        <div class="genveje">
+          <span>Mærker med flere forhandlere i {r.navn}</span>
+          <ul class="chips">
+            {kombi.map((k) => (
+              <li>
+                <a class="chip" href={`/maerke/${k.maerke.slug}/${r.slug}/`}>
+                  {k.maerke.navn}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       )
     }
   </Fragment>

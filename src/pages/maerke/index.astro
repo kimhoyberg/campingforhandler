@@ -12,11 +12,12 @@ const description = `Vælg et mærke og se, hvilke danske forhandlere der sælge
   <p class="lead">
     Vælg det mærke, du er interesseret i. Listen viser forhandlere, der sælger mærket nyt – de fleste kan også servicere det.
   </p>
-  <ul class="linklist columns">
+  <ul class="tiles">
     {
       liste.map(({ m, n }) => (
-        <li>
-          <a href={`/maerke/${m.slug}/`}>{m.navn}</a> <span class="small">({antal(n, 'forhandler', 'forhandlere')})</span>
+        <li class="tile">
+          <a href={`/maerke/${m.slug}/`}>{m.navn}</a>
+          <p>{antal(n, 'forhandler', 'forhandlere')}</p>
         </li>
       ))
     }
