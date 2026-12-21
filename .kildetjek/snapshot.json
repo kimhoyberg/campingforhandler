@@ -1151,10 +1151,8 @@
  },
  "https://www.campingparken.dk/vaerksted/kontakt-og-aabningstider/": {
   "status": 200,
-  "hash": "1b845d05b49e",
+  "hash": "e4e313170227",
   "tider": [
-   "08:00 - 16:00",
-   "08:00 - 15:30",
    "Tjelevej 10-12"
   ],
   "ydelser": [
@@ -1459,53 +1457,65 @@
  },
  "https://www.hbcc.dk/": {
   "status": 200,
-  "hash": "122db465a43f",
+  "hash": "f40e7649a63d",
   "tider": [
-   "3 & 4 december - kl. 10–17 · Julelukket 5. dec.–4 januar kl. 10 🎄",
-   "10:00 - 17:00"
+   "10–17",
+   "10–15",
+   "Vi holder julelukket og er tilbage mandag den 4. januar kl. 10. Tak for i år, vi glæder os til at se jer igen. God jul og godt nytår!"
   ]
  },
  "https://www.hbcc.dk/autocampere/alle-autocampere/": {
   "status": 200,
-  "hash": "c2069e9d209c",
+  "hash": "f40e7649a63d",
   "tider": [
-   "10:00 - 17:00"
+   "10–17",
+   "10–15",
+   "Vi holder julelukket og er tilbage mandag den 4. januar kl. 10. Tak for i år, vi glæder os til at se jer igen. God jul og godt nytår!"
   ]
  },
  "https://www.hbcc.dk/campingvogne/adria/": {
   "status": 200,
-  "hash": "c2069e9d209c",
+  "hash": "f40e7649a63d",
   "tider": [
-   "10:00 - 17:00"
+   "10–17",
+   "10–15",
+   "Vi holder julelukket og er tilbage mandag den 4. januar kl. 10. Tak for i år, vi glæder os til at se jer igen. God jul og godt nytår!"
   ]
  },
  "https://www.hbcc.dk/campingvogne/brugte-campingvogne/": {
   "status": 200,
-  "hash": "c2069e9d209c",
+  "hash": "f40e7649a63d",
   "tider": [
-   "10:00 - 17:00"
+   "10–17",
+   "10–15",
+   "Vi holder julelukket og er tilbage mandag den 4. januar kl. 10. Tak for i år, vi glæder os til at se jer igen. God jul og godt nytår!"
   ]
  },
  "https://www.hbcc.dk/campingvogne/fendt/": {
   "status": 200,
-  "hash": "c2069e9d209c",
+  "hash": "f40e7649a63d",
   "tider": [
-   "10:00 - 17:00"
+   "10–17",
+   "10–15",
+   "Vi holder julelukket og er tilbage mandag den 4. januar kl. 10. Tak for i år, vi glæder os til at se jer igen. God jul og godt nytår!"
   ]
  },
  "https://www.hbcc.dk/om-os/kontakt/": {
   "status": 200,
-  "hash": "4304fcdf02f5",
+  "hash": "f40e7649a63d",
   "tider": [
-   "Mandag - Fredag 10-17",
-   "Weekend og helligdage 10-15"
+   "10–17",
+   "10–15",
+   "Vi holder julelukket og er tilbage mandag den 4. januar kl. 10. Tak for i år, vi glæder os til at se jer igen. God jul og godt nytår!"
   ]
  },
  "https://www.hbcc.dk/vaerksted/": {
   "status": 200,
-  "hash": "de9f0f7e2ff9",
+  "hash": "d9676d3c312f",
   "tider": [
-   "10:00 - 17:00"
+   "10–17",
+   "10–15",
+   "Vi holder julelukket og er tilbage mandag den 4. januar kl. 10. Tak for i år, vi glæder os til at se jer igen. God jul og godt nytår!"
   ],
   "ydelser": [
    "værksted",
@@ -1630,17 +1640,15 @@
  },
  "https://www.hjorringcamping.dk/kontakt/aabningstider/": {
   "status": 200,
-  "hash": "5a5ad73135a3",
+  "hash": "833615db422a",
   "tider": [
-   "Mandag 09:00 - 17:00",
-   "Tirsdag 09:00 - 17:00",
-   "Onsdag 09:00 - 17:00",
-   "Torsdag 09:00 - 17:00",
-   "Fredag 09:00 - 17:00",
+   "Mandag Juleferie lukket",
+   "Tirsdag Juleferie lukket",
+   "Onsdag Juleferie lukket",
+   "Torsdag Juleferie lukket",
+   "Fredag Juleferie lukket",
    "Lørdag Lukket",
-   "Søndag Lukket",
-   "07:00 - 15:30",
-   "07:00 - 12:00"
+   "Søndag Lukket"
   ],
   "ydelser": [
    "værksted",
@@ -1804,9 +1812,10 @@
  },
  "https://www.kg-camping.dk/": {
   "status": 200,
-  "hash": "d708ecbf98b4",
+  "hash": "fa5e08dd743d",
   "tider": [
    "Køb de sidste gaver | 22. dec. 14 - 16",
+   "14:00 - 16:00",
    "Nåede du det ikke - så er webshoppen er altid åben og Tom og Morten holder julestue den 22. december kl. 14-16."
   ],
   "maerker": [
@@ -1820,16 +1829,16 @@
  },
  "https://www.kg-camping.dk/brugte-campingvogne": {
   "status": 200,
-  "hash": "c2069e9d209c",
+  "hash": "ba295008dbe8",
   "tider": [
-   "10:00 - 17:00"
+   "14:00 - 16:00"
   ]
  },
  "https://www.kg-camping.dk/nye-campingvogne": {
   "status": 200,
-  "hash": "ef0f7b9d971d",
+  "hash": "38c9a8022e0b",
   "tider": [
-   "10:00 - 17:00"
+   "14:00 - 16:00"
   ],
   "maerker": [
    "Adria",
@@ -2348,58 +2357,46 @@
  },
  "https://www.silkeborgcaravancenter.dk/": {
   "status": 200,
-  "hash": "cf2d77416c97",
+  "hash": "a2d3a88b9cd8",
   "tider": [
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ]
  },
  "https://www.silkeborgcaravancenter.dk/Autocampere": {
   "status": 200,
-  "hash": "1f21173c07fc",
+  "hash": "c7845e3e316f",
   "tider": [
    "I 2026 kan vi byde velkommen til det franske luksus mærke Autostar som tilbyder autocampere hvor man lige får lidt mere af det hele!",
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ]
  },
  "https://www.silkeborgcaravancenter.dk/Campingvogne/adria": {
   "status": 200,
-  "hash": "cf2d77416c97",
+  "hash": "a2d3a88b9cd8",
   "tider": [
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ]
  },
  "https://www.silkeborgcaravancenter.dk/Campingvogne/hobby": {
   "status": 200,
-  "hash": "d3731f278684",
+  "hash": "343bb64e5ab4",
   "tider": [
    "I 460 SFf modellen finder man en dejlig queenseng i forenden af vognen, stort køleskab, endekøkkenet og lækkert nyt badeværelse med mulighed for brusebad.",
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ]
  },
  "https://www.silkeborgcaravancenter.dk/combi-camp-teltvogne": {
   "status": 200,
-  "hash": "cf2d77416c97",
+  "hash": "a2d3a88b9cd8",
   "tider": [
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ]
  },
  "https://www.silkeborgcaravancenter.dk/om-os": {
   "status": 200,
-  "hash": "d7481c95b796",
+  "hash": "fcb60963ff68",
   "tider": [
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ],
   "ydelser": [
    "værksted",
@@ -2415,21 +2412,56 @@
  },
  "https://www.silkeborgcaravancenter.dk/om-os/find-os": {
   "status": 200,
-  "hash": "cf2d77416c97",
+  "hash": "a2d3a88b9cd8",
   "tider": [
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
+  ]
+ },
+ "https://www.silkeborgcaravancenter.dk/om-os/Salgsafdelingen": {
+  "status": 200,
+  "hash": "d13c660fbd25",
+  "tider": [
+   "Hverdage: 10.00-17.00",
+   "Lørdag: LUKKET",
+   "Søndag: 11.00-15.00",
+   "Helligdage: 11.00-15.00",
+   "Skærtorsdag: 11.00-15.00",
+   "Langfredag: 11.00-15.00",
+   "Lørdag 27/3: Lukket",
+   "2. Påskedag: 11.00-15.00",
+   "Kr. Himmelfartsdag: 11.00-15.00",
+   "2. Pinsedag 11.00-15.00",
+   "Henrik er søn af huset og har primært sin gang som specialist på værkstedet, men er også at finde i butikken i weekenderne. Har været i huset siden 2005.",
+   "Priorsvej 9 - 11"
+  ]
+ },
+ "https://www.silkeborgcaravancenter.dk/om-os/vaerksted": {
+  "status": 200,
+  "hash": "6b24c65683cc",
+  "tider": [
+   "Mandag-torsdag: kl. 8.00-16.00",
+   "Fredag: kl. 8.00-15.00",
+   "TELEFONTID: kl. 10.00-12.00 & 13.00-16.00",
+   "Lørdag og Søndag: LUKKET",
+   "Henrik er søn af huset og er vores specialist på værkstedet, men er også at finde i butikken i weekenderne. Har været i huset siden 2005.",
+   "Priorsvej 9 - 11"
+  ],
+  "ydelser": [
+   "værksted",
+   "gastest",
+   "fugttest",
+   "forsikringsskade",
+   "udlejning",
+   "autocamper",
+   "teltvogn"
   ]
  },
  "https://www.silkeborgcaravancenter.dk/Service/brugtvognstest": {
   "status": 200,
-  "hash": "f63a19e6062d",
+  "hash": "c48d5a2f07b9",
   "tider": [
    "Karakter: Der gives en karakter for vognen på en skala fra 1 - 5, hvor 1 er bedst. Vognen forsynes med årsmærke, DCU Testet.",
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ],
   "ydelser": [
    "værksted",
@@ -2444,11 +2476,9 @@
  },
  "https://www.silkeborgcaravancenter.dk/Service/fugttest": {
   "status": 200,
-  "hash": "3add7b299fb1",
+  "hash": "8dbbf3e883df",
   "tider": [
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ],
   "ydelser": [
    "værksted",
@@ -2463,11 +2493,9 @@
  },
  "https://www.silkeborgcaravancenter.dk/Service/gastest": {
   "status": 200,
-  "hash": "3add7b299fb1",
+  "hash": "8dbbf3e883df",
   "tider": [
-   "Priorsvej 9 - 11",
-   "Salgsafdelingen: 10:00 - 17:00",
-   "Værksted: 08:00 - 16:00"
+   "Priorsvej 9 - 11"
   ],
   "ydelser": [
    "værksted",

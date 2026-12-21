@@ -38,9 +38,13 @@ const forrige = existsSync(snapshotFil) ? JSON.parse(readFileSync(snapshotFil, '
 const YDELSER = ['værksted', 'dcu', 'gastest', 'fugttest', 'forsikringsskade', 'mover', 'udlejning', 'opbevaring', 'autocamper', 'teltvogn', 'brugte'];
 const DAG = /\b(mandag|tirsdag|onsdag|torsdag|fredag|lørdag|søndag|hverdage|weekend|helligdag|man|tirs|ons|tors|fre|lør|søn)\b/i;
 // Linjer der skifter efter klokken ("I dag: 10–17", "Vi har lukket – på gensyn torsdag", "Åbner 10:00 onsdag")
-const DYNAMISK = /\b(dato:|i ?dag|i ?morgen|på gensyn|åbner kl|åbner \d|åben til|åbent indtil|åbent nu|lukker om|har lukket|vi har åben|lukket ·)/i;
+const DYNAMISK = /\b(dato:|i ?dag|i ?morgen|på gensyn|åbner kl|åbner \d|åben til|åbent indtil|åbent nu|lukker om|har lukket|vi har åben|lukket ·|lukket nu|vi ses igen)/i;
+// Kalenderlinjer med kun ugedag og dato ("Tirs 22. dec.") skifter hver uge.
+const KALENDER = /^(man|tirs|ons|tors|fre|lør|søn)\w*\.? \d{1,2}\. ?\p{L}+\.?$/iu;
+// Bokse med "Åbningstider i dag" viser kun dagens tider i de næste linjer.
+const I_DAG_OVERSKRIFT = /^åbningstider i dag$/i;
 // Linjer med mål, antal eller bildata ("Sovepladser: 2–3 personer", "1. reg dato 26-08-2025") ligner tidsrum, men er det ikke.
-const IKKE_TID = /sovepladser|personer|meter|\bkm\b|reg\.? ?dato|\bkr\.?\s*\d|\d,-\s*kr\b|\bpers\b|\bkg\b|\bcm\b|\bmm\b/i;
+const IKKE_TID = /sovepladser|personer|meter|\bkm\b|reg\.? ?dato|\bkr\.?\s*\d|\d,-\s*kr\b|\bpers\b|\bkg\b|\bcm\b|\bmm\b|\d,\d{2}\s*m\b/i;
 const TIDSRUM = /\b\d{1,2}(?:[.:]\d{2})?\s*(?:-|–|til)\s*\d{1,2}(?:[.:]\d{2})?\b/;
 
 async function hent(url) {
@@ -124,7 +128,18 @@ function udtraek(html, hvad) {
   const linjer = tekst(html);
   const alt = linjer.join(' ').toLowerCase();
   const tider = [
-    ...new Set(linjer.filter((l) => l.length < 160 && !DYNAMISK.test(l) && !IKKE_TID.test(l) && (DAG.test(l) || TIDSRUM.test(l)) && /\d|lukket/i.test(l))),
+    ...new Set(
+      linjer.filter(
+        (l, i) =>
+          l.length < 160 &&
+          !DYNAMISK.test(l) &&
+          !IKKE_TID.test(l) &&
+          !KALENDER.test(l) &&
+          !linjer.slice(Math.max(0, i - 2), i).some((f) => I_DAG_OVERSKRIFT.test(f)) &&
+          (DAG.test(l) || TIDSRUM.test(l)) &&
+          /\d|lukket/i.test(l),
+      ),
+    ),
   ].slice(0, 80);
   const ud = { tider };
   // Hele ord, så fx "Kabe" ikke findes i "kabel".

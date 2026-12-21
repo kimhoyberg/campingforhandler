@@ -36,7 +36,9 @@
   "ydelser": [
     "gastest",
     "fugttest",
-    "forsikringsskader"
+    "forsikringsskader",
+    "mover-montering",
+    "montering af ekstraudstyr"
   ],
   "dcuTestcenter": false,
   "udlejning": null,
@@ -51,32 +53,32 @@
     {
       "url": "https://www.juelsautoogcamp.dk/",
       "hvad": "Adresse, telefon, e-mail, CVR, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.juelsautoogcamp.dk/kontakt-os",
       "hvad": "Kontakt",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.juelsautoogcamp.dk/alle-nye-campingvogne",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.juelsautoogcamp.dk/brugte-campingvogne",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.juelsautoogcamp.dk/autocamper/klar-til-nye-eventyr-find-din-autocamper-hos-os/elnagh",
       "hvad": "Elnagh-autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.juelsautoogcamp.dk/campingvaerkstedet",
-      "hvad": "Campingværksted",
-      "tjekketDato": "2026-11-24"
+      "hvad": "Campingværksted, gastest, fugttest, montering af mover og udstyr",
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://api.knaustabbert.de/api/dealer?country=DK",
@@ -94,5 +96,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-21"
 }

@@ -18,9 +18,18 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-15:00",
-    "note": null
+    "note": "Helligdage 11–15 (pinsedag og påskedag lukket). Juleferie fra 18. december 2026 kl. 16 til 3. januar 2027 kl. 11. Fremvisning i ferien efter aftale."
   },
-  "aabningstiderVaerksted": null,
+  "aabningstiderVaerksted": {
+    "mandag": "08:00-16:00",
+    "tirsdag": "08:00-16:00",
+    "onsdag": "08:00-16:00",
+    "torsdag": "08:00-16:00",
+    "fredag": "08:00-15:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "note": "Telefontid 10–12 og 13–16."
+  },
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Hobby"
@@ -56,52 +65,62 @@
     {
       "url": "https://www.silkeborgcaravancenter.dk/",
       "hvad": "Telefon, e-mail, CVR, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.silkeborgcaravancenter.dk/om-os/Salgsafdelingen",
+      "hvad": "Åbningstider salg, juleferie",
+      "tjekketDato": "2026-12-21"
+    },
+    {
+      "url": "https://www.silkeborgcaravancenter.dk/om-os/vaerksted",
+      "hvad": "Åbningstider værksted",
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/om-os",
       "hvad": "Historie, DCU-testcenter, medlemskab",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/om-os/find-os",
       "hvad": "Adresse",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/Campingvogne/adria",
       "hvad": "Adria",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/Campingvogne/hobby",
       "hvad": "Hobby",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/Autocampere",
       "hvad": "Autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/combi-camp-teltvogne",
       "hvad": "Teltvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/Service/gastest",
       "hvad": "Gastest",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/Service/fugttest",
       "hvad": "Fugttest",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.silkeborgcaravancenter.dk/Service/brugtvognstest",
       "hvad": "Brugtvognstest",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://data.hobby-caravan.de/dk/api/dealers",
@@ -124,5 +143,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-21"
 }

@@ -18,7 +18,7 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
-    "note": "1. september – 18. december. Fra 4. januar til 31. august er søndag 10–16. Særlige tider i påske og pinse."
+    "note": "1. september – 18. december. Fra 4. januar til 31. august er søndag 10–16. Hjemmesiden oplyser ingen tider fra 19. december til 3. januar, så ring før besøg i julen. Særlige tider i påske og pinse."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -59,37 +59,37 @@
     {
       "url": "https://www.hinshoj.dk/",
       "hvad": "Mærker, webshop, fremhævede vogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hinshoj.dk/information/aabningstider/",
       "hvad": "Åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hinshoj.dk/information/om-os/",
       "hvad": "Historie og mærker",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hinshoj.dk/kontakt/kontakt-os/",
       "hvad": "Telefon og e-mail",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hinshoj.dk/campingvogne/nye-campingvogne/",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hinshoj.dk/autocampere/nye-autocampere/",
       "hvad": "Nye autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hinshoj.dk/vaerksted/information/",
       "hvad": "Værksted, gastest, fugttest, servicebil",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.bilbasen.dk/find-en-forhandler/bilforhandler-hinshoej-caravan-as-id2538",
@@ -107,5 +107,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-21"
 }

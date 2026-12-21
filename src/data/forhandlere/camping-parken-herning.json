@@ -28,7 +28,7 @@
     "fredag": "08:00-15:30",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Værksted og DCU-testcenter. Tlf. 99 29 10 59."
+    "note": "Værksted og DCU-testcenter. Tlf. 99 29 10 59. Den 21. december 2026 viser hjemmesiden værkstedet som lukket alle ugens dage uden at sige hvor længe. Ring før besøg."
   },
   "nyeMaerkerCampingvogne": [
     "Dethleffs"
@@ -68,17 +68,17 @@
     {
       "url": "https://www.campingparken.dk/",
       "hvad": "Adresse, telefon, e-mail, CVR, medlemskaber (sidefod)",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.campingparken.dk/kontakt-os/kontakt-salg/",
       "hvad": "Åbningstider salg",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.campingparken.dk/vaerksted/kontakt-og-aabningstider/",
       "hvad": "Åbningstider værksted",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.campingparken.dk/kontakt-os/firmaprofil/",
@@ -121,5 +121,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-12-15"
+  "sidstTjekket": "2026-12-21"
 }

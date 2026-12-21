@@ -18,7 +18,7 @@
     "fredag": "09:00-17:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Fra siden med åbningstider. Andre steder på hjemmesiden står søndag 13–16."
+    "note": "Fra siden med åbningstider. Andre steder på hjemmesiden står søndag 13–16. Juleferie fra 11. december 2026, åbner igen søndag 3. januar 2027. Fremvisning i ferien efter aftale på tlf. 40 14 81 10."
   },
   "aabningstiderVaerksted": {
     "mandag": "07:00-15:30",
@@ -28,7 +28,7 @@
     "fredag": "07:00-12:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Eller efter aftale. Andre steder på hjemmesiden står 7.30."
+    "note": "Eller efter aftale. Andre steder på hjemmesiden står 7.30. Juleferie til 3. januar 2027."
   },
   "nyeMaerkerCampingvogne": [
     "Adria",
@@ -58,17 +58,17 @@
     {
       "url": "https://www.hjorringcamping.dk/",
       "hvad": "Telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hjorringcamping.dk/kontakt/aabningstider/",
       "hvad": "Åbningstider butik og værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hjorringcamping.dk/kontakt/",
       "hvad": "Kontakt",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hjorringcamping.dk/campingvogne/nye-campingvogne/",
@@ -101,5 +101,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-21"
 }

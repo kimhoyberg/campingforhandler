@@ -18,7 +18,7 @@
     "fredag": "08:00-15:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": null
+    "note": "Juleferie fra 17. december 2026 til 3. januar 2027."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": null,
@@ -32,7 +32,9 @@
     "fugttest",
     "brugtvognstest",
     "forsikringsskader",
-    "service alle mærker"
+    "service alle mærker",
+    "mover-montering",
+    "montering af ekstraudstyr"
   ],
   "dcuTestcenter": true,
   "udlejning": null,
@@ -46,23 +48,23 @@
   "kilder": [
     {
       "url": "https://jcc.dk/",
-      "hvad": "Adresse, telefon, e-mail",
-      "tjekketDato": "2026-11-24"
+      "hvad": "Adresse, telefon, e-mail, juleferie (opslag på forsiden)",
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://jcc.dk/index.php/contact/",
       "hvad": "Åbningstider, CVR",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://jcc.dk/index.php/services/",
-      "hvad": "Værksted, DCU-tests, forsikringsskader",
-      "tjekketDato": "2026-11-24"
+      "hvad": "Værksted, DCU-tests, forsikringsskader, montering af mover og udstyr",
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://jcc.dk/index.php/projects/",
       "hvad": "Salgsliste med brugte vogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -75,5 +77,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-21"
 }

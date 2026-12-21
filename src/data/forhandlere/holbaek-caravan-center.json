@@ -13,12 +13,12 @@
   "aabningstider": {
     "mandag": "10:00-17:00",
     "tirsdag": "10:00-17:00",
-    "onsdag": "10:00-17:00",
+    "onsdag": "lukket",
     "torsdag": "10:00-17:00",
     "fredag": "10:00-17:00",
     "loerdag": "10:00-15:00",
     "soendag": "10:00-15:00",
-    "note": "Helligdage 10–15. Julelukket til 4. januar 2027 kl. 10."
+    "note": "Helligdage 10–15. Julelukket 5. december 2026 – 3. januar 2027, åbner igen mandag 4. januar kl. 10."
   },
   "aabningstiderVaerksted": null,
   "nyeMaerkerCampingvogne": [
@@ -51,17 +51,17 @@
     {
       "url": "https://www.hbcc.dk/",
       "hvad": "Telefon, e-mail, åbningstider, Sun Living",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hbcc.dk/om-os/kontakt/",
       "hvad": "Kontakt",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hbcc.dk/campingvogne/adria/",
       "hvad": "Adria",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hbcc.dk/campingvogne/fendt/",
@@ -71,17 +71,17 @@
     {
       "url": "https://www.hbcc.dk/campingvogne/brugte-campingvogne/",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hbcc.dk/autocampere/alle-autocampere/",
       "hvad": "Autocampere",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://www.hbcc.dk/vaerksted/",
       "hvad": "Værksted",
-      "tjekketDato": "2026-12-15"
+      "tjekketDato": "2026-12-21"
     },
     {
       "url": "https://dk.adria-mobil.com/find-forhandler",
@@ -99,5 +99,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-12-15"
+  "sidstTjekket": "2026-12-21"
 }
