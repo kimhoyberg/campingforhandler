@@ -18,6 +18,7 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "10:00-16:00",
+    "helligdage": null,
     "note": "Gælder butik."
   },
   "aabningstiderVaerksted": {
@@ -28,8 +29,10 @@
     "fredag": "10:00-12:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": null
   },
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Hobby",
     "Caravelair",
@@ -46,6 +49,21 @@
     "bremseeftersyn",
     "mover-service"
   ],
+  "priser": [
+    {
+      "ydelse": "fugttest",
+      "kr": 795,
+      "kilde": "https://www.skcaravan.dk/vaerksted/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "brugtvognstest",
+      "kr": 3195,
+      "kilde": "https://www.skcaravan.dk/vaerksted/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": null,
@@ -59,32 +77,32 @@
     {
       "url": "https://www.skcaravan.dk/",
       "hvad": "Mærker, adresse, telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.skcaravan.dk/praktisk-info/åbningstider/",
       "hvad": "Åbningstider butik og værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.skcaravan.dk/vaerksted/vaerksted/",
       "hvad": "Værkstedets ydelser og priser",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.skcaravan.dk/udlejning-af-campingvogne/udlejning-af-campingvogne/",
       "hvad": "Udlejning af campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.skcaravan.dk/autocamper/autocamper/",
       "hvad": "Autocampere til salg",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.skcaravan.dk/campingvogne/nye-campingvogne/",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -97,5 +115,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-22"
 }

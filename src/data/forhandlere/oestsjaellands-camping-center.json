@@ -16,9 +16,10 @@
     "onsdag": "lukket",
     "torsdag": "10:00-17:00",
     "fredag": "10:00-17:00",
-    "loerdag": "lukket",
-    "soendag": "lukket",
-    "note": "Gælder butik og salg. Weekendlukket fra 1. december resten af året, og juleferie fra 12. december 2026 til 2. januar 2027. Normalt lørdag 10–14 og søndag 11–15."
+    "loerdag": "10:00-14:00",
+    "soendag": "11:00-15:00",
+    "helligdage": null,
+    "note": "Butik og salg."
   },
   "aabningstiderVaerksted": {
     "mandag": "10:00-16:30",
@@ -28,8 +29,28 @@
     "fredag": "10:00-16:30",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": "Aflevering og afhentning af vogne i værkstedets åbningstid."
   },
+  "perioder": [
+    {
+      "fra": "2026-12-01",
+      "til": "2026-12-31",
+      "navn": "December",
+      "afdeling": "butik",
+      "tider": {
+        "loerdag": "lukket",
+        "soendag": "lukket"
+      }
+    },
+    {
+      "fra": "2026-12-12",
+      "til": "2027-01-01",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Knaus",
     "T@B",
@@ -50,6 +71,27 @@
     "bremseeftersyn",
     "montering af ekstraudstyr"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 1495,
+      "kilde": "https://oecc.dk/vaerksted/vaerkstedsprisliste/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 1295,
+      "kilde": "https://oecc.dk/vaerksted/vaerkstedsprisliste/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 955,
+      "kilde": "https://oecc.dk/vaerksted/vaerkstedsprisliste/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Begge tests sammen: 2.595 kr. Tillæg for vogne fra 2016.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": false,

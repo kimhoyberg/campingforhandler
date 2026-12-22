@@ -18,9 +18,19 @@
     "fredag": "09:30-17:00",
     "loerdag": "lukket",
     "soendag": "12:00-14:00",
-    "note": "Fra forhandlerens profil på DBA; egen hjemmeside viser ikke tiderne i tekstform. Lukket mellem jul og nytår og på helligdage, men åbent efter aftale. Telefon alle dage 9–21."
+    "helligdage": "lukket",
+    "note": "Fra forhandlerens profil på DBA; egen hjemmeside viser ikke tiderne i tekstform. Også åbent efter aftale. Telefon alle dage 9–21."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-25",
+      "til": "2027-01-01",
+      "navn": "Jul og nytår",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": null,
   "nyeMaerkerAutocampere": null,
   "teltvogne": null,
@@ -28,6 +38,8 @@
   "saelgerAutocampere": true,
   "vaerksted": null,
   "ydelser": [],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": null,

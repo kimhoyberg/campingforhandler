@@ -29,6 +29,15 @@ const description = `${s.titel}: ${liste.length} ${liste.length === 1 ? 'forhand
     { navn: s.kort, url: `/service/${s.slug}/` },
   ]}
 >
+  <Fragment slot="foer">
+    {
+      ['vaerksted', 'gastest', 'fugttest', 'dcu-testcenter'].includes(s.slug) && (
+        <p>
+          <a href="/priser/">Sammenlign værkstedernes priser på gastest og fugttest</a>
+        </p>
+      )
+    }
+  </Fragment>
   <p class="small" style="margin-top:1.25rem">
     Findes i: {iRegioner.join(', ')}. Mangler der en forhandler? <a href="/ret-oplysninger/">Skriv til os</a>.
   </p>

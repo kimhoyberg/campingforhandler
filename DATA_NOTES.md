@@ -45,7 +45,8 @@ Bekræftet for alle 10 ud fra DCU's egen liste (dcu.dk/da/medlemsfordele/dcu-ser
 | SK Caravan | Telefon | Én side nævner +45 65 96 71 05. Resten af siden og DBA: 54 34 88 88. | 54 34 88 88. |
 | SK Caravan | Autocampere | Siden skriver, at de forhandler LMC-autocampere. LMC-mærket er så vidt vides stoppet. | Sælger autocampere = ja, men ingen nye autocampermærker angivet. |
 | Vestsjællands Campingcenter | CVR | To selskaber på adressen: 29205922 (ejendomsselskab) og 29511233 (fra Creditsafe). | `null`. |
-| Vestjysk Camping Center | Hjemmeside | vestjyskcamping.dk står i Knaus Tabberts søgning, men domænet svarer ikke (DNS-fejl, og uden www et ugyldigt certifikat). | `hjemmeside: null`. |
+| Vestjysk Camping Center | Hjemmeside | vestjyskcamping.dk står i Knaus Tabberts søgning, men domænet svarede ikke i november. 22. december virker siden over http. | Brugt som kilde (http, ikke https). |
+| Vestjysk Camping Center | Etableret | Før stod 1988 (CVR). Egen side: siden 1965. | 1965. |
 | Vestjysk Camping Center | Mærker | Søgeresultater fra Krak/Campingunivers nævner Knaus, Kabe og Sprite, men det kunne ikke bekræftes. | `null` (ukendt). |
 | Bijé Fritid & Camping | Etableret | Krak/De Gule Sider nævner 1986 (kun set i søgeresultat). CVR 41144556 er et nyere ApS. | `null`. |
 | Camping Parken Herning | Etableret | Historien siger "begyndelsen af 1960'erne" – intet præcist år. | `null`. |
@@ -208,3 +209,17 @@ Alle 52 virksomheder, der har campingvogne til salg som forhandler på DBA, er g
 - **Campingeksport**, Viborg: opkøber vogne til eksport og sælger ikke til private.
 - **Vestfyns Caravan v/Ellebæk Group**: hjemmesiden handler om biler og veteranbiler, ikke campingvogne.
 - **IA Camping** (Haderup), **Storstrøms Camping Service** (Nørre Alslev), **Damholthandel** (Ikast) og **DMCT** (Brørup): ingen egen hjemmeside på DBA-profilen. Kan tages med, hvis de får en, eller hvis forhandleren selv bekræfter oplysningerne.
+
+## Runde 8: ferier og priser (22. december 2026)
+
+**Juleferie uden fuld dato:** Aabycamp og Svendborg Camping Center skriver ikke, hvornår de åbner igen. Aarhus Caravansalg, Struer Caravan og Viborg Caravan Center skriver ikke, hvornår ferien begyndte.
+
+**Usikkert:**
+- **Camping Parken Herning** viser mandag og søndag 11–16 på salgssiden og lukket alle dage på værkstedssiden, uden forklaring. Siden siger derfor "ring først".
+- **Hinshøj Caravan** oplyser ingen tider 19. december – 3. januar. Det er ikke det samme som lukket.
+- **NH Camping** er lukket "til den 4/1" og **NN Salg og Service** "til den 4 jan.". Begge er regnet med 4. januar som sidste lukkedag.
+- **Kais Caravan** skriver "4. januar 2026", men mener tydeligvis 2027.
+- **Svendborg Camping Center:** Fendt kunne ikke bekræftes, så datoen for sidste tjek er ikke rykket.
+- **Vestjysk Camping Center** oplyser kun tider for 16. august – 25. oktober. Resten af sæsonen er ukendt.
+
+**Priser:** fundet hos 23 værksteder. Ingen gas- eller fugttestpris på hjemmesiden hos Hvalsø, KG, Holbæk, Juels, Brønderslev, Campinggården, Kronjylland, Lunderskov, Møllegården (kun servicepakker), Jyderup og Sørens. LKC skriver 400 kr. plus moms, som er vist som 500 kr. Hjørring har dyrere garantitest for Adria og Knaus; den almindelige test er brugt.

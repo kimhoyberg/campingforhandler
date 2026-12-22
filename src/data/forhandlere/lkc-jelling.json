@@ -18,9 +18,11 @@
     "fredag": "10:00-14:00",
     "loerdag": "10:00-14:00",
     "soendag": "lukket",
-    "note": "Også efter aftale. Helligdage lukket."
+    "helligdage": "lukket",
+    "note": "Også efter aftale."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [],
   "nyeMaerkerCampingvogne": null,
   "nyeMaerkerAutocampere": null,
   "teltvogne": null,
@@ -28,6 +30,15 @@
   "saelgerAutocampere": null,
   "vaerksted": null,
   "ydelser": [],
+  "priser": [
+    {
+      "ydelse": "timepris",
+      "kr": 500,
+      "kilde": "https://www.lkchandel.dk/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Hjemmesiden skriver 400 kr. plus moms.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

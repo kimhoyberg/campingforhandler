@@ -1,6 +1,7 @@
 ---
 import type { Forhandler } from '../lib/data';
 import DealerCard from './DealerCard.astro';
+import KlikStat from './KlikStat.astro';
 
 interface Props {
   liste: Forhandler[];
@@ -12,3 +13,36 @@ const { liste, id } = Astro.props;
 <ul class="cards" id={id}>
   {liste.map((d) => <DealerCard d={d} />)}
 </ul>
+<div class="sammenlign-bar" hidden>
+  <span class="sammenlign-antal" aria-live="polite"></span>
+  <a class="btn" href="/sammenlign/">Sammenlign</a>
+  <button type="button" class="linkbtn">Ryd</button>
+</div>
+<KlikStat />
+
+<script>
+  import { opdaterStatus } from '../scripts/status';
+  opdaterStatus();
+
+  // Sammenlign: valget ligger kun i siden og i linket – intet gemmes i browseren.
+  const MAKS = 4;
+  const bar = document.querySelector<HTMLElement>('.sammenlign-bar')!;
+  const link = bar.querySelector('a')!;
+  const sti = link.getAttribute('href')!;
+  const felter = Array.from(document.querySelectorAll<HTMLInputElement>('.card .vaelg input'));
+  const vis = () => {
+    const valgt = felter.filter((f) => f.checked);
+    for (const f of felter) f.disabled = !f.checked && valgt.length >= MAKS;
+    bar.hidden = valgt.length === 0;
+    bar.querySelector('.sammenlign-antal')!.textContent =
+      valgt.length === 1 ? 'Vælg mindst én mere' : `${valgt.length} valgt${valgt.length === MAKS ? ' (højst fire)' : ''}`;
+    link.hidden = valgt.length < 2;
+    link.href = `${sti}?f=${valgt.map((f) => f.value).join(',')}`;
+  };
+  for (const f of felter) f.addEventListener('change', vis);
+  bar.querySelector('button')!.addEventListener('click', () => {
+    for (const f of felter) f.checked = false;
+    vis();
+  });
+  vis();
+</script>

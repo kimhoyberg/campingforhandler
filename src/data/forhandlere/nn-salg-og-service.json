@@ -18,7 +18,8 @@
     "fredag": "10:00-17:00",
     "loerdag": "12:00-16:00",
     "soendag": "12:00-16:00",
-    "note": null
+    "helligdage": null,
+    "note": "De normale tider vises ikke på hjemmesiden i juleferien."
   },
   "aabningstiderVaerksted": {
     "mandag": "07:30-15:30",
@@ -28,8 +29,18 @@
     "fredag": "07:30-15:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": null
   },
+  "perioder": [
+    {
+      "fra": "2026-12-18",
+      "til": "2027-01-04",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Fendt",
     "Hero Camper"
@@ -50,6 +61,27 @@
     "montering af ekstraudstyr",
     "udekørende service"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 950,
+      "kilde": "https://www.nnsalgogservice.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 795,
+      "kilde": "https://www.nnsalgogservice.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 600,
+      "kilde": "https://www.nnsalgogservice.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Gas- og fugttest sammen: 1.600 kr.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": true,
@@ -63,17 +95,17 @@
     {
       "url": "https://www.nnsalgogservice.dk/",
       "hvad": "Adresse, telefon, e-mail, mærker og åbningstider for butik og værksted",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.nnsalgogservice.dk/teltvogne/",
       "hvad": "Teltvogne fra Trigano",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.nnsalgogservice.dk/vaerksted/",
       "hvad": "Værksted, priser og vinteropbevaring",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.dba.dk/mobility/item/9084241",
@@ -91,5 +123,5 @@
       "tjekketDato": "2026-11-26"
     }
   ],
-  "sidstTjekket": "2026-11-26"
+  "sidstTjekket": "2026-12-22"
 }

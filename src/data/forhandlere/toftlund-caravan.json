@@ -18,6 +18,7 @@
     "fredag": "09:00-17:00",
     "loerdag": "lukket",
     "soendag": "12:00-16:00",
+    "helligdage": null,
     "note": "Ring gerne inden besøg."
   },
   "aabningstiderVaerksted": {
@@ -28,8 +29,18 @@
     "fredag": "09:00-16:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": null
   },
+  "perioder": [
+    {
+      "fra": "2026-12-05",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": null,
   "nyeMaerkerAutocampere": null,
   "teltvogne": null,
@@ -42,6 +53,27 @@
     "forsikringsskader",
     "service alle mærker"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 999,
+      "kilde": "https://www.toftlundcaravan.dk/serviceværksted/services",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 899,
+      "kilde": "https://www.toftlundcaravan.dk/serviceværksted/services",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 698,
+      "kilde": "https://www.toftlundcaravan.dk/serviceværksted/services",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Uden reservedele.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,
@@ -55,22 +87,22 @@
     {
       "url": "https://www.toftlundcaravan.dk/",
       "hvad": "Telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.toftlundcaravan.dk/kontakt-os/index",
       "hvad": "Kontakt og CVR",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.toftlundcaravan.dk/kontakt-os/hvem-er-vi",
       "hvad": "Om forretningen",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.toftlundcaravan.dk/serviceværksted/services",
       "hvad": "Værkstedets ydelser",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://api.knaustabbert.de/api/dealer?country=DK",
@@ -88,5 +120,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-22"
 }

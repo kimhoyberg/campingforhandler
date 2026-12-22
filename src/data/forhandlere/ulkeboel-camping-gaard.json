@@ -18,9 +18,11 @@
     "fredag": null,
     "loerdag": null,
     "soendag": null,
+    "helligdage": null,
     "note": "Ukendt. Hjemmesiden viser åbningstiderne med et script, som ikke kunne læses. Ring før besøg."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Fendt",
     "Hobby"
@@ -36,6 +38,21 @@
     "forsikringsskader",
     "service alle mærker"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 999,
+      "kilde": "https://www.ucg.dk/Vaerksted/Gastest",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 899,
+      "kilde": "https://www.ucg.dk/Vaerksted/Fugttest",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Tillæg for centralvarme: 349 kr.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

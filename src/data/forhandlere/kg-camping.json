@@ -16,9 +16,10 @@
     "onsdag": "10:00-17:00",
     "torsdag": "10:00-17:00",
     "fredag": "10:00-17:00",
-    "loerdag": "lukket",
+    "loerdag": "10:00-16:00",
     "soendag": "10:00-16:00",
-    "note": "Lørdag og helligdage normalt 10–16, men lørdagslukket september–december (undtagen ved åbent hus). Juleferie fra 16. december 2026 til 4. januar 2027, dog julestue tirsdag 22. december kl. 14–16."
+    "helligdage": "10:00-16:00",
+    "note": "Lørdagslukket september–december, undtagen ved åbent hus."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -28,8 +29,43 @@
     "fredag": "08:00-15:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Pauselukket 9.15–9.30. Lukket på helligdage."
+    "helligdage": "lukket",
+    "note": "Pauselukket 9.15–9.30."
   },
+  "perioder": [
+    {
+      "fra": "2026-09-01",
+      "til": "2026-12-31",
+      "navn": "September–december",
+      "afdeling": "butik",
+      "tider": {
+        "loerdag": "lukket"
+      }
+    },
+    {
+      "fra": "2026-12-16",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "butik",
+      "tider": "lukket"
+    },
+    {
+      "fra": "2026-12-22",
+      "til": "2026-12-22",
+      "navn": "Julestue",
+      "afdeling": "butik",
+      "tider": "14:00-16:00"
+    },
+    {
+      "fra": "2027-09-01",
+      "til": "2027-12-31",
+      "navn": "September–december",
+      "afdeling": "butik",
+      "tider": {
+        "loerdag": "lukket"
+      }
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Eriba",
@@ -49,6 +85,8 @@
     "fugttest",
     "forsikringsskader"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": true,
   "udlejning": null,
   "opbevaring": null,

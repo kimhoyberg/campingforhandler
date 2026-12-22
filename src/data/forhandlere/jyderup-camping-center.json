@@ -18,9 +18,19 @@
     "fredag": "08:00-15:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Juleferie fra 17. december 2026 til 3. januar 2027."
+    "helligdage": null,
+    "note": null
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-17",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": null,
   "nyeMaerkerAutocampere": null,
   "teltvogne": null,
@@ -36,6 +46,8 @@
     "mover-montering",
     "montering af ekstraudstyr"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": true,
   "udlejning": null,
   "opbevaring": null,

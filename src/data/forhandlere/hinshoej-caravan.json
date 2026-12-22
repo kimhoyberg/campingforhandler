@@ -17,10 +17,29 @@
     "torsdag": "10:00-17:00",
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
-    "soendag": "11:00-16:00",
-    "note": "1. september – 18. december. Fra 4. januar til 31. august er søndag 10–16. Hjemmesiden oplyser ingen tider fra 19. december til 3. januar, så ring før besøg i julen. Særlige tider i påske og pinse."
+    "soendag": "10:00-16:00",
+    "helligdage": null,
+    "note": "Søndag 11–16 fra 1. september til 18. december. Særlige tider i påske og pinse."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-19",
+      "til": "2027-01-03",
+      "navn": "Jul og nytår",
+      "afdeling": "butik",
+      "tider": null
+    },
+    {
+      "fra": "2027-09-01",
+      "til": "2027-12-18",
+      "navn": "Efterår",
+      "afdeling": "butik",
+      "tider": {
+        "soendag": "11:00-16:00"
+      }
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Hobby",
     "Fendt",
@@ -46,6 +65,8 @@
     "montering af ekstraudstyr",
     "udekørende service"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

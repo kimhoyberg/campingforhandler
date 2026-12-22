@@ -9,34 +9,53 @@
   "laengdegrad": 8.60495,
   "telefon": "97 43 22 11",
   "email": "vestjyskcamping@mail.dk",
-  "hjemmeside": null,
+  "hjemmeside": "http://www.vestjyskcamping.dk/",
   "aabningstider": {
-    "mandag": null,
-    "tirsdag": null,
-    "onsdag": null,
-    "torsdag": null,
-    "fredag": null,
-    "loerdag": null,
-    "soendag": null,
-    "note": "Ukendt. Forhandlerens hjemmeside kunne ikke åbnes, og producentens forhandlersøgning viser kun standardtider. Ring før besøg."
+    "mandag": "10:00-16:30",
+    "tirsdag": "10:00-16:30",
+    "onsdag": "10:00-16:30",
+    "torsdag": "10:00-16:30",
+    "fredag": "10:00-16:30",
+    "loerdag": "lukket",
+    "soendag": "12:00-15:00",
+    "helligdage": "12:00-15:00",
+    "note": "Tiderne gælder 16. august – 25. oktober. Værkstedet kan kontaktes på mail, mens butikken er vinterlukket."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-10-26",
+      "til": "2027-01-30",
+      "navn": "Vinterlukket",
+      "afdeling": "butik",
+      "tider": "lukket"
+    },
+    {
+      "fra": "2027-01-31",
+      "til": "2027-08-15",
+      "navn": "Forår og sommer",
+      "afdeling": "butik",
+      "tider": null
+    }
+  ],
   "nyeMaerkerCampingvogne": null,
   "nyeMaerkerAutocampere": null,
   "teltvogne": null,
-  "saelgerBrugte": null,
+  "saelgerBrugte": true,
   "saelgerAutocampere": null,
   "vaerksted": true,
   "ydelser": [],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,
   "webshop": null,
   "brancheforening": null,
   "cvr": "12210787",
-  "etableret": 1988,
+  "etableret": 1965,
   "sammeFirma": null,
-  "beskrivelse": "Mindre campingforhandler i Holstebro, som står i Knaus Tabberts forhandlersøgning med værksted. Hjemmesiden kunne ikke åbnes ved sidste tjek, så mærker og åbningstider er ikke bekræftet. Ring før du kører derud.",
+  "beskrivelse": "Campingcenter ved Holstebro siden 1965 med brugte campingvogne af forskellige mærker, fortelte og campingudstyr. Butikken holder vinterlukket til sidst i januar, men værkstedet kan kontaktes på mail.",
   "kilder": [
     {
       "url": "https://dealer.knaustabbert.de/en-uk/dealers/vestjysk-camping-center-aps-2175913576/",
@@ -45,8 +64,8 @@
     },
     {
       "url": "http://www.vestjyskcamping.dk/",
-      "hvad": "Egen hjemmeside – kunne ikke åbnes (DNS-fejl)",
-      "tjekketDato": "2026-11-24"
+      "hvad": "Egen hjemmeside: brugte vogne, historie, vinterlukning",
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.proff.dk/firma/vestjysk-campingcenter-aps/-/-/12210787",
@@ -62,7 +81,17 @@
       "url": "https://nominatim.openstreetmap.org/search?street=Sirvej+63&postalcode=7500&country=Denmark&format=jsonv2",
       "hvad": "Koordinater (OpenStreetMap Nominatim) ud fra adressen",
       "tjekketDato": "2026-11-24"
+    },
+    {
+      "url": "http://www.vestjyskcamping.dk/kontakt.html",
+      "hvad": "Åbningstider og kontakt",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "url": "http://www.vestjyskcamping.dk/information.html",
+      "hvad": "CVR, e-mail og adresse",
+      "tjekketDato": "2026-12-22"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-22"
 }

@@ -18,9 +18,28 @@
     "fredag": "10:00-17:00",
     "loerdag": "10:00-14:00",
     "soendag": "10:00-14:00",
-    "note": "Helligdage 10–14. Lukket alle lørdage fra 1. oktober 2026 til 1. februar 2027. Juleferie 12. december 2026 – 3. januar 2027; ring til Mickhael på 30 52 03 15 på hverdage 10–15 for fremvisning."
+    "helligdage": "10:00-14:00",
+    "note": "Lørdagslukket oktober–januar. I ferien: ring til Mickhael på 30 52 03 15 på hverdage 10–15 for fremvisning."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-10-01",
+      "til": "2027-01-31",
+      "navn": "Vinter",
+      "afdeling": "butik",
+      "tider": {
+        "loerdag": "lukket"
+      }
+    },
+    {
+      "fra": "2026-12-12",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Knaus",
     "Weinsberg",
@@ -43,6 +62,8 @@
     "service alle mærker",
     "montering af ekstraudstyr"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

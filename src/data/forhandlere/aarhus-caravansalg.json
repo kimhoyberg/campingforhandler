@@ -18,9 +18,19 @@
     "fredag": "11:00-15:00",
     "loerdag": "lukket",
     "soendag": "11:00-15:00",
-    "note": "Formiddage og onsdag efter aftale. Butikken holder lukket til mandag 4. januar 2027 kl. 12; køb af vogn kan aftales med Anders på 27 11 22 27."
+    "helligdage": null,
+    "note": "Formiddage og onsdag efter aftale. Køb af vogn i ferien kan aftales med Anders på 27 11 22 27."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": null,
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Caravelair",
     "Silver",
@@ -35,6 +45,8 @@
   "ydelser": [
     "forsikringsskader"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

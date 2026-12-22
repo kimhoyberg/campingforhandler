@@ -25,6 +25,12 @@ const alleUkendte = DAGE.every(({ key }) => uge[key] === null);
               <td>{visTekst(uge[key])}</td>
             </tr>
           ))}
+          {uge.helligdage && (
+            <tr>
+              <th scope="row">Helligdage</th>
+              <td>{visTekst(uge.helligdage)}</td>
+            </tr>
+          )}
         </tbody>
       </table>
     )

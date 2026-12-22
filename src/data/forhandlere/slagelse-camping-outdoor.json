@@ -18,9 +18,19 @@
     "fredag": null,
     "loerdag": null,
     "soendag": null,
-    "note": "Ukendt. Hjemmesiden viser åbningstiderne med et script, som ikke kunne læses. Julelukket 23. december 2026 – 3. januar 2027. Ring før besøg."
+    "helligdage": null,
+    "note": "Ukendt. Hjemmesiden viser åbningstiderne med et script, som ikke kunne læses. Ring før besøg."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-23",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Eriba",
     "Fendt",
@@ -41,6 +51,8 @@
     "fugttest",
     "mover-service"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": true,

@@ -18,7 +18,8 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
-    "note": "Helligdage 11–16. Lukket alle søndage i december og juleferie 11. december 2026 kl. 17 – 3. januar 2027."
+    "helligdage": "11:00-16:00",
+    "note": "Lukket søndage i december."
   },
   "aabningstiderVaerksted": {
     "mandag": "07:00-14:30",
@@ -28,8 +29,25 @@
     "fredag": "07:00-13:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Værkstedets telefon er åben 7.00–10.00. Kontaktsiden nævner 8.00 som start, men sidefoden og telefontiden siger 7.00. Juleferie 18. december 2026 kl. 12 – 3. januar 2027."
+    "helligdage": null,
+    "note": "Værkstedets telefon er åben 7.00–10.00. Kontaktsiden nævner 8.00 som start, men sidefoden og telefontiden siger 7.00."
   },
+  "perioder": [
+    {
+      "fra": "2026-12-12",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "butik",
+      "tider": "lukket"
+    },
+    {
+      "fra": "2026-12-19",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "vaerksted",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Hobby",
@@ -46,6 +64,33 @@
     "brugtvognstest",
     "forsikringsskader"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 1099,
+      "kilde": "https://www.ecc.dk/vaerksted",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 1099,
+      "kilde": "https://www.ecc.dk/vaerksted",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "brugtvognstest",
+      "kr": 2299,
+      "kilde": "https://www.ecc.dk/vaerksted",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 809,
+      "kilde": "https://www.ecc.dk/vaerksted",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Klubmedlemmer får lavere pris.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

@@ -18,9 +18,11 @@
     "fredag": "10:00-13:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": "Også åbent efter aftale. Svarer ikke på sms."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [],
   "nyeMaerkerCampingvogne": null,
   "nyeMaerkerAutocampere": null,
   "teltvogne": null,
@@ -34,6 +36,8 @@
     "mover-montering",
     "montering af ekstraudstyr"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": null,

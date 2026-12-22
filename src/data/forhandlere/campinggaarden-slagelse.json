@@ -18,9 +18,11 @@
     "fredag": "09:00-17:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": "Gælder salg og butik. Hjemmesiden skriver nu lukket lørdag og søndag; søndag var tidligere 10–16."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Dethleffs"
@@ -39,6 +41,8 @@
     "forsikringsskader",
     "bremseeftersyn"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": true,
   "udlejning": null,
   "opbevaring": true,

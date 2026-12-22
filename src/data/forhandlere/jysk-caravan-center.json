@@ -18,7 +18,8 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
-    "note": "Helligdage 11–16."
+    "helligdage": "11:00-16:00",
+    "note": null
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -28,8 +29,10 @@
     "fredag": "08:00-15:30",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": "lukket",
     "note": null
   },
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Fendt",
@@ -54,6 +57,33 @@
     "brugtvognstest",
     "mover-service"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 995,
+      "kilde": "https://jysk-caravan.dk/vaerksted/vaerkstedspriser/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 945,
+      "kilde": "https://jysk-caravan.dk/vaerksted/vaerkstedspriser/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "brugtvognstest",
+      "kr": 2795,
+      "kilde": "https://jysk-caravan.dk/vaerksted/vaerkstedspriser/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 704,
+      "kilde": "https://jysk-caravan.dk/vaerksted/vaerkstedspriser/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Uden reservedele og miljøtillæg.",
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": true,
@@ -67,37 +97,37 @@
     {
       "url": "https://jysk-caravan.dk/kontakt-os/",
       "hvad": "Åbningstider butik og værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://jysk-caravan.dk/adria-campingvogn/",
       "hvad": "Adresse, telefon, e-mail",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://jysk-caravan.dk/vogn-typer/ny-campingvogn/",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://jysk-caravan.dk/vogn-typer/ny-teltvogn/",
       "hvad": "Nye teltvogne (Camp-Let)",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://jysk-caravan.dk/autocamperliv/",
       "hvad": "Autocampere: Hobby og Ahorn, udlejning",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://jysk-caravan.dk/vaerksted/vaerkstedspriser/",
       "hvad": "Gastest, fugttest, brugtvognstest, mover",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://jysk-caravan.dk/vinteropbevaring/",
       "hvad": "Vinteropbevaring",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -110,5 +140,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-24"
+  "sidstTjekket": "2026-12-22"
 }

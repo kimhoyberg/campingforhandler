@@ -14,12 +14,18 @@ import {
   KILDETYPE_NAVN,
   erForaeldet,
   aabneAendringer,
+  bekraeftetDato,
+  PRISYDELSER,
+  kroner,
   type Forhandler,
 } from '../../lib/data';
 import { servicesFor } from '../../lib/services';
 import { arrangementerFor, periode, tidTekst, TYPE_NAVN } from '../../lib/arrangementer';
 import { abs, businessLd } from '../../lib/seo';
-import { SITE, KLIK } from '../../config';
+import { tidData } from '../../lib/tid';
+import Perioder from '../../components/Perioder.astro';
+import KlikStat from '../../components/KlikStat.astro';
+import { SITE } from '../../config';
 
 export function getStaticPaths() {
   return forhandlere.map((d) => ({ params: { slug: d.slug }, props: { d } }));
@@ -58,6 +64,30 @@ const emne = encodeURIComponent(`Ret oplysninger: ${d.navn} (${d.slug})`);
 const krop = encodeURIComponent(
   `Hej\n\nVi vil gerne rette følgende oplysninger om ${d.navn} på ${abs(`/forhandler/${d.slug}/`)} :\n\n- \n\nVenlig hilsen\n`,
 );
+const bekraeftet = bekraeftetDato(d);
+const ugeTekst = (u: typeof d.aabningstider) =>
+  (['mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'loerdag', 'soendag'] as const)
+    .map((k) => `${k.replace('oe', 'ø')} ${u[k] ?? '?'}`)
+    .join(', ');
+const bekraeft = `mailto:${SITE.rettelserEmail}?subject=${encodeURIComponent(`Bekræft oplysninger: ${d.navn} (${d.slug})`)}&body=${encodeURIComponent(
+  [
+    'Hej',
+    '',
+    `Jeg er fra ${d.navn}. Oplysningerne herunder er rigtige, eller jeg har rettet dem direkte i teksten:`,
+    '',
+    `Adresse: ${d.adresse}, ${d.postnr} ${d.by}`,
+    `Telefon: ${d.telefon ?? '?'}`,
+    `E-mail: ${d.email ?? '?'}`,
+    `Åbningstider: ${ugeTekst(d.aabningstider)}`,
+    ...(d.aabningstiderVaerksted ? [`Værksted: ${ugeTekst(d.aabningstiderVaerksted)}`] : []),
+    `Nye mærker: ${alleMaerker.join(', ') || '?'}`,
+    `Værksted: ${jaNej(d.vaerksted)}, udlejning: ${jaNej(d.udlejning)}, opbevaring: ${jaNej(d.opbevaring)}, webshop: ${jaNej(d.webshop)}`,
+    `Priser: ${PRISYDELSER.map((y) => `${y.navn.toLowerCase()} ${d.priser.find((p) => p.ydelse === y.id)?.kr ?? '?'}`).join(', ')}`,
+    'Ferie og særlige åbningstider: ',
+    '',
+    'Venlig hilsen',
+  ].join('\n'),
+)}`;
 const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
 ---
 
@@ -103,6 +133,22 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
     )
   }
 
+  <p class="status stor" data-tid={JSON.stringify(tidData(d))} data-foran={d.aabningstiderVaerksted ? 'Butik: ' : undefined}>Se åbningstiderne herunder</p>
+  {
+    d.aabningstiderVaerksted && (
+      <p class="status stor" data-tid={JSON.stringify(tidData(d, 'vaerksted'))} data-foran="Værksted: ">
+        Værkstedets tider står herunder
+      </p>
+    )
+  }
+
+  {
+    bekraeftet && (
+      <p class="checked-box">
+        <Icon name="tjek" /> Bekræftet af forhandleren {formatDato(bekraeftet)}
+      </p>
+    )
+  }
   <p class="checked-box"><Icon name="tjek" /> Sidst tjekket {formatDato(d.sidstTjekket)}{egenKilde ? ' hos forhandleren selv' : ' – forhandlerens egen hjemmeside kunne ikke bruges som kilde'}</p>
 
   {
@@ -152,9 +198,10 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
   <section class="panel" aria-labelledby="h-tider">
     <h2 id="h-tider">Åbningstider</h2>
     {aendret.includes('tider') && <p class="note">{aendretTekst('åbningstider')}</p>}
+    <Perioder d={d} />
     <div class:list={['hours-grid', { two: d.aabningstiderVaerksted }]}>
-      <Hours uge={d.aabningstider} titel={d.aabningstiderVaerksted ? 'Butik og salg' : 'Åbningstider'} />
-      {d.aabningstiderVaerksted && <Hours uge={d.aabningstiderVaerksted} titel="Værksted" />}
+      <Hours uge={d.aabningstider} titel={d.aabningstiderVaerksted ? 'Butik og salg, normalt' : 'Normale åbningstider'} />
+      {d.aabningstiderVaerksted && <Hours uge={d.aabningstiderVaerksted} titel="Værksted, normalt" />}
     </div>
   </section>
 
@@ -256,6 +303,24 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
         </>
       )
     }
+    {
+      d.priser.length > 0 && (
+        <>
+          <h3 style="margin-top:1rem">Priser</h3>
+          <dl class="facts">
+            {PRISYDELSER.filter((y) => d.priser.some((p) => p.ydelse === y.id)).map((y) => (
+              <>
+                <dt>{y.navn}</dt>
+                <dd>{kroner(d.priser.find((p) => p.ydelse === y.id)!.kr)}</dd>
+              </>
+            ))}
+          </dl>
+          <p class="small" style="margin:0.5rem 0 0">
+            Fra værkstedets egen prisliste, tjekket {formatDato(d.priser[0].tjekketDato)}. {d.prisNote} <a href="/priser/">Sammenlign priser</a>
+          </p>
+        </>
+      )
+    }
   </section>
 
   <section class="panel" aria-labelledby="h-kontakt">
@@ -280,9 +345,17 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
     </dl>
   </section>
 
-  <p style="margin-top:1.75rem">
-    Er du {d.navn}, og er noget forkert? <a href={ret}>Send en rettelse</a>.
-  </p>
+  <section class="panel ejer" aria-labelledby="h-ejer">
+    <h2 id="h-ejer">Er det din forretning?</h2>
+    <p>
+      Bekræft oplysningerne, så viser vi "Bekræftet af forhandleren" på siden. Det er gratis. Din mail åbner med alt, vi har
+      stående, så du kun skal rette det, der er forkert.
+    </p>
+    <div class="cta">
+      <a class="btn secondary" href={bekraeft}>Bekræft oplysningerne</a>
+      <a class="btn secondary" href={ret}>Send en rettelse</a>
+    </div>
+  </section>
 
   <section aria-labelledby="h-kilder">
     <h2 id="h-kilder">Kilder</h2>
@@ -332,24 +405,9 @@ const ret = `mailto:${SITE.rettelserEmail}?subject=${emne}&body=${krop}`;
       }
     </ul>
   </section>
-  {
-    KLIK && (
-      <script is:inline define:vars={{ klikUrl: `${KLIK.url}/hit/${KLIK.navnerum}/`, slug: d.slug }}>
-        // Anonym optælling: kun et tal pr. forhandler og handling. Ingen cookies, intet om den besøgende.
-        (function () {
-          if (navigator.webdriver || !/campingforhandler\.dk$/.test(location.hostname)) return;
-          var send = function (hvad) {
-            try {
-              fetch(klikUrl + slug + '_' + hvad, { mode: 'no-cors', keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer' });
-            } catch (e) {}
-          };
-          send('vis');
-          document.addEventListener('click', function (e) {
-            var a = e.target.closest && e.target.closest('a[data-klik]');
-            if (a) send(a.getAttribute('data-klik'));
-          });
-        })();
-      </script>
-    )
-  }
+  <KlikStat slug={d.slug} />
+  <script>
+    import { opdaterStatus } from '../../scripts/status';
+    opdaterStatus();
+  </script>
 </Base>

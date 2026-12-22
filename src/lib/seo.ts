@@ -1,5 +1,6 @@
 import type { Forhandler, Uge } from './data';
 import { DAGE, aabneAendringer } from './data';
+import { aktuellePerioder } from './tid';
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -63,6 +64,30 @@ export function openingHoursLd(uge: Uge) {
   return spec;
 }
 
+/** Ferie og ændrede tider i den form, Google forventer: lukket skrives som 00:00–00:00. */
+export function specialHoursLd(d: Forhandler) {
+  const spec: object[] = [];
+  const idag = new Date().toISOString().slice(0, 10);
+  for (const p of aktuellePerioder(d)) {
+    if (p.afdeling === 'vaerksted' || p.tider === null || !p.til) continue;
+    const gyldig = { validFrom: p.fra ?? idag, validThrough: p.til };
+    const tilfoej = (tid: string, dag?: string) => {
+      const base = { '@type': 'OpeningHoursSpecification', ...(dag ? { dayOfWeek: `https://schema.org/${SCHEMA_DAG[dag]}` } : {}), ...gyldig };
+      if (tid === 'lukket') spec.push({ ...base, opens: '00:00', closes: '00:00' });
+      else for (const i of tid.split(', ')) spec.push({ ...base, opens: i.split('-')[0], closes: i.split('-')[1] });
+    };
+    if (typeof p.tider === 'string') tilfoej(p.tider);
+    else for (const [dag, tid] of Object.entries(p.tider)) tilfoej(tid, dag);
+  }
+  return spec;
+}
+
+/** Er butikken lige nu i en periode uden kendte tider eller uden slutdato, er de normale tider vildledende. */
+const usikreTider = (d: Forhandler) => {
+  const idag = new Date().toISOString().slice(0, 10);
+  return aktuellePerioder(d).some((p) => p.afdeling !== 'vaerksted' && (p.tider === null || !p.til) && (!p.fra || p.fra <= idag));
+};
+
 export function businessLd(d: Forhandler) {
   const url = abs(`/forhandler/${d.slug}/`);
   const ld: Record<string, unknown> = {
@@ -92,7 +117,11 @@ export function businessLd(d: Forhandler) {
   ld.hasMap = `https://www.google.com/maps/search/?api=1&query=${d.breddegrad},${d.laengdegrad}`;
   ld.mainEntityOfPage = { '@type': 'WebPage', '@id': url, dateModified: d.sidstTjekket, inLanguage: 'da-DK' };
   // Har forhandleren ændret tiderne, uden at de er rettet her, giver vi ikke Google de gamle tider.
-  const hours = aabneAendringer(d).includes('tider') ? [] : openingHoursLd(d.aabningstider);
-  if (hours.length) ld.openingHoursSpecification = hours;
+  const hours = aabneAendringer(d).includes('tider') || usikreTider(d) ? [] : openingHoursLd(d.aabningstider);
+  if (hours.length) {
+    ld.openingHoursSpecification = hours;
+    const special = specialHoursLd(d);
+    if (special.length) ld.specialOpeningHoursSpecification = special;
+  }
   return ld;
 }

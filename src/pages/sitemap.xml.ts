@@ -6,11 +6,14 @@ import { abs } from '../lib/seo';
 // Kun sider, der må indekseres. Oversigter med under 2 forhandlere (noindex) er udeladt.
 export const GET: APIRoute = () => {
   const nyeste = forhandlere.map((d) => d.sidstTjekket).sort().at(-1)!;
+  const prisDato = forhandlere.flatMap((d) => d.priser.map((p) => p.tjekketDato)).sort().at(-1) ?? nyeste;
   const sider: { loc: string; lastmod: string }[] = [
     { loc: '/', lastmod: nyeste },
     { loc: '/maerke/', lastmod: nyeste },
     { loc: '/region/', lastmod: nyeste },
     { loc: '/service/', lastmod: nyeste },
+    { loc: '/priser/', lastmod: prisDato },
+    { loc: '/kort/', lastmod: nyeste },
     { loc: '/om/', lastmod: nyeste },
     { loc: '/ret-oplysninger/', lastmod: nyeste },
     { loc: '/privatliv/', lastmod: '2026-12-20' },

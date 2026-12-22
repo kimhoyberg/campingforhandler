@@ -18,9 +18,19 @@
     "fredag": "10:00-16:30",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Lukket i weekenden resten af 2026. Juleferie til og med mandag 11. januar 2027. Siden viser også weekendtider for sæsonen, som ikke stemmer overens."
+    "helligdage": null,
+    "note": "Siden viser også weekendtider for sæsonen, som ikke stemmer overens."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": null,
+      "til": "2027-01-11",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Hobby",
     "Knaus"
@@ -37,6 +47,27 @@
     "service alle mærker",
     "bremseeftersyn"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 695,
+      "kilde": "https://viborg-caravancenter.dk/værksted",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 795,
+      "kilde": "https://viborg-caravancenter.dk/værksted",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 498,
+      "kilde": "https://viborg-caravancenter.dk/værksted",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Fugttesten koster fra 795 kr.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

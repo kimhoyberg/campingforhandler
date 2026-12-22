@@ -18,9 +18,19 @@
     "fredag": "09:00-17:30",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
-    "note": "Julelukket fra fredag 18. december kl. 12 til 4. januar."
+    "helligdage": null,
+    "note": null
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-19",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Fendt",
     "Hobby",
@@ -39,6 +49,21 @@
     "fugttest",
     "forsikringsskader"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 949,
+      "kilde": "https://www.kais-caravan.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 899,
+      "kilde": "https://www.kais-caravan.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": null,

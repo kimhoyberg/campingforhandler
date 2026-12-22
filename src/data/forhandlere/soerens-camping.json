@@ -18,7 +18,8 @@
     "fredag": "10:00-17:00",
     "loerdag": "10:00-14:00",
     "soendag": "10:00-16:00",
-    "note": "Butik og salg. Julelukket fra 11. december til 4. januar kl. 10."
+    "helligdage": null,
+    "note": null
   },
   "aabningstiderVaerksted": {
     "mandag": "10:00-14:00",
@@ -28,8 +29,18 @@
     "fredag": "10:00-14:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": null
   },
+  "perioder": [
+    {
+      "fra": "2026-12-11",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": null,
   "nyeMaerkerAutocampere": null,
   "teltvogne": [
@@ -45,6 +56,8 @@
     "mover-montering",
     "montering af ekstraudstyr"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

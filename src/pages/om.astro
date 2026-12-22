@@ -4,6 +4,7 @@ import { forhandlere, formatDato } from '../lib/data';
 import { SITE } from '../config';
 
 const nyeste = forhandlere.map((d) => d.sidstTjekket).sort().at(-1)!;
+const aeldste = forhandlere.map((d) => d.sidstTjekket).sort()[0];
 const title = 'Om siden – sådan indsamler og tjekker vi oplysningerne';
 const description = 'Campingforhandler.dk er en gratis oversigt over danske campingvognsforhandlere. Læs hvordan vi finder, tjekker og opdaterer oplysningerne.';
 ---
@@ -56,7 +57,9 @@ const description = 'Campingforhandler.dk er en gratis oversigt over danske camp
   <h2>Hvor tit tjekker vi?</h2>
   <p>
     Hver uge tjekker en robot forhandlernes hjemmesider for ændrede åbningstider, mærker og ydelser, og ændringerne bliver
-    rettet kort efter. Vi gennemgår desuden alle forhandlere jævnligt. Seneste gennemgang: {formatDato(nyeste)}. Åbningstider og mærker kan ændre sig, så
+    rettet kort efter. Vi gennemgår desuden forhandlerne på skift. Senest har vi
+    rettet den {formatDato(nyeste)}, og den forhandler, der har ventet længst, er tjekket {formatDato(aeldste)}. Datoen står på hver
+    forhandlerside. Åbningstider og mærker kan ændre sig, så
     ring gerne før du kører ud.
   </p>
 

@@ -14,7 +14,7 @@ const antalDcu = forhandlere.filter((d) => d.dcuTestcenter).length;
 const antalVaerksted = forhandlere.filter((d) => d.vaerksted).length;
 
 const title = `Find campingvognsforhandler efter mærke, område og værksted – ${forhandlere.length} forhandlere`;
-const description = `Oversigt over ${forhandlere.length} danske forhandlere af campingvogne. Filtrér på mærke, region og ydelse – ${antalVaerksted} har værksted, ${antalDcu} er DCU-testcenter. Alle oplysninger tjekket hos forhandleren.`;
+const description = `Oversigt over ${forhandlere.length} danske forhandlere af campingvogne. Filtrér på mærke, region og ydelse – ${antalVaerksted} har værksted, ${antalDcu} er DCU-testcenter. Tjekket mod forhandlernes egne hjemmesider.`;
 const website = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -30,53 +30,75 @@ const website = {
   <h1>Find den rigtige campingforhandler</h1>
   <p class="lead" style="max-width:none">
     Hvem sælger dit mærke i dit område? Hvem har værksted, DCU-testcenter eller udlejning?<br class="kun-bred" /> Vælg
-    herunder – vi har tjekket oplysningerne hos hver forhandler.
+    herunder – vi tjekker oplysningerne på forhandlernes egne hjemmesider hver uge.
   </p>
 
   <form class="filter" id="filter" action="/" method="get">
-    <fieldset>
-      <legend>Filtrér forhandlere</legend>
-      <div>
-        <label for="f-maerke">Mærke</label>
-        <select id="f-maerke" name="maerke">
-          <option value="">Alle mærker</option>
-          {aktiveMaerker.map((m) => <option value={m.slug}>{m.navn}</option>)}
-        </select>
-      </div>
-      <div>
-        <label for="f-region">Region</label>
-        <select id="f-region" name="region">
-          <option value="">Hele Danmark</option>
-          {aktiveRegioner.map((r) => <option value={r.slug}>{r.navn}</option>)}
-        </select>
-      </div>
-      <div>
-        <label for="f-service">Værksted og service</label>
-        <select id="f-service" name="service">
-          <option value="">Alle</option>
-          {aktiveServices.map((s) => <option value={s.slug}>{s.kort}</option>)}
-        </select>
-      </div>
-      <div>
-        <label for="f-weekend">Åbent i weekenden</label>
-        <select id="f-weekend" name="weekend">
-          <option value="">Alle dage</option>
-          <option value="loer">Åbent lørdag</option>
-          <option value="soen">Åbent søndag</option>
-        </select>
-      </div>
-    </fieldset>
     <div class="naer">
       <label for="f-postnr">Nærmest dig</label>
       <div class="naer-felt">
         <input id="f-postnr" name="postnr" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="4" pattern="[0-9]{4}" placeholder="Dit postnummer" />
         <button type="button" class="btn secondary" id="minpos">Brug min placering</button>
       </div>
-      <p class="small" id="naer-status" aria-live="polite">Sorterer listen efter afstand i luftlinje. Din placering bliver i din browser.</p>
+      <p class="small" id="naer-status" aria-live="polite">Sorterer efter afstand i luftlinje. Din placering bliver i din browser.</p>
     </div>
+    <details class="filtre" id="filtre" open>
+      <summary>Filtrér på mærke, region og værksted <span id="antal-valg"></span></summary>
+      <div class="felter">
+        <div>
+          <label for="f-maerke">Mærke</label>
+          <select id="f-maerke" name="maerke">
+            <option value="">Alle mærker</option>
+            {aktiveMaerker.map((m) => <option value={m.slug}>{m.navn}</option>)}
+          </select>
+        </div>
+        <div>
+          <label for="f-region">Region</label>
+          <select id="f-region" name="region">
+            <option value="">Hele Danmark</option>
+            {aktiveRegioner.map((r) => <option value={r.slug}>{r.navn}</option>)}
+          </select>
+        </div>
+        <div>
+          <label for="f-aabent">Åbent</label>
+          <select id="f-aabent" name="aabent">
+            <option value="">Alle dage</option>
+            <option value="nu">Åbent nu</option>
+            <option value="loer">Åbent på lørdag</option>
+            <option value="soen">Åbent på søndag</option>
+            <option value="normalt-loer">Normalt åbent om lørdagen</option>
+            <option value="normalt-soen">Normalt åbent om søndagen</option>
+          </select>
+        </div>
+      </div>
+      <fieldset class="piller">
+        <legend>Værksted og service – vælg gerne flere</legend>
+        {
+          aktiveServices.map((s) => (
+            <label class="pille">
+              <input type="checkbox" name="service" value={s.slug} />
+              <span>{s.kort}</span>
+            </label>
+          ))
+        }
+      </fieldset>
+    </details>
+    <script is:inline>
+      // På mobil er filtrene foldet sammen, så forhandlerne kan ses med det samme. Kører straks, så siden ikke hopper.
+      (function () {
+        var d = document.getElementById('filtre');
+        var smal = window.matchMedia('(max-width: 39.99rem)');
+        var saet = function () { d.open = !smal.matches; };
+        saet();
+        smal.addEventListener('change', saet);
+      })();
+    </script>
     <div class="actions">
       <p class="count" id="antal" aria-live="polite">{antal(forhandlere.length, 'forhandler', 'forhandlere')}</p>
-      <button type="reset" class="linkbtn" id="nulstil" style="visibility:hidden">Nulstil filter</button>
+      <div class="handlinger">
+        <button type="reset" class="linkbtn" id="nulstil" style="visibility:hidden">Nulstil</button>
+        <a href="/kort/">Se på kort</a>
+      </div>
     </div>
     <noscript>
       <p class="small">
@@ -97,13 +119,33 @@ const website = {
   <RelatedLinks />
 
   <script>
+    import { tiderPaa, erAabenDag, status as aabentStatus, danskNu, naeste, kortDato, type TidData } from '../lib/aabent';
+
     const form = document.getElementById('filter') as HTMLFormElement;
     const cards = Array.from(document.querySelectorAll<HTMLElement>('#liste > li'));
     const antal = document.getElementById('antal')!;
     const ingen = document.getElementById('ingen')!;
     const nulstil = document.getElementById('nulstil')!;
-    const felter = ['maerke', 'region', 'service', 'weekend'] as const;
+    const felter = ['maerke', 'region', 'aabent'] as const;
+    const servicefelter = Array.from(form.querySelectorAll<HTMLInputElement>('input[name="service"]'));
+    const antalValg = document.getElementById('antal-valg')!;
+    const tider = new Map(cards.map((c) => [c, JSON.parse(c.dataset.tid!) as TidData]));
     const sel = (n: string) => form.elements.namedItem(n) as HTMLSelectElement;
+
+    // "På lørdag" og "på søndag" er den førstkommende dag, så ferie og helligdage tælles med.
+    const idag = danskNu().iso;
+    const dage = { loer: naeste(5, idag), soen: naeste(6, idag) };
+    for (const [v, navn] of [['loer', 'lørdag'], ['soen', 'søndag']] as const) {
+      const o = sel('aabent').querySelector<HTMLOptionElement>(`option[value="${v}"]`)!;
+      o.textContent = dage[v] === idag ? `Åbent i dag, ${navn}` : `Åbent ${navn} ${kortDato(dage[v])}`;
+    }
+    function erAaben(c: HTMLElement, hvornaar: string): boolean {
+      const t = tider.get(c)!;
+      if (hvornaar === 'nu') return aabentStatus(t).tilstand === 'aaben';
+      if (hvornaar === 'normalt-loer') return erAabenDag(t.u[5]);
+      if (hvornaar === 'normalt-soen') return erAabenDag(t.u[6]);
+      return !t.x && erAabenDag(tiderPaa(t, dage[hvornaar as 'loer' | 'soen']).tid);
+    }
 
     // Nærmest dig: sorterer kortene efter afstand i luftlinje fra et postnummer eller fra browserens placering.
     // Placeringen sendes ingen steder hen; postnumrenes koordinater hentes fra sidens egen fil.
@@ -182,31 +224,34 @@ const website = {
     });
 
     function opdater(skrivUrl = true) {
-      const [m, r, s, w] = felter.map((f) => sel(f).value);
+      const [m, r, w] = felter.map((f) => sel(f).value);
+      const s = servicefelter.filter((f) => f.checked).map((f) => f.value);
       let vist = 0;
       for (const c of cards) {
         const ok =
           (!m || (c.dataset.maerker ?? '').split(' ').includes(m)) &&
           (!r || c.dataset.region === r) &&
-          (!s || (c.dataset.services ?? '').split(' ').includes(s)) &&
-          (!w || (w === 'loer' ? c.dataset.loer : c.dataset.soen) === '1');
+          s.every((x) => (c.dataset.services ?? '').split(' ').includes(x)) &&
+          (!w || erAaben(c, w));
         c.hidden = !ok;
         if (ok) vist++;
       }
       antal.textContent = `${vist} ${vist === 1 ? 'forhandler' : 'forhandlere'}`;
       ingen.hidden = vist > 0;
       // visibility i stedet for hidden, så knappen altid fylder det samme og ikke skubber indholdet
-      nulstil.style.visibility = m || r || s || w || punkt ? 'visible' : 'hidden';
+      nulstil.style.visibility = m || r || s.length || w || punkt ? 'visible' : 'hidden';
+      const valg = [m, r, w].filter(Boolean).length + s.length;
+      antalValg.textContent = valg ? `(${valg} valgt)` : '';
       if (skrivUrl) {
         const p = new URLSearchParams();
         if (m) p.set('maerke', m);
         if (r) p.set('region', r);
-        if (s) p.set('service', s);
-        if (w) p.set('weekend', w);
+        if (s.length) p.set('service', s.join(','));
+        if (w) p.set('aabent', w);
         if (punkt && punkt.postnr) p.set('postnr', punkt.postnr);
         const q = p.toString();
         try {
-          history.replaceState(null, '', q ? `?${q}` : location.pathname);
+          history.replaceState(null, '', q ? `?${q.replace(/%2C/g, ',')}` : location.pathname);
         } catch {
           // Adressen kan ikke opdateres i alle visninger – filteret virker stadig.
         }
@@ -224,6 +269,11 @@ const website = {
       const v = start.get(f);
       if (v && Array.from(sel(f).options).some((o) => o.value === v)) sel(f).value = v;
     }
+    // Ældre links brugte weekend=loer og weekend=soen
+    const weekend = start.get('weekend');
+    if (weekend === 'loer' || weekend === 'soen') sel('aabent').value = `normalt-${weekend}`;
+    const valgteServices = (start.get('service') ?? '').split(',');
+    for (const f of servicefelter) f.checked = valgteServices.includes(f.value);
     form.addEventListener('change', () => opdater());
     form.addEventListener('submit', (e) => {
       e.preventDefault();

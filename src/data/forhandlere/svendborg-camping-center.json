@@ -18,9 +18,19 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Søndagslukket fra 22. november og året ud. Søndagsåbent i sæsonen er ikke oplyst."
+    "helligdage": null,
+    "note": "Fremvisning efter aftale på 62 21 70 07. Søndagsåbent i sæsonen er ikke oplyst."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-05",
+      "til": null,
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Hobby",
     "Adria",
@@ -37,6 +47,8 @@
     "forsikringsskader",
     "service alle mærker"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": true,
   "udlejning": true,
   "opbevaring": null,
@@ -50,32 +62,32 @@
     {
       "url": "https://www.svendborgcampingcenter.dk/",
       "hvad": "Adresse, mærker, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.svendborgcampingcenter.dk/kontakt/",
       "hvad": "Telefon, e-mail, åbningstider",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.svendborgcampingcenter.dk/salg-service/nye-campingvogne/",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.svendborgcampingcenter.dk/salg-service/autocampere/",
       "hvad": "Autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.svendborgcampingcenter.dk/vaerksted/",
       "hvad": "Værksted, alle mærker, forsikringsskader",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.svendborgcampingcenter.dk/udlejning/lej-en-hobby-autocamper/",
       "hvad": "Udlejning af Hobby-autocampere",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.fendt-caravan.com/en/find-your-dealer/dealer.html?country=dk",

@@ -1,0 +1,131 @@
+---
+import Base from '../layouts/Base.astro';
+import { forhandlere, maerkerFor, PRISYDELSER, prisFor, kroner, formatDato, DAGE } from '../lib/data';
+import { services, forhandlereForService } from '../lib/services';
+import { tidData } from '../lib/tid';
+
+const title = 'Sammenlign campingforhandlere';
+const description = 'Sæt op til fire campingforhandlere ved siden af hinanden, og se mærker, åbningstider, værksted og priser.';
+const jaNej = (v: boolean | null) => (v === null ? 'Ikke oplyst' : v ? 'Ja' : 'Nej');
+const vaerkstedsservices = services.filter((s) => ['gastest', 'fugttest', 'forsikringsskader', 'mover'].includes(s.slug));
+const tid = (t: string | null) => (t === null ? 'ikke oplyst' : t.replaceAll(':', '.').replaceAll('-', '–'));
+
+const data = Object.fromEntries(
+  forhandlere.map((d) => [
+    d.slug,
+    {
+      navn: d.navn,
+      tid: tidData(d),
+      r: [
+        `${d.adresse}, ${d.postnr} ${d.by}`,
+        d.telefon ?? 'Ikke oplyst',
+        DAGE.map(({ key, navn }) => `${navn}: ${tid(d.aabningstider[key])}`).join('\n'),
+        maerkerFor(d).join(', ') || 'Ikke oplyst',
+        jaNej(d.saelgerBrugte),
+        jaNej(d.vaerksted),
+        vaerkstedsservices.filter((s) => forhandlereForService(s).includes(d)).map((s) => s.kort).join(', ') || 'Ikke oplyst',
+        jaNej(d.dcuTestcenter),
+        ...PRISYDELSER.map((y) => {
+          const p = prisFor(d, y.id);
+          return p ? kroner(p.kr) : 'Ikke oplyst';
+        }),
+        jaNej(d.udlejning),
+        jaNej(d.opbevaring),
+        jaNej(d.webshop),
+        formatDato(d.sidstTjekket),
+      ],
+    },
+  ]),
+);
+const raekker = [
+  'Adresse', 'Telefon', 'Normale åbningstider', 'Nye mærker', 'Brugte vogne', 'Værksted', 'Værkstedet laver', 'DCU-testcenter',
+  ...PRISYDELSER.map((y) => y.navn),
+  'Udlejning', 'Opbevaring', 'Webshop', 'Sidst tjekket',
+];
+---
+
+<Base {title} {description} noindex crumbs={[{ navn: 'Forside', url: '/' }, { navn: 'Sammenlign', url: '/sammenlign/' }]}>
+  <h1>Sammenlign forhandlere</h1>
+  <p class="lead">Vælg op til fire forhandlere, og se dem ved siden af hinanden. Du kan dele linket med andre.</p>
+  <noscript><p class="note">Sammenligningen kræver JavaScript. Du kan stadig se hver forhandler fra <a href="/">forsiden</a>.</p></noscript>
+  <form class="filter" id="vaelg" hidden>
+    <div class="felter fire">
+      {
+        [1, 2, 3, 4].map((n) => (
+          <div>
+            <label for={`v-${n}`}>Forhandler {n}</label>
+            <select id={`v-${n}`} autocomplete="off">
+              <option value="">Vælg</option>
+              {forhandlere.map((d) => (
+                <option value={d.slug}>{d.navn}</option>
+              ))}
+            </select>
+          </div>
+        ))
+      }
+    </div>
+  </form>
+  <div class="tabel-rul" id="resultat" tabindex="0" role="region" aria-label="Sammenligning" hidden>
+    <table class="sammenlign">
+      <thead><tr></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p class="small">"Ikke oplyst" betyder, at vi ikke har fundet det hos forhandleren. Priserne er med moms. Se <a href="/priser/">alle priser</a>.</p>
+  <script type="application/json" id="sammenlign-data" set:html={JSON.stringify({ raekker, data }).replace(/</g, '\\u003c')} />
+
+  <script>
+    import { status, type TidData } from '../lib/aabent';
+
+    const { raekker, data } = JSON.parse(document.getElementById('sammenlign-data')!.textContent!) as {
+      raekker: string[];
+      data: Record<string, { navn: string; tid: TidData; r: string[] }>;
+    };
+    // Forsidens adresse, så links også virker, når siden ligger i en undermappe.
+    const rod = document.querySelector('.logo')!.getAttribute('href')!;
+    const form = document.getElementById('vaelg')!;
+    const felter = Array.from(form.querySelectorAll('select'));
+    const resultat = document.getElementById('resultat')!;
+    form.hidden = false;
+
+    const el = (navn: string, tekst: string, scope?: string) => {
+      const e = document.createElement(navn);
+      e.textContent = tekst;
+      if (scope) e.setAttribute('scope', scope);
+      return e;
+    };
+
+    function vis() {
+      const valgt = [...new Set(felter.map((f) => f.value).filter(Boolean))];
+      history.replaceState(null, '', valgt.length ? `?f=${valgt.join(',')}` : location.pathname);
+      resultat.hidden = valgt.length === 0;
+      const hoved = resultat.querySelector('thead tr')!;
+      const hjoerne = document.createElement('td');
+      hoved.replaceChildren(
+        hjoerne,
+        ...valgt.map((s) => {
+          const th = el('th', '', 'col');
+          const a = document.createElement('a');
+          a.href = `${rod}forhandler/${s}/`;
+          a.textContent = data[s].navn;
+          th.append(a);
+          return th;
+        }),
+      );
+      const linje = (navn: string, celler: string[]) => {
+        const tr = document.createElement('tr');
+        tr.append(el('th', navn, 'row'), ...celler.map((c) => el('td', c)));
+        return tr;
+      };
+      resultat.querySelector('tbody')!.replaceChildren(
+        linje('Lige nu', valgt.map((s) => status(data[s].tid).tekst)),
+        ...raekker.map((navn, i) => linje(navn, valgt.map((s) => data[s].r[i]))),
+      );
+    }
+
+    const start = (new URLSearchParams(location.search).get('f') ?? '').split(',').filter((s) => Object.hasOwn(data, s));
+    felter.forEach((f, i) => (f.value = start[i] ?? ''));
+    for (const f of felter) f.addEventListener('change', vis);
+    vis();
+  </script>
+</Base>

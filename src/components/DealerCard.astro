@@ -1,6 +1,7 @@
 ---
 import type { Forhandler } from '../lib/data';
-import { maerkerFor, maerkeByNavn, formatDato, regionByNavn, erForaeldet, aabneAendringer } from '../lib/data';
+import { maerkerFor, maerkeByNavn, formatDato, regionByNavn, erForaeldet, telefonHref } from '../lib/data';
+import { tidData } from '../lib/tid';
 import { servicesFor } from '../lib/services';
 import Icon from './Icon.astro';
 
@@ -12,8 +13,6 @@ const { d } = Astro.props;
 const maerker = maerkerFor(d);
 const services = servicesFor(d).map((s) => s.slug);
 const region = regionByNavn(d.region);
-// Åben på dagen ifølge de faste tider (ikke "lukket" og ikke ukendt).
-const aaben = (t: string | null) => (t && t !== 'lukket' ? '1' : '0');
 
 const features = [
   d.vaerksted === true && { icon: 'vaerksted' as const, text: 'Værksted' },
@@ -29,13 +28,14 @@ const features = [
   data-maerker={maerker.map((m) => maerkeByNavn(m)?.slug).join(' ')}
   data-region={region.slug}
   data-services={services.join(' ')}
-  data-loer={aaben(d.aabningstider.loerdag)}
-  data-soen={aaben(d.aabningstider.soendag)}
+  data-tid={JSON.stringify(tidData(d))}
   data-lat={d.breddegrad}
   data-lon={d.laengdegrad}
 >
   <h3><a href={`/forhandler/${d.slug}/`}>{d.navn}</a></h3>
   <p class="place">{d.by} · {d.region}<span class="afstand"></span></p>
+  {/* Teksten sættes i browseren, fordi den afhænger af klokken */}
+  <p class="status">Se åbningstiderne på siden</p>
   {
     maerker.length > 0 ? (
       <ul class="chips" aria-label="Nye mærker">
@@ -58,9 +58,15 @@ const features = [
       ))
     }
   </ul>
-  <p class="checked">
-    Sidst tjekket {formatDato(d.sidstTjekket)}{
-      aabneAendringer(d).includes('tider') ? ' – tider kan være ændret' : erForaeldet(d) && ' – kan være forældet'
+  <div class="bund">
+    <p class="checked">Tjekket {formatDato(d.sidstTjekket)}{erForaeldet(d) && ' – kan være forældet'}</p>
+    <label class="vaelg"><input type="checkbox" value={d.slug} aria-label={`Sammenlign ${d.navn}`} autocomplete="off" /> Sammenlign</label>
+    {
+      d.telefon && (
+        <a class="ring" href={telefonHref(d.telefon)} data-klik="tel" data-slug={d.slug} aria-label={`Ring til ${d.navn} på ${d.telefon}`}>
+          <Icon name="telefon" size={16} /> Ring
+        </a>
+      )
     }
-  </p>
+  </div>
 </li>

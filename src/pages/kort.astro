@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import KlikStat from '../components/KlikStat.astro';
+import { forhandlere, regioner, forhandlereForRegion, telefonHref } from '../lib/data';
+import { itemListLd } from '../lib/seo';
+import { tidData } from '../lib/tid';
+import { DANMARK, KORT, punktPaaKort } from '../lib/danmark';
+
+const title = 'Kort over campingforhandlere i Danmark';
+const description = `Se ${forhandlere.length} forhandlere af campingvogne på kortet, og find dem, der ligger nærmest dig.`;
+// Nordfra og sydpå, så tastaturet går gennem kortet i en forudsigelig rækkefølge.
+const punkter = forhandlere.map((d) => ({ d, ...punktPaaKort(d.breddegrad, d.laengdegrad) })).sort((a, b) => a.y - b.y);
+---
+
+<Base
+  {title}
+  {description}
+  crumbs={[{ navn: 'Forside', url: '/' }, { navn: 'Kort', url: '/kort/' }]}
+  jsonLd={[itemListLd('Campingforhandlere i Danmark', forhandlere)]}
+>
+  <h1>Kort over forhandlerne</h1>
+  <p class="lead">{forhandlere.length} forhandlere af campingvogne. Tryk på kortet for at se dem, der ligger tættest på.</p>
+  <div class="kort-side">
+    <svg class="kort" id="kort" viewBox={`0 0 ${KORT.bredde} ${KORT.hoejde}`} role="group" aria-label="Danmarkskort med forhandlere">
+      <path class="land" d={DANMARK}></path>
+      {
+        punkter.map(({ d, x, y }) => (
+          <a href={`/forhandler/${d.slug}/`} data-slug={d.slug} aria-label={`${d.navn}, ${d.by}`}>
+            <title>{`${d.navn}, ${d.by}`}</title>
+            <circle cx={x} cy={y} r="9" />
+          </a>
+        ))
+      }
+    </svg>
+    <div>
+      <div class="panel" id="valgt" aria-live="polite" hidden>
+        <h2>Tættest på</h2>
+        <ul class="valgte"></ul>
+      </div>
+      {
+        regioner.map((r) => (
+          <section class="kort-region">
+            <h2>
+              <a href={`/region/${r.slug}/`}>{r.navn}</a>
+            </h2>
+            <ul class="linklist">
+              {forhandlereForRegion(r).map((d) => (
+                <li data-slug={d.slug} data-tid={JSON.stringify(tidData(d))}>
+                  <a href={`/forhandler/${d.slug}/`}>{d.navn}</a> <span class="small">{d.by}</span>
+                  <span class="status" hidden />
+                  {d.telefon && (
+                    <a class="ring" href={telefonHref(d.telefon)} data-klik="tel" data-slug={d.slug} aria-label={`Ring til ${d.navn} på ${d.telefon}`} hidden>
+                      Ring {d.telefon}
+                    </a>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+  </div>
+  <p class="small">Omridset er forenklet og kommer fra Natural Earth. Punkterne er sat efter forhandlernes adresser.</p>
+
+  <script>
+    import { opdaterStatus } from '../scripts/status';
+    opdaterStatus();
+
+    const kort = document.getElementById('kort') as unknown as SVGSVGElement;
+    const boks = document.getElementById('valgt')!;
+    const ud = boks.querySelector('ul')!;
+    const punkter = Array.from(kort.querySelectorAll<SVGAElement>('a')).map((a) => {
+      const c = a.querySelector('circle')!;
+      return { a, slug: a.dataset.slug!, x: c.cx.baseVal.value, y: c.cy.baseVal.value };
+    });
+
+    // Punkterne ligger tæt, så et tryk viser de tre nærmeste i stedet for at kræve et præcist tryk.
+    kort.addEventListener('click', (e) => {
+      // Enter på et punkt (detail 0) følger linket som normalt, og det gør ctrl- og cmd-klik også.
+      if (e.detail === 0 || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      const m = kort.getScreenCTM()!.inverse();
+      const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m);
+      const naer = [...punkter].sort((q, r) => Math.hypot(q.x - p.x, q.y - p.y) - Math.hypot(r.x - p.x, r.y - p.y)).slice(0, 3);
+      for (const q of punkter) q.a.classList.toggle('valgt', naer.includes(q));
+      ud.replaceChildren(
+        ...naer.map((q) => {
+          const li = document.querySelector<HTMLElement>(`.kort-region li[data-slug="${q.slug}"]`)!.cloneNode(true) as HTMLElement;
+          li.querySelectorAll<HTMLElement>('[hidden]').forEach((x) => (x.hidden = false));
+          return li;
+        }),
+      );
+      boks.hidden = false;
+      if (window.matchMedia('(max-width: 47.99rem)').matches) boks.scrollIntoView({ block: 'nearest' });
+    });
+  </script>
+  <KlikStat />
+</Base>

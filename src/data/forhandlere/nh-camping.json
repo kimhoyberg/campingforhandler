@@ -17,8 +17,9 @@
     "torsdag": "09:00-17:00",
     "fredag": "09:00-17:00",
     "loerdag": "lukket",
-    "soendag": "lukket",
-    "note": "Butikken. Søndagslukket resten af 2026 (normalt søndag 11–16) og julelukket fra 10. december 2026 til 4. januar 2027."
+    "soendag": "11:00-16:00",
+    "helligdage": "11:00-16:00",
+    "note": null
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -28,8 +29,18 @@
     "fredag": "08:00-16:00",
     "loerdag": null,
     "soendag": "lukket",
+    "helligdage": null,
     "note": "Ét sted på hjemmesiden står mandag–torsdag."
   },
+  "perioder": [
+    {
+      "fra": "2026-12-10",
+      "til": "2027-01-04",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Kabe",
@@ -47,6 +58,21 @@
     "fugttest",
     "forsikringsskader"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 999,
+      "kilde": "https://www.nhcamping.dk/vaerksted",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 899,
+      "kilde": "https://www.nhcamping.dk/vaerksted",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Uden reservedele.",
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": null,
@@ -62,37 +88,37 @@
     {
       "url": "https://www.nhcamping.dk/",
       "hvad": "Telefon, e-mail, mærker",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.nhcamping.dk/om-os/aabningstider",
       "hvad": "Åbningstider butik og værksted",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.nhcamping.dk/om-os/camping-branchen",
       "hvad": "Medlemskab",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.nhcamping.dk/campingvogne/nye-campingvogne",
       "hvad": "Nye campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.nhcamping.dk/campingvogne/brugte-campingvogne",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.nhcamping.dk/teltvogne/brugte-camplet",
       "hvad": "Camp-Let teltvogne",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.nhcamping.dk/vaerksted",
       "hvad": "Værksted",
-      "tjekketDato": "2026-11-24"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://api.knaustabbert.de/api/dealer?country=DK",
@@ -110,5 +136,5 @@
       "tjekketDato": "2026-11-24"
     }
   ],
-  "sidstTjekket": "2026-11-26"
+  "sidstTjekket": "2026-12-22"
 }

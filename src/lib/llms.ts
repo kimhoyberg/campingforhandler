@@ -1,8 +1,9 @@
 // Tekstudgaver af siden til sprogmodeller (llms.txt-forslaget: https://llmstxt.org/).
-import { forhandlere, maerker, regioner, forhandlereForMaerke, forhandlereForRegion, DAGE, formatDato, aabneAendringer, type Forhandler, type Uge } from './data';
+import { forhandlere, maerker, regioner, forhandlereForMaerke, forhandlereForRegion, DAGE, formatDato, aabneAendringer, PRISYDELSER, kroner, type Forhandler, type Uge } from './data';
 import { services, servicesFor, forhandlereForService } from './services';
 import { abs } from './seo';
 import { SITE } from '../config';
+import { visPerioder, periodeTekst } from './tid';
 import { arrangementer, forhandlerFor, periode, tidTekst, stedFor } from './arrangementer';
 
 const kl = (t: string) => t.replace(/^0?(\d{1,2}):(\d{2})$/, (_, h, m) => (m === '00' ? h : `${h}.${m}`));
@@ -11,6 +12,7 @@ const tid = (v: string | null) =>
 
 function uge(u: Uge): string {
   const linjer = DAGE.map(({ key, navn }) => `${navn} ${tid(u[key])}`).join(', ');
+  if (u.helligdage) return `${linjer}, helligdage ${tid(u.helligdage)}${u.note ? `. ${u.note}` : ''}`;
   return u.note ? `${linjer}. ${u.note}` : linjer;
 }
 
@@ -29,12 +31,14 @@ export function forhandlerMd(d: Forhandler): string {
   if (s.length) l.push(`- Værksted og service: ${s.join(', ')}`);
   l.push(`- Åbningstider: ${uge(d.aabningstider)}`);
   if (d.aabningstiderVaerksted) l.push(`- Værkstedets tider: ${uge(d.aabningstiderVaerksted)}`);
+  for (const p of visPerioder(d)) l.push(`- ${periodeTekst(p, d.aabningstiderVaerksted !== null)}`);
+  if (d.priser.length) l.push(`- Priser: ${d.priser.map((p) => `${PRISYDELSER.find((y) => y.id === p.ydelse)!.navn.toLowerCase()} ${kroner(p.kr)}`).join(', ')}${d.prisNote ? ` (${d.prisNote})` : ''}`);
   if (aabneAendringer(d).length) l.push('- Bemærk: Forhandlerens hjemmeside viser ændringer, som endnu ikke er rettet her.');
   l.push(`- Sidst tjekket: ${formatDato(d.sidstTjekket)}`);
   return l.join('\n');
 }
 
-const om = `${SITE.navn} er en gratis dansk oversigt over forhandlere af campingvogne, drevet af ${SITE.drevetAf}. Oplysningerne er tjekket på forhandlernes egne hjemmesider, og hver forhandlerside viser kilder og dato for sidste tjek. Forhandlerne betaler ikke for at være med, og listen er sorteret alfabetisk. Ring gerne til forhandleren før besøg – især omkring jul og i lavsæsonen.`;
+const om = `${SITE.navn} er en gratis dansk oversigt over forhandlere af campingvogne, drevet af ${SITE.drevetAf}. Oplysningerne kommer først og fremmest fra forhandlernes egne hjemmesider, og hver forhandlerside viser kilder og dato for sidste tjek. Forhandlerne betaler ikke for at være med, og listen er sorteret alfabetisk. Ring gerne til forhandleren før besøg – især omkring jul og i lavsæsonen.`;
 
 export function llmsTxt(): string {
   const nyeste = forhandlere.map((d) => d.sidstTjekket).sort().at(-1)!;
@@ -49,6 +53,7 @@ export function llmsTxt(): string {
     `- [Alle forhandlere i tekst](${abs('/llms-full.txt')}): adresse, telefon, mærker, ydelser og åbningstider for hver forhandler`,
     '',
     '## Oversigter',
+    `- [Kort over forhandlerne](${abs('/kort/')})`,
     `- [Alle forhandlere](${abs('/')}): kan filtreres på mærke, region, service og weekendåbent og sorteres efter afstand`,
     ...regioner
       .filter((r) => forhandlereForRegion(r).length > 0)
@@ -69,6 +74,7 @@ export function llmsTxt(): string {
     }),
     '',
     '## Guides',
+    `- [Priser på gastest og fugttest](${abs('/priser/')}): priser fra værkstedernes egne prislister`,
     `- [Hvor tung en campingvogn må du trække?](${abs('/guide/koerekort-og-vaegt/')}): kørekort B, B+ og BE, påhængsvægt, elbil – med beregner`,
     `- [Køb af brugt campingvogn](${abs('/guide/brugt-campingvogn/')}): tjekliste, test for fugt, restgæld og reklamationsret`,
     '',

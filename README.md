@@ -6,7 +6,7 @@ Siden er helt statisk. Der er ingen database: alle oplysninger ligger i små tek
 
 ## Kør siden på din egen computer
 
-Du skal have [Node.js](https://nodejs.org) version 20 eller nyere.
+Du skal have [Node.js](https://nodejs.org) version 22.23.4 eller nyere.
 
 ```bash
 npm install
@@ -75,6 +75,9 @@ I `src/config.ts` står `ANALYTICS.provider: null`. Skriv `'plausible'` eller `'
 3. **Giv filen et navn.** Brug forhandlerens navn med små bogstaver og bindestreger. Skriv æ som `ae`, ø som `oe` og å som `aa`. Eksempel: "Østsjællands Camping Center" bliver `oestsjaellands-camping-center.json`.
 4. **Ret felterne.** `slug` skal være det samme som filnavnet (uden `.json`). Skriv `null`, hvis du ikke har fundet en sikker kilde. **Gæt aldrig.**
    - Åbningstider skrives som `"10:00-17:00"`, `"lukket"` eller `null`.
+   - `helligdage` er tiderne på helligdage, hvis forhandleren oplyser dem. Ellers `null`.
+   - Ferie, sæson og andre ændringer skrives i `perioder` (se herunder), ikke i `note`. De normale tider rettes ikke for en ferie.
+   - Priser skrives i `priser` (se herunder). Er der ingen, så `[]` og `"prisNote": null`.
    - `region` skal være en af: Nordjylland, Midtjylland, Syddanmark, Sjælland, Hovedstaden.
    - Telefon skrives som `"12 34 56 78"`.
    - Mærker skal stå præcis som i `src/data/maerker.json`. Mangler et mærke, så tilføj det dér først.
@@ -86,9 +89,39 @@ I `src/config.ts` står `ANALYTICS.provider: null`. Skriv `'plausible'` eller `'
    - Har forhandleren selv bekræftet noget på mail eller telefon, så skriv `"type": "forhandler"` og `"url": null`.
    - Ved du det selv, fx fra et besøg, så skriv `"type": "redaktion"` og `"url": null`.
    - Eksempel: `{ "type": "forhandler", "url": null, "hvad": "Sælger ikke autocampere", "tjekketDato": "2026-11-24" }`
+   - Har forhandleren bekræftet hele siden, så begynd `hvad` med "Alle oplysninger". Så viser siden "Bekræftet af forhandleren" med datoen.
 8. **Tjek og byg.** Kør `npm run build`. Er der fejl, står der præcis hvilken fil og hvilket felt. Ret og kør igen.
 
 Forhandleren kommer nu automatisk med på forsiden og på de rigtige mærke-, region- og servicesider. Får et mærke i en region 2 forhandlere, laves siden `/maerke/<mærke>/<region>/` af sig selv.
+
+## Ferie og ændrede tider (`perioder`)
+
+```json
+"perioder": [
+  { "fra": "2026-12-12", "til": "2027-01-03", "navn": "Juleferie", "afdeling": "alle", "tider": "lukket" },
+  { "fra": "2027-04-01", "til": "2027-08-31", "navn": "Højsæson", "afdeling": "butik", "tider": { "loerdag": "10:00-14:00" } }
+]
+```
+
+- `fra` og `til` er første og sidste dag, begge inklusive. Åbner de igen den 4. januar, er `til` den 3. januar. Lukker de midt på dagen, begynder perioden dagen efter.
+- Er den ene dato ikke oplyst, så skriv `null`. Gæt den ikke. Er `til` `null`, skriver siden, at man skal ringe først. Husk at sætte datoen eller slette perioden, når de er åbne igen.
+- `afdeling` er `"butik"`, `"vaerksted"` eller `"alle"`.
+- `tider` er `"lukket"`, tider som `"14:00-16:00"` (alle dage), `null` (tiderne er ikke oplyst) eller tider for enkelte ugedage.
+- Dækker flere perioder samme dag, gælder den, der står sidst.
+- Perioder, der er slut, vises ikke. De kan slettes, når du alligevel retter filen.
+
+Perioderne bruges til "Åbent nu", filteret "Åbent lørdag/søndag", boksen på forhandlersiden og de tider, Google får.
+
+## Priser (`priser`)
+
+```json
+"priser": [
+  { "ydelse": "gastest", "kr": 999, "kilde": "https://www.eksempel.dk/vaerksted", "tjekketDato": "2026-12-22" }
+],
+"prisNote": "Uden reservedele."
+```
+
+`ydelse` er `gastest`, `fugttest`, `brugtvognstest` eller `timepris`. Prisen er for en campingvogn, i kroner **inkl. moms**, og skal stå på forhandlerens egen side. Er der flere varianter, bruges den almindelige test, ikke fx en garantitest. Priserne vises på forhandlersiden og på `/priser/`.
 
 ## Datatjek
 

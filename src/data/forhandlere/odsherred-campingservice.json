@@ -18,9 +18,11 @@
     "fredag": null,
     "loerdag": null,
     "soendag": null,
+    "helligdage": null,
     "note": "Ingen faste åbningstider på siden, kun telefontider: man. og ons. 8–20, tirs. og tors. 14.30–20, fre. 13.30–20, lør. 9–18, søn. lukket. Ring og aftal tid."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [],
   "nyeMaerkerCampingvogne": [],
   "nyeMaerkerAutocampere": [],
   "teltvogne": [],
@@ -33,6 +35,27 @@
     "mover-montering",
     "bremseeftersyn"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 650,
+      "kilde": "https://odsherreds-campingservice.dk/priser",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 500,
+      "kilde": "https://odsherreds-campingservice.dk/priser",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 600,
+      "kilde": "https://odsherreds-campingservice.dk/priser",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": true,
@@ -46,42 +69,42 @@
     {
       "url": "https://odsherreds-campingservice.dk/",
       "hvad": "Adresse, telefon, e-mail, CVR, telefontider",
-      "tjekketDato": "2026-11-25"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://odsherreds-campingservice.dk/kontakt",
       "hvad": "Kontakt",
-      "tjekketDato": "2026-11-25"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://odsherreds-campingservice.dk/priser",
       "hvad": "Priser, Dethleffs-garantifugttest",
-      "tjekketDato": "2026-11-25"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://odsherreds-campingservice.dk/gastest-af-campingvogn",
       "hvad": "Gastest",
-      "tjekketDato": "2026-11-25"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://odsherreds-campingservice.dk/mover-til-campingvogn",
       "hvad": "Mover",
-      "tjekketDato": "2026-11-25"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://odsherreds-campingservice.dk/reparation-af-campingvogn-og-trailer",
       "hvad": "Reparation",
-      "tjekketDato": "2026-11-25"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://odsherreds-campingservice.dk/udlejning-af-campingvogn",
       "hvad": "Udlejning",
-      "tjekketDato": "2026-11-25"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://odsherreds-campingservice.dk/opbevaring-af-campingvogn",
       "hvad": "Opbevaring",
-      "tjekketDato": "2026-11-25"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.dethleffs.de/DK/da_DK/dealer/filter/323",
@@ -99,5 +122,5 @@
       "tjekketDato": "2026-11-25"
     }
   ],
-  "sidstTjekket": "2026-11-25"
+  "sidstTjekket": "2026-12-22"
 }

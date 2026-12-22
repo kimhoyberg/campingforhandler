@@ -18,9 +18,19 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Weekendlukket fra 8. november til 18. december, og juleferie fra 18. december. Fremvisning i weekenden efter aftale."
+    "helligdage": null,
+    "note": "Weekend efter aftale."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-18",
+      "til": null,
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [],
   "nyeMaerkerAutocampere": [
     "Benimar",
@@ -38,6 +48,27 @@
     "fugttest",
     "forsikringsskader"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 1195,
+      "kilde": "https://www.aabycamp.dk/vaerksted/vaerkstedets-ydelser/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 895,
+      "kilde": "https://www.aabycamp.dk/vaerksted/vaerkstedets-ydelser/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 849,
+      "kilde": "https://www.aabycamp.dk/vaerksted/vaerkstedets-ydelser/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": null,
@@ -51,22 +82,22 @@
     {
       "url": "https://www.aabycamp.dk/",
       "hvad": "Telefon, mærker, udlejning og åbningstider",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.aabycamp.dk/campingvogne/",
       "hvad": "Brugte campingvogne",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.aabycamp.dk/vaerksted/vaerkstedets-ydelser/",
       "hvad": "Værksted, gastest og fugttest",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.aabycamp.dk/vaerksted/forsikringsskader/",
       "hvad": "Forsikringsskader",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.aabycamp.dk/udlejning/book-udlejningsautocamper/",
@@ -89,5 +120,5 @@
       "tjekketDato": "2026-11-26"
     }
   ],
-  "sidstTjekket": "2026-11-26"
+  "sidstTjekket": "2026-12-22"
 }

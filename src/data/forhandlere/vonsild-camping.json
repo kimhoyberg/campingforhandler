@@ -18,6 +18,7 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "10:00-16:00",
+    "helligdage": null,
     "note": null
   },
   "aabningstiderVaerksted": {
@@ -28,8 +29,10 @@
     "fredag": "07:00-12:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": null
   },
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Knaus",
     "Dethleffs"
@@ -44,6 +47,27 @@
     "fugttest",
     "forsikringsskader"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 899,
+      "kilde": "https://www.vonsildcamping.com/vaerksted",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 799,
+      "kilde": "https://www.vonsildcamping.com/vaerksted",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 769,
+      "kilde": "https://www.vonsildcamping.com/vaerksted",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Plus miljøgebyr på 125 kr. og 100 kr. til materialer.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

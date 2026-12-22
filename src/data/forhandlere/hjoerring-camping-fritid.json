@@ -18,7 +18,8 @@
     "fredag": "09:00-17:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Fra siden med åbningstider. Andre steder på hjemmesiden står søndag 13–16. Juleferie fra 11. december 2026, åbner igen søndag 3. januar 2027. Fremvisning i ferien efter aftale på tlf. 40 14 81 10."
+    "helligdage": null,
+    "note": "Andre steder på hjemmesiden står søndag 13–16. Fremvisning i ferien efter aftale på tlf. 40 14 81 10."
   },
   "aabningstiderVaerksted": {
     "mandag": "07:00-15:30",
@@ -28,8 +29,25 @@
     "fredag": "07:00-12:00",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Eller efter aftale. Andre steder på hjemmesiden står 7.30. Juleferie til 3. januar 2027."
+    "helligdage": null,
+    "note": "Eller efter aftale. Andre steder på hjemmesiden står 7.30."
   },
+  "perioder": [
+    {
+      "fra": "2026-12-11",
+      "til": "2027-01-02",
+      "navn": "Juleferie",
+      "afdeling": "butik",
+      "tider": "lukket"
+    },
+    {
+      "fra": "2026-12-11",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "vaerksted",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Knaus"
@@ -45,6 +63,33 @@
     "brugtvognstest",
     "forsikringsskader"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 898,
+      "kilde": "https://www.hjorringcamping.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 848,
+      "kilde": "https://www.hjorringcamping.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "brugtvognstest",
+      "kr": 2798,
+      "kilde": "https://www.hjorringcamping.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 650,
+      "kilde": "https://www.hjorringcamping.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

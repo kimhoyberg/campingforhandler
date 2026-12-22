@@ -2,9 +2,37 @@ import maerkerData from '../data/maerker.json';
 import regionerData from '../data/regioner.json';
 import ydelserData from '../data/ydelser.json';
 import aendringerData from '../data/aendringer.json';
+import type { PeriodeTider } from './aabent';
 
 export type Dag = 'mandag' | 'tirsdag' | 'onsdag' | 'torsdag' | 'fredag' | 'loerdag' | 'soendag';
-export type Uge = Record<Dag, string | null> & { note: string | null };
+/** helligdage: tiderne på officielle helligdage, "lukket" eller null (ikke oplyst). */
+export type Uge = Record<Dag, string | null> & { helligdage: string | null; note: string | null };
+
+/** Ferie, sæson og andre afvigelser fra de normale tider. Se README. */
+export interface Periode {
+  /** Første dag. null = den er allerede begyndt, og datoen er ikke oplyst. */
+  fra: string | null;
+  /** Sidste dag (begge dage inklusive). null = slutdatoen er ikke oplyst. */
+  til: string | null;
+  navn: string;
+  afdeling: 'butik' | 'vaerksted' | 'alle';
+  tider: PeriodeTider;
+}
+
+export interface Pris {
+  ydelse: PrisYdelse;
+  /** Kroner inkl. moms */
+  kr: number;
+  kilde: string;
+  tjekketDato: string;
+}
+export type PrisYdelse = 'gastest' | 'fugttest' | 'brugtvognstest' | 'timepris';
+export const PRISYDELSER: { id: PrisYdelse; navn: string }[] = [
+  { id: 'gastest', navn: 'Gastest' },
+  { id: 'fugttest', navn: 'Fugttest' },
+  { id: 'brugtvognstest', navn: 'Brugtvognstest' },
+  { id: 'timepris', navn: 'Timepris' },
+];
 
 export interface Kilde {
   /** web (standard): en side på nettet. forhandler: bekræftet af forhandleren selv. redaktion: kendt af redaktionen. */
@@ -34,6 +62,7 @@ export interface Forhandler {
   hjemmeside: string | null;
   aabningstider: Uge;
   aabningstiderVaerksted: Uge | null;
+  perioder: Periode[];
   nyeMaerkerCampingvogne: string[] | null;
   nyeMaerkerAutocampere: string[] | null;
   teltvogne: string[] | null;
@@ -41,6 +70,9 @@ export interface Forhandler {
   saelgerAutocampere: boolean | null;
   vaerksted: boolean | null;
   ydelser: string[];
+  /** Priser fra forhandlerens egen prisliste. */
+  priser: Pris[];
+  prisNote: string | null;
   dcuTestcenter: boolean | null;
   udlejning: boolean | null;
   opbevaring: boolean | null;
@@ -140,7 +172,6 @@ export function formatDato(iso: string): string {
   return `${dag}. ${mdr[m - 1]} ${y}`;
 }
 
-/** Oplysninger ældre end et halvt år vises med en advarsel. */
 /** Felter, hvor kildetjekket har set en ændring på forhandlerens side, som ikke er rettet her endnu. */
 export type AendretFelt = 'tider' | 'maerker' | 'ydelser';
 const aendringer = aendringerData as Record<string, { siden: string; felter: AendretFelt[] }>;
@@ -149,7 +180,17 @@ export const aabneAendringer = (d: Forhandler): AendretFelt[] => {
   return a && d.sidstTjekket < a.siden ? a.felter : [];
 };
 
+/** Oplysninger ældre end et halvt år vises med en advarsel. */
 export const FORAELDET_DAGE = 180;
 export const erForaeldet = (d: Forhandler) => (Date.now() - new Date(d.sidstTjekket).getTime()) / 864e5 > FORAELDET_DAGE;
+
+export const prisFor = (d: Forhandler, y: PrisYdelse) => d.priser.find((p) => p.ydelse === y) ?? null;
+export const kroner = (kr: number) =>
+  `${kr.toLocaleString('da-DK', Number.isInteger(kr) ? {} : { minimumFractionDigits: 2 })} kr.`;
+
+/** Har forhandleren selv bekræftet hele siden? Det kræver en kilde af typen "forhandler", hvor "hvad" begynder med
+ *  "Alle oplysninger". En bekræftelse af en enkelt ting giver ikke mærket. */
+export const bekraeftetDato = (d: Forhandler) =>
+  d.kilder.filter((k) => k.type === 'forhandler' && k.hvad.startsWith('Alle oplysninger')).map((k) => k.tjekketDato).sort().at(-1) ?? null;
 
 export const antal = (n: number, ental: string, flertal: string) => `${n} ${n === 1 ? ental : flertal}`;

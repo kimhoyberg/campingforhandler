@@ -18,7 +18,8 @@
     "fredag": "09:30-17:00",
     "loerdag": "lukket",
     "soendag": "12:00-16:00",
-    "note": "Juleferie 12. december 2026 – 3. januar 2027. Tiderne gælder fra 4. januar 2027."
+    "helligdage": null,
+    "note": null
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -28,8 +29,18 @@
     "fredag": "08:00-15:30",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": "Tidsbestilling på værkstedet: tlf. 96 21 44 12."
   },
+  "perioder": [
+    {
+      "fra": "2026-12-12",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Dethleffs",
     "Hobby",
@@ -53,6 +64,15 @@
     "vejning",
     "udekørende service"
   ],
+  "priser": [
+    {
+      "ydelse": "timepris",
+      "kr": 739,
+      "kilde": "https://www.le-camping.dk/vaerksted/vaerkstedet-generelt/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Plus miljøgebyr på 79 kr.",
   "dcuTestcenter": true,
   "udlejning": null,
   "opbevaring": true,

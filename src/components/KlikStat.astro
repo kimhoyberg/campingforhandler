@@ -1,0 +1,31 @@
+---
+// Anonym optælling: kun et tal pr. forhandler og handling. Ingen cookies, intet om den besøgende.
+import { KLIK } from '../config';
+
+interface Props {
+  /** Sæt slug på forhandlerens egen side, så visningen også tælles. På lister står slug på det enkelte link. */
+  slug?: string;
+}
+const { slug = null } = Astro.props;
+---
+
+{
+  KLIK && (
+    <script is:inline define:vars={{ klikUrl: `${KLIK.url}/hit/${KLIK.navnerum}/`, slug }}>
+      (function () {
+        if (navigator.webdriver || !/campingforhandler\.dk$/.test(location.hostname)) return;
+        var send = function (hvem, hvad) {
+          try {
+            fetch(klikUrl + hvem + '_' + hvad, { mode: 'no-cors', keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer' });
+          } catch (e) {}
+        };
+        if (slug) send(slug, 'vis');
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('a[data-klik]');
+          var hvem = a && (a.getAttribute('data-slug') || slug);
+          if (hvem) send(hvem, a.getAttribute('data-klik'));
+        });
+      })();
+    </script>
+  )
+}

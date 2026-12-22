@@ -18,6 +18,7 @@
     "fredag": "08:00-16:00",
     "loerdag": null,
     "soendag": null,
+    "helligdage": null,
     "note": "Butikken ligger på værkstedet i hal 4. Weekend og helligdage efter aftale; ring til Kim på 52 39 53 93 for fremvisning."
   },
   "aabningstiderVaerksted": {
@@ -28,8 +29,10 @@
     "fredag": "08:00-16:00",
     "loerdag": null,
     "soendag": null,
+    "helligdage": null,
     "note": "Værkstedet ligger i hal 5."
   },
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Caravelair",
     "Silver"
@@ -43,6 +46,8 @@
     "forsikringsskader",
     "service alle mærker"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": null,

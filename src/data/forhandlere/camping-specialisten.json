@@ -18,7 +18,8 @@
     "fredag": "09:30-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
-    "note": "Juleferie fra 11. december 2026 kl. 17 til og med 3. januar 2027. Særlige tider på helligdage står på hjemmesiden."
+    "helligdage": null,
+    "note": null
   },
   "aabningstiderVaerksted": {
     "mandag": "07:00-16:00",
@@ -28,8 +29,74 @@
     "fredag": "07:00-12:30",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": null
   },
+  "perioder": [
+    {
+      "fra": "2026-12-12",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    },
+    {
+      "fra": "2027-03-25",
+      "til": "2027-03-25",
+      "navn": "Skærtorsdag",
+      "afdeling": "butik",
+      "tider": "11:00-16:00"
+    },
+    {
+      "fra": "2027-03-26",
+      "til": "2027-03-26",
+      "navn": "Langfredag",
+      "afdeling": "butik",
+      "tider": "lukket"
+    },
+    {
+      "fra": "2027-03-27",
+      "til": "2027-03-27",
+      "navn": "Påskelørdag",
+      "afdeling": "butik",
+      "tider": "11:00-16:00"
+    },
+    {
+      "fra": "2027-03-28",
+      "til": "2027-03-28",
+      "navn": "Påskedag",
+      "afdeling": "butik",
+      "tider": "lukket"
+    },
+    {
+      "fra": "2027-03-29",
+      "til": "2027-03-29",
+      "navn": "2. påskedag",
+      "afdeling": "butik",
+      "tider": "11:00-16:00"
+    },
+    {
+      "fra": "2027-05-06",
+      "til": "2027-05-06",
+      "navn": "Kristi himmelfartsdag",
+      "afdeling": "butik",
+      "tider": "11:00-16:00"
+    },
+    {
+      "fra": "2027-05-16",
+      "til": "2027-05-16",
+      "navn": "Pinsedag",
+      "afdeling": "butik",
+      "tider": "lukket"
+    },
+    {
+      "fra": "2027-05-17",
+      "til": "2027-05-17",
+      "navn": "2. pinsedag",
+      "afdeling": "butik",
+      "tider": "11:00-16:00"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Fendt",
     "Hobby",
@@ -57,6 +124,21 @@
     "montering af ekstraudstyr",
     "udekørende service"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 1249,
+      "kilde": "https://www.camping-specialisten.dk/vaerksted/priser/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 1200,
+      "kilde": "https://www.camping-specialisten.dk/vaerksted/priser/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Uden reservedele og miljøtillæg.",
   "dcuTestcenter": false,
   "udlejning": true,
   "opbevaring": true,

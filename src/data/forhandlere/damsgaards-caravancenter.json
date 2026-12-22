@@ -18,6 +18,7 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": "Gælder butikken. Telefonen er åben på hverdage 10–17."
   },
   "aabningstiderVaerksted": {
@@ -28,8 +29,10 @@
     "fredag": "10:00-14:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": null
   },
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Fendt"
   ],
@@ -48,6 +51,21 @@
     "montering af ekstraudstyr",
     "Truma-service"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 1195,
+      "kilde": "https://damsgaardscaravancenter.dk/vaerksted/service-og-eftersyn",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 995,
+      "kilde": "https://damsgaardscaravancenter.dk/vaerksted/service-og-eftersyn",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": "Uden reservedele.",
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

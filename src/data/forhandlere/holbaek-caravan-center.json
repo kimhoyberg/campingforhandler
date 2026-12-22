@@ -18,9 +18,19 @@
     "fredag": "10:00-17:00",
     "loerdag": "10:00-15:00",
     "soendag": "10:00-15:00",
-    "note": "Helligdage 10–15. Julelukket 5. december 2026 – 3. januar 2027, åbner igen mandag 4. januar kl. 10."
+    "helligdage": "10:00-15:00",
+    "note": null
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-05",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Fendt"
@@ -38,6 +48,8 @@
     "forsikringsskader",
     "montering af ekstraudstyr"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

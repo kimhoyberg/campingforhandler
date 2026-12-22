@@ -18,7 +18,8 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "10:00-16:00",
-    "note": "Lavsæson 1. september – 31. marts. I højsæsonen (1. april – 31. august) også åbent lørdag 10–14. Weekendlukket i december og juleferie 12. december 2026 – 3. januar 2027."
+    "helligdage": "10:00-16:00",
+    "note": "I højsæsonen (1. april – 31. august) også åbent lørdag 10–14, dog ikke påskelørdag. Weekendlukket i december."
   },
   "aabningstiderVaerksted": {
     "mandag": "07:30-15:30",
@@ -28,8 +29,27 @@
     "fredag": "07:30-15:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": "Værkstedets telefon er åben man.–tors. 10–15.30 og fre. 10–15."
   },
+  "perioder": [
+    {
+      "fra": "2027-04-01",
+      "til": "2027-08-31",
+      "navn": "Højsæson",
+      "afdeling": "butik",
+      "tider": {
+        "loerdag": "10:00-14:00"
+      }
+    },
+    {
+      "fra": "2026-12-12",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Hobby",
@@ -56,6 +76,33 @@
     "Truma-service",
     "vejning"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 1495,
+      "kilde": "https://www.bije.dk/camping-vaerksted-nordsjaelland/priser",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 1295,
+      "kilde": "https://www.bije.dk/camping-vaerksted-nordsjaelland/priser",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "brugtvognstest",
+      "kr": 4795,
+      "kilde": "https://www.bije.dk/camping-vaerksted-nordsjaelland/priser",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 1201.5,
+      "kilde": "https://www.bije.dk/camping-vaerksted-nordsjaelland/priser",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": null,
   "dcuTestcenter": true,
   "udlejning": true,
   "opbevaring": true,

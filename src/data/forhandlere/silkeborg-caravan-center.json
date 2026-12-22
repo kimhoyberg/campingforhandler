@@ -18,7 +18,8 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-15:00",
-    "note": "Helligdage 11–15 (pinsedag og påskedag lukket). Juleferie fra 18. december 2026 kl. 16 til 3. januar 2027 kl. 11. Fremvisning i ferien efter aftale."
+    "helligdage": "11:00-15:00",
+    "note": "Fremvisning i ferien efter aftale. Påskedag og pinsedag lukket."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -28,8 +29,18 @@
     "fredag": "08:00-15:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": "Telefontid 10–12 og 13–16."
   },
+  "perioder": [
+    {
+      "fra": "2026-12-19",
+      "til": "2027-01-02",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Hobby"
@@ -50,6 +61,8 @@
     "brugtvognstest",
     "forsikringsskader"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": true,
   "udlejning": null,
   "opbevaring": null,

@@ -1,0 +1,12 @@
+---
+// Ferie, sæson og andre afvigelser fra de normale tider.
+import type { Forhandler } from '../lib/data';
+import { visPerioder, periodeTekst } from '../lib/tid';
+
+interface Props {
+  d: Forhandler;
+}
+const { d } = Astro.props;
+---
+
+{visPerioder(d).map((p) => <p class="note periode" data-til={p.til ?? undefined}>{periodeTekst(p, d.aabningstiderVaerksted !== null)}</p>)}

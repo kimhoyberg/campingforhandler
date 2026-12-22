@@ -18,9 +18,19 @@
     "fredag": "11:00-16:30",
     "loerdag": "lukket",
     "soendag": "lukket",
-    "note": "Fra sidefoden på hjemmesiden. Juleferie til og med mandag 11. januar 2027. Kontaktsiden viser også weekendtider for sæsonen, som ikke stemmer overens. Telefon og e-mail er fælles med Viborg."
+    "helligdage": null,
+    "note": "Fra sidefoden på hjemmesiden. Kontaktsiden viser også weekendtider for sæsonen, som ikke stemmer overens. Telefon og e-mail er fælles med Viborg."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": null,
+      "til": "2027-01-11",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Hobby"
   ],
@@ -32,6 +42,8 @@
   "ydelser": [
     "forsikringsskader"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

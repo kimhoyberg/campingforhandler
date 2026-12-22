@@ -18,9 +18,11 @@
     "fredag": "10:00-17:00",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
+    "helligdage": null,
     "note": null
   },
   "aabningstiderVaerksted": null,
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Weinsberg",
     "Caravelair"
@@ -37,6 +39,27 @@
     "mover-montering",
     "bremseeftersyn"
   ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 950,
+      "kilde": "https://www.fricamping.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 890,
+      "kilde": "https://www.fricamping.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 750,
+      "kilde": "https://www.fricamping.dk/vaerksted/",
+      "tjekketDato": "2026-12-22"
+    }
+  ],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,
@@ -50,17 +73,17 @@
     {
       "url": "https://www.fricamping.dk/kontakt/",
       "hvad": "Adresse, telefon, e-mail, CVR og åbningstider",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.fricamping.dk/",
       "hvad": "Mærker, nye og brugte vogne, webshop",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.fricamping.dk/vaerksted/",
       "hvad": "Værksted, gastest, fugttest og mover",
-      "tjekketDato": "2026-11-26"
+      "tjekketDato": "2026-12-22"
     },
     {
       "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
@@ -73,5 +96,5 @@
       "tjekketDato": "2026-11-26"
     }
   ],
-  "sidstTjekket": "2026-11-26"
+  "sidstTjekket": "2026-12-22"
 }

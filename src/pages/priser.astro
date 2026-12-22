@@ -1,0 +1,121 @@
+---
+import Base from '../layouts/Base.astro';
+import KlikStat from '../components/KlikStat.astro';
+import { forhandlere, PRISYDELSER, prisFor, kroner, formatDato, type PrisYdelse } from '../lib/data';
+
+const liste = forhandlere.filter((d) => d.priser.length > 0);
+const tal = (y: PrisYdelse) => liste.flatMap((d) => prisFor(d, y)?.kr ?? []).sort((a, b) => a - b);
+const midt = (v: number[]) => (v.length % 2 ? v[(v.length - 1) / 2] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2);
+const oversigt = PRISYDELSER.map((y) => ({ ...y, v: tal(y.id) })).filter((o) => o.v.length > 1);
+const gas = tal('gastest');
+const fugt = tal('fugttest');
+const nyeste = liste.flatMap((d) => d.priser.map((p) => p.tjekketDato)).sort().at(-1)!;
+const title = 'Priser på gastest og fugttest af campingvogn';
+const description = `Se, hvad gastest, fugttest og brugtvognstest koster hos ${liste.length} campingværksteder. Gastest fra ${kroner(gas[0])} og fugttest fra ${kroner(fugt[0])}`;
+---
+
+<Base {title} {description} crumbs={[{ navn: 'Forside', url: '/' }, { navn: 'Priser', url: '/priser/' }]}>
+  <h1>Hvad koster gastest og fugttest?</h1>
+  <p class="lead">
+    En gastest koster fra {kroner(gas[0])} til {kroner(gas.at(-1)!)}, og en fugttest koster fra {kroner(fugt[0])} til {
+      kroner(fugt.at(-1)!)
+    } Her er priserne hos {liste.length} værksteder.
+  </p>
+  <p>
+    Priserne er fra værkstedernes egne prislister og er med moms. Reservedele og miljøtillæg kan komme oveni. Testene kan også dække
+    forskellige ting, så spørg, hvad der er med i prisen. Senest tjekket {formatDato(nyeste)}.
+  </p>
+
+  <h2>Den midterste pris</h2>
+  <dl class="nogletal">
+    {
+      oversigt.map((o) => (
+        <div>
+          <dt>{o.navn}</dt>
+          <dd>{kroner(Math.round(midt(o.v)))}</dd>
+          <dd class="small">{o.v.length} værksteder</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <h2 id="h-priser">Priser hos værkstederne</h2>
+  <div class="sorter" id="sorter" hidden>
+    <label for="s-efter">Sortér efter</label>
+    <select id="s-efter" autocomplete="off">
+      <option value="">Navn</option>
+      {PRISYDELSER.map((y) => <option value={y.id}>{y.navn}, laveste først</option>)}
+    </select>
+  </div>
+  <table class="priser" aria-labelledby="h-priser">
+    <thead>
+      <tr>
+        <th scope="col">Værksted</th>
+        {PRISYDELSER.map((y) => <th scope="col">{y.navn}</th>)}
+        <th scope="col"><span class="sr-only">Kilde</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        liste.map((d) => (
+          <tr {...Object.fromEntries(d.priser.map((p) => [`data-${p.ydelse}`, p.kr]))}>
+            <th scope="row">
+              <a href={`/forhandler/${d.slug}/`}>{d.navn}</a>
+              <span class="small">
+                {d.by}
+                {d.prisNote && ` · ${d.prisNote}`}
+              </span>
+            </th>
+            {PRISYDELSER.map((y) => {
+              const p = prisFor(d, y.id);
+              return (
+                <td data-navn={y.navn} class:list={{ ingen: !p }}>
+                  {p ? kroner(p.kr) : <span aria-label="ikke oplyst">–</span>}
+                </td>
+              );
+            })}
+            <td class="kilde">
+              <a href={d.priser[0].kilde} rel="noopener" aria-label={`Prisliste hos ${d.navn}`}>
+                Prisliste
+              </a>
+            </td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+  <p class="small" style="margin-top:1rem">
+    – betyder, at vi ikke har fundet prisen på værkstedets hjemmeside. Er du værksted og vil med, eller er en pris forkert? Skriv via
+    <a href="/ret-oplysninger/">Ret oplysninger</a>.
+  </p>
+
+  <h2>Hvad er forskellen?</h2>
+  <dl class="faq">
+    <dt>Gastest</dt>
+    <dd>Værkstedet ser gasanlægget efter og tjekker, at det er tæt.</dd>
+    <dt>Fugttest</dt>
+    <dd>Værkstedet måler fugt flere steder i vognen og skriver tallene ned.</dd>
+    <dt>Brugtvognstest</dt>
+    <dd>En større gennemgang af en brugt vogn. Nogle steder er gastest eller fugttest med i prisen.</dd>
+    <dt>Timepris</dt>
+    <dd>Det, en times arbejde koster ved reparationer.</dd>
+  </dl>
+  <p>
+    <a href="/service/gastest/">Alle, der laver gastest</a> · <a href="/service/fugttest/">Alle, der laver fugttest</a> · <a
+      href="/service/dcu-testcenter/">DCU-testcentre</a
+    > · <a href="/guide/brugt-campingvogn/">Guide til køb af brugt campingvogn</a>
+  </p>
+
+  <script>
+    const krop = document.querySelector('table.priser tbody')!;
+    const raekker = Array.from(krop.querySelectorAll<HTMLElement>('tr'));
+    const valg = document.getElementById('s-efter') as HTMLSelectElement;
+    document.getElementById('sorter')!.hidden = false;
+    valg.addEventListener('change', () => {
+      const tal = (r: HTMLElement) => Number(r.dataset[valg.value] ?? Infinity);
+      const ny = valg.value ? [...raekker].sort((a, b) => (tal(a) === tal(b) ? 0 : tal(a) - tal(b))) : raekker;
+      krop.append(...ny);
+    });
+  </script>
+  <KlikStat />
+</Base>

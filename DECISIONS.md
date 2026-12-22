@@ -10,7 +10,7 @@ Valg truffet undervejs, og hvorfor.
 - **Egen `sitemap.xml` i stedet for `@astrojs/sitemap`.** Så kan sider med `noindex` (under 2 forhandlere) udelades fra sitemap'et, og der er én afhængighed mindre.
 - **GitHub Pages i en undermappe.** Uden eget domæne ligger siden på `kimhoyberg.github.io/campingforhandler/`. Alle sider skriver interne links fra roden (`/maerke/kabe/`), og et lille trin efter buildet (i `astro.config.mjs`) sætter undermappen foran. Det er valgt frem for at ændre hvert eneste link i koden. Canonical, JSON-LD og sitemap bygger den fulde adresse med `abs()`. Undermappe og adresse styres af `BASE_PATH` og `SITE_ORIGIN`, som workflowen sætter.
 - **`trailingSlash: 'always'`** og `build.format: 'directory'`, så adresserne ser ud som `/forhandler/le-camping/` på både Netlify og Cloudflare Pages.
-- **Lidt JavaScript to steder:** filteret på forsiden (ca. 1 KB) og hamburgermenuen på mobil. Uden JavaScript vises alle forhandlere og alle menulinks som almindelige links.
+- **Lidt JavaScript:** filteret på forsiden, hamburgermenuen, "Åbent nu", kortet, sortering af priser og sammenligning. Ingen eksterne biblioteker. Uden JavaScript vises alle forhandlere og alle menulinks som almindelige links.
 - **Hamburgermenu på mobil** (under 768 px). Den åbner i fuld skærm med punkter på 60 px højde, lukkes med samme knap eller Escape, og siden bag den kan ikke scrolles imens. Scriptet ligger inline lige efter menuen, så menuen ikke blinker frem, før den skjules.
 - **Filteret husker valget i adressen** (`?maerke=kabe&region=sjaelland`), så et filtreret link kan deles.
 - **Farveroller:** creme (#f7f4ee) er baggrund, hvid er kort og felter, og grøn bruges kun til det, man kan klikke på (links, knapper, ikoner og hover). Alle mærkater har samme stil: gennemsigtig baggrund, tynd varm kant og mørk tekst.
@@ -56,7 +56,7 @@ Valg truffet undervejs, og hvorfor.
 - **Forhandlersider linker til mærke + region-siden**, når den findes, ellers til mærkesiden.
 - **Titler** får kun "| Campingforhandler.dk" på, når titlen er kort, så de vigtige ord ikke bliver skåret af i Google.
 - **Servicesider:** værksted, DCU-testcenter, gastest, fugttest, forsikringsskader, mover, udlejning, brugte vogne, opbevaring og autocampere. Servicen "mover" har adressen `/service/mover/`.
-- **Rutevejledning** er et almindeligt Google Maps-link. Der er intet indlejret kort, så siden er hurtig og uden tredjepartscookies.
+- **Rutevejledning** er et almindeligt Google Maps-link. `/kort/` er vores egen tegning (omrids fra Natural Earth, som er fri at bruge), så der hentes intet fra tredjepart.
 - **JSON-LD-typen er `AutomotiveBusiness`.** CVR vises som `vatID` (DK + nummer).
 - **Open Graph-billede** (`public/og.png`) er lavet til siden og er ens for alle sider.
 
@@ -80,3 +80,16 @@ Valg truffet undervejs, og hvorfor.
 - Workflowen `Klikstatistik` henter tallene hver mandag og gemmer dem i `statistik/klik.json` og `statistik/README.md`. Når de ligger i repoet, mister vi ingen historik, hvis Abacus skulle lukke.
 - Tællerne kan aflæses af alle, og i teorien kan de også pustes op. De er et pejlemærke, ikke et regnskab.
 - Slås fra med `KLIK = null` i `src/config.ts`. Husk så også at rette /privatliv/.
+
+## Åbent nu, priser, kort og sammenligning (22. december 2026)
+
+- **Ferier er data, ikke noter.** Før stod "juleferie" kun som tekst, så tabellen, søndagsfilteret og Google fik de normale tider. Nu ligger de i `perioder` med datoer. Se README.
+- **"Åbent nu" regnes ud i browseren** med dansk tid, fordi siden kun bygges en gang imellem. Mangler tiderne, eller er de usikre, står der "ring først".
+- **Helligdage:** siden bruger kun de tider, forhandleren selv oplyser for helligdage. Juleaften, juledagene, nytårsaften, nytårsdag og grundlovsdag siger altid "ring først", medmindre der er oplyst en periode, eller der er lukket.
+- **"Åbent lørdag/søndag" er den førstkommende weekend.** "Normalt åbent" findes som et særskilt valg. Gamle links med `?weekend=` virker stadig og svarer til "normalt åbent".
+- **Kommer `til` ikke frem hos forhandleren, er den `null`,** og de normale tider sendes ikke til Google imens.
+- **Priser** er kun fra værkstedernes egne prislister, med kilde og dato. Listen er alfabetisk, og den besøgende kan selv sortere. Ingen ord som "billigst" eller "bedst".
+- **Kortet viser de tre nærmeste** ved et tryk, fordi flere punkter ligger oven i hinanden.
+- **Sammenligning** (`/sammenlign/`) gemmer intet i browseren; valget ligger i linket. Siden er noindex.
+- **"Bekræftet af forhandleren"** vises kun, når forhandleren har bekræftet hele siden, ikke en enkelt ting.
+- **Astro 7** afløste Astro 5 på grund af kendte sikkerhedshuller. Teksten på alle sider blev sammenlignet før og efter og var ens. Kræver Node 22.23.4 eller nyere.

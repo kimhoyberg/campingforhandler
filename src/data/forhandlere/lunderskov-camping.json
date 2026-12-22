@@ -18,7 +18,8 @@
     "fredag": "09:00-17:00",
     "loerdag": "lukket",
     "soendag": "10:00-16:00",
-    "note": "Salgsafdelingen. Juleferie til 4. januar 2027 kl. 9. Helligdage 10–16."
+    "helligdage": "10:00-16:00",
+    "note": "Salgsafdelingen."
   },
   "aabningstiderVaerksted": {
     "mandag": "08:00-16:00",
@@ -28,8 +29,18 @@
     "fredag": "08:00-15:00",
     "loerdag": "lukket",
     "soendag": "lukket",
+    "helligdage": null,
     "note": null
   },
+  "perioder": [
+    {
+      "fra": "2026-12-12",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
   "nyeMaerkerCampingvogne": [
     "Kabe",
     "Knaus",
@@ -49,6 +60,8 @@
     "forsikringsskader",
     "service alle mærker"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": true,
   "udlejning": null,
   "opbevaring": true,

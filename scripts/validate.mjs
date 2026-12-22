@@ -28,6 +28,8 @@ const KILDETYPER = ['web', 'forhandler', 'redaktion'];
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const idag = new Date().toISOString().slice(0, 10);
 
+const PRISYDELSER = ['gastest', 'fugttest', 'brugtvognstest', 'timepris'];
+
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
 const isBool = (v) => typeof v === 'boolean';
 const isUrl = (v) => isStr(v) && /^https?:\/\/[^\s]+$/.test(v);
@@ -79,6 +81,7 @@ const FELTER = {
   hjemmeside: nullOr(isUrl),
   aabningstider: (v) => v !== null && typeof v === 'object',
   aabningstiderVaerksted: (v) => v === null || typeof v === 'object',
+  perioder: Array.isArray,
   nyeMaerkerCampingvogne: nullOr(isStrArr),
   nyeMaerkerAutocampere: nullOr(isStrArr),
   teltvogne: nullOr(isStrArr),
@@ -86,6 +89,8 @@ const FELTER = {
   saelgerAutocampere: nullOr(isBool),
   vaerksted: nullOr(isBool),
   ydelser: isStrArr,
+  priser: Array.isArray,
+  prisNote: nullOr(isStr),
   dcuTestcenter: nullOr(isBool),
   udlejning: nullOr(isBool),
   opbevaring: nullOr(isBool),
@@ -102,9 +107,9 @@ const FELTER = {
 const checkUge = (f, navn, obj) => {
   if (obj === null) return;
   for (const key of Object.keys(obj)) {
-    if (![...DAGE, 'note'].includes(key)) fejl(f, `${navn}: ukendt felt "${key}"`);
+    if (![...DAGE, 'helligdage', 'note'].includes(key)) fejl(f, `${navn}: ukendt felt "${key}"`);
   }
-  for (const dag of DAGE) {
+  for (const dag of [...DAGE, 'helligdage']) {
     if (!(dag in obj)) fejl(f, `${navn}: mangler "${dag}" (brug null hvis ukendt)`);
     const v = obj[dag];
     if (v !== null && v !== 'lukket' && !TID.test(v)) fejl(f, `${navn}.${dag}: "${v}" skal være fx "10:00-17:00", "lukket" eller null`);
@@ -133,6 +138,37 @@ for (const fil of filer) {
 
   checkUge(f, 'aabningstider', d.aabningstider ?? null);
   checkUge(f, 'aabningstiderVaerksted', d.aabningstiderVaerksted ?? null);
+
+  // Ferie, sæson og andre afvigelser fra de normale tider
+  (Array.isArray(d.perioder) ? d.perioder : []).forEach((p, i) => {
+    const h = `perioder[${i}]`;
+    for (const key of Object.keys(p)) if (!['fra', 'til', 'navn', 'afdeling', 'tider'].includes(key)) fejl(f, `${h}: ukendt felt "${key}"`);
+    if (!isStr(p.navn)) fejl(f, `${h}.navn mangler, fx "Juleferie"`);
+    for (const k of ['fra', 'til']) if (p[k] !== null && !DATO.test(p[k] ?? '')) fejl(f, `${h}.${k} skal være en dato (ÅÅÅÅ-MM-DD) eller null`);
+    if (!p.fra && !p.til) fejl(f, `${h}: mindst én af "fra" og "til" skal være kendt`);
+    if (p.fra && p.til && p.til < p.fra) fejl(f, `${h}: "til" ligger før "fra"`);
+    if (!['butik', 'vaerksted', 'alle'].includes(p.afdeling)) fejl(f, `${h}.afdeling skal være butik, vaerksted eller alle`);
+    if (p.afdeling === 'vaerksted' && !d.aabningstiderVaerksted) fejl(f, `${h}: værkstedet har ingen egne åbningstider`);
+    const gyldig = (t) => t === 'lukket' || TID.test(t);
+    if (!('tider' in p)) fejl(f, `${h}.tider mangler`);
+    else if (p.tider !== null && typeof p.tider === 'object') {
+      if (!Object.keys(p.tider).length) fejl(f, `${h}.tider er tom`);
+      for (const [dag, t] of Object.entries(p.tider)) if (!DAGE.includes(dag) || !gyldig(t)) fejl(f, `${h}.tider: "${dag}": "${t}" er ugyldig`);
+    } else if (p.tider !== null && !gyldig(p.tider)) fejl(f, `${h}.tider skal være "lukket", fx "10:00-14:00", null eller pr. ugedag`);
+  });
+
+  // Priser fra forhandlerens egen prisliste
+  const prissat = new Set();
+  (Array.isArray(d.priser) ? d.priser : []).forEach((p, i) => {
+    const h = `priser[${i}]`;
+    for (const key of Object.keys(p)) if (!['ydelse', 'kr', 'kilde', 'tjekketDato'].includes(key)) fejl(f, `${h}: ukendt felt "${key}"`);
+    if (!PRISYDELSER.includes(p.ydelse)) fejl(f, `${h}.ydelse skal være en af: ${PRISYDELSER.join(', ')}`);
+    if (prissat.has(p.ydelse)) fejl(f, `${h}: "${p.ydelse}" står to gange`);
+    prissat.add(p.ydelse);
+    if (typeof p.kr !== 'number' || p.kr < 100 || p.kr > 10000) fejl(f, `${h}.kr skal være et beløb i kroner inkl. moms`);
+    if (!isUrl(p.kilde)) fejl(f, `${h}.kilde skal være en URL`);
+    if (!DATO.test(p.tjekketDato ?? '') || p.tjekketDato > idag) fejl(f, `${h}.tjekketDato skal være en dato, ikke i fremtiden`);
+  });
 
   for (const felt of ['nyeMaerkerCampingvogne', 'nyeMaerkerAutocampere', 'teltvogne']) {
     for (const m of d[felt] ?? []) if (!maerkeNavne.has(m)) fejl(f, `${felt}: mærket "${m}" findes ikke i maerker.json`);

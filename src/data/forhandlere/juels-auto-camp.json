@@ -18,9 +18,11 @@
     "fredag": "07:30-15:00",
     "loerdag": "lukket",
     "soendag": "11:00-16:00",
+    "helligdage": null,
     "note": null
   },
   "aabningstiderVaerksted": null,
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Bürstner",
     "Weinsberg",
@@ -40,6 +42,8 @@
     "mover-montering",
     "montering af ekstraudstyr"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": false,
   "udlejning": null,
   "opbevaring": null,

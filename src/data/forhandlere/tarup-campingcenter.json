@@ -18,9 +18,11 @@
     "fredag": null,
     "loerdag": null,
     "soendag": null,
+    "helligdage": null,
     "note": "Ukendt. Hjemmesiden viser åbningstiderne med et script, som ikke kunne læses. Ring før besøg."
   },
   "aabningstiderVaerksted": null,
+  "perioder": [],
   "nyeMaerkerCampingvogne": [
     "Adria",
     "Dethleffs",
@@ -39,6 +41,8 @@
     "forsikringsskader",
     "Truma-service"
   ],
+  "priser": [],
+  "prisNote": null,
   "dcuTestcenter": true,
   "udlejning": null,
   "opbevaring": true,
