@@ -1,0 +1,76 @@
+{
+  "slug": "fb-camping-service",
+  "navn": "FB Camping Service",
+  "adresse": "Industriparken 13, Skodborg",
+  "postnr": "6630",
+  "by": "Rødding",
+  "region": "Syddanmark",
+  "breddegrad": 55.42547,
+  "laengdegrad": 9.160666,
+  "telefon": "28 74 97 25",
+  "email": "fb@fbcampingservice.dk",
+  "hjemmeside": "https://www.fbcampingservice.dk/",
+  "aabningstider": {
+    "mandag": "08:00-16:00",
+    "tirsdag": "08:00-16:00",
+    "onsdag": "08:00-16:00",
+    "torsdag": "08:00-16:00",
+    "fredag": "08:00-13:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "helligdage": null,
+    "note": null
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [],
+  "nyeMaerkerCampingvogne": [],
+  "nyeMaerkerAutocampere": [],
+  "teltvogne": [],
+  "saelgerBrugte": null,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "forsikringsskader",
+    "montering af ekstraudstyr"
+  ],
+  "priser": [],
+  "prisNote": null,
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "31633125",
+  "etableret": null,
+  "sammeFirma": null,
+  "beskrivelse": "Værksted i Skodborg, som servicerer både campingvogne og autocampere, også bildelen med bremser og tandrem. Laver gastest, gasinstallation og forsikringsskader og monterer ekstraudstyr.",
+  "kilder": [
+    {
+      "url": "https://www.fbcampingservice.dk/kontakt/",
+      "hvad": "Adresse, telefon, e-mail, åbningstider",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.fbcampingservice.dk/vaerksted/",
+      "hvad": "Ydelser, forsikringsskader",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.fbcampingservice.dk/campingvogne/",
+      "hvad": "Gastest, ekstraudstyr",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.proff.dk/branches%C3%B8g?q=FB%20Camping%20Service",
+      "hvad": "CVR",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

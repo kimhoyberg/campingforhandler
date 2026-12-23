@@ -1,0 +1,97 @@
+{
+  "slug": "dmct",
+  "navn": "DMCT",
+  "adresse": "Lundskovvej 12A",
+  "postnr": "6650",
+  "by": "Brørup",
+  "region": "Syddanmark",
+  "breddegrad": 55.47815,
+  "laengdegrad": 9.028912,
+  "telefon": "29 72 90 85",
+  "email": "kim@dmct.dk",
+  "hjemmeside": "https://www.dmct.dk/",
+  "aabningstider": {
+    "mandag": null,
+    "tirsdag": null,
+    "onsdag": null,
+    "torsdag": null,
+    "fredag": null,
+    "loerdag": null,
+    "soendag": null,
+    "helligdage": null,
+    "note": "Ingen åbningstider på hjemmesiden. Ring og aftal tid."
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [],
+  "nyeMaerkerCampingvogne": null,
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": null,
+  "saelgerBrugte": true,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "mover-montering",
+    "service alle mærker",
+    "montering af ekstraudstyr",
+    "udekørende service"
+  ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 800,
+      "kilde": "https://www.dmct.dk/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 700,
+      "kilde": "https://www.dmct.dk/",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "prisNote": null,
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "45845222",
+  "etableret": null,
+  "sammeFirma": null,
+  "beskrivelse": "Værksted i Brørup, som også kører ud og reparerer campingvogne og autocampere på campingpladsen eller hjemme hos dig. Laver gas- og fugttest og monterer udstyr. Køber og sælger brugte campingvogne.",
+  "kilder": [
+    {
+      "url": "https://www.dmct.dk/",
+      "hvad": "Adresse, telefon, brugte vogne, priser på tests",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dmct.dk/kontakt",
+      "hvad": "E-mail",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dmct.dk/service",
+      "hvad": "Ydelser, service ude",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dmct.dk/prisliste",
+      "hvad": "Priser er inkl. moms",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.proff.dk/branches%C3%B8g?q=DMCT%20Br%C3%B8rup",
+      "hvad": "CVR",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

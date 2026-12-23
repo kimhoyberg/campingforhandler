@@ -1,0 +1,121 @@
+{
+  "slug": "ia-camping",
+  "navn": "IA Camping",
+  "adresse": "Herningvej 94",
+  "postnr": "7540",
+  "by": "Haderup",
+  "region": "Midtjylland",
+  "breddegrad": 56.29155,
+  "laengdegrad": 8.999215,
+  "telefon": "41 14 24 60",
+  "email": "ivan@iacamping.dk",
+  "hjemmeside": "https://iacamping.dk/",
+  "aabningstider": {
+    "mandag": "08:00-16:30",
+    "tirsdag": "08:00-16:30",
+    "onsdag": "08:00-16:30",
+    "torsdag": "08:00-16:30",
+    "fredag": "08:00-16:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "helligdage": null,
+    "note": "Søndagslukket gælder fra 22. november til 7. februar. Søndagstiderne efter den dato er ikke oplyst."
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-17",
+      "til": "2027-01-04",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
+  "nyeMaerkerCampingvogne": null,
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": null,
+  "saelgerBrugte": true,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "mover-montering",
+    "service alle mærker",
+    "montering af ekstraudstyr",
+    "udekørende service"
+  ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 900,
+      "kilde": "https://iacamping.dk/gastest-fugtest-mm",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 850,
+      "kilde": "https://iacamping.dk/gastest-fugtest-mm",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "prisNote": "Gastest uden materialer.",
+  "dcuTestcenter": false,
+  "udlejning": true,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "39451549",
+  "etableret": 2005,
+  "sammeFirma": null,
+  "beskrivelse": "Sælger brugte campingvogne i mange mærker i Haderup mellem Herning og Skive, også i kommission. Udlejer campingvogne og trailere. Eget værksted og en servicevogn, der kører ud til campingpladser.",
+  "kilder": [
+    {
+      "url": "https://iacamping.dk/",
+      "hvad": "Telefon, e-mail, CVR, juleferie",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://iacamping.dk/kontakt-os",
+      "hvad": "Adresse, åbningstider",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://iacamping.dk/om-os",
+      "hvad": "Etableret, brugte vogne, kommissionssalg",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://iacamping.dk/salg",
+      "hvad": "Vogne til salg",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://iacamping.dk/udlejning",
+      "hvad": "Udlejning",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://iacamping.dk/vaerksted",
+      "hvad": "Værkstedets ydelser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://iacamping.dk/gastest-fugtest-mm",
+      "hvad": "Priser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://iacamping.dk/servicevogn",
+      "hvad": "Servicevogn",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

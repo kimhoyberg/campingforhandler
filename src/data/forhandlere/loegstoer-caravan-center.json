@@ -1,0 +1,123 @@
+{
+  "slug": "loegstoer-caravan-center",
+  "navn": "Løgstør Caravan Center",
+  "adresse": "Danmarksvej 18",
+  "postnr": "9670",
+  "by": "Løgstør",
+  "region": "Nordjylland",
+  "breddegrad": 56.9581,
+  "laengdegrad": 9.263744,
+  "telefon": "98 67 30 93",
+  "email": null,
+  "hjemmeside": "https://logstor-caravan.dk/",
+  "aabningstider": {
+    "mandag": "10:00-17:00",
+    "tirsdag": "10:00-17:00",
+    "onsdag": "10:00-17:00",
+    "torsdag": "10:00-17:00",
+    "fredag": "10:00-17:00",
+    "loerdag": "lukket",
+    "soendag": "10:00-14:00",
+    "helligdage": null,
+    "note": null
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [],
+  "nyeMaerkerCampingvogne": [
+    "Caravelair"
+  ],
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": [
+    "Trigano"
+  ],
+  "saelgerBrugte": true,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "mover-service",
+    "service alle mærker",
+    "montering af ekstraudstyr",
+    "bremseeftersyn"
+  ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 995,
+      "kilde": "https://logstor-caravan.dk/vaerksted/priser/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 895,
+      "kilde": "https://logstor-caravan.dk/vaerksted/priser/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 689,
+      "kilde": "https://logstor-caravan.dk/vaerksted/priser/",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "prisNote": "Fugttest med mærke til Caravelair koster 1.195 kr. Miljøtillæg på 37 kr. pr. time.",
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "41100311",
+  "etableret": null,
+  "sammeFirma": null,
+  "beskrivelse": "Forhandler i Løgstør med nye Caravelair-vogne, Trigano-teltvogne og campingudstyr. Tager også imod vogne i kommission. Værkstedet laver eftersyn, gas- og fugttest og forsikringsskader på både campingvogne og autocampere.",
+  "kilder": [
+    {
+      "url": "https://logstor-caravan.dk/",
+      "hvad": "Mærke, adresse, telefon, værksted",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://logstor-caravan.dk/%C3%A5bningstid-kontakt/specielle-%C3%A5bningstider/",
+      "hvad": "Åbningstider",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://logstor-caravan.dk/vaerksted/priser/",
+      "hvad": "Priser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://logstor-caravan.dk/vaerksted/vaerksted/",
+      "hvad": "Værkstedets ydelser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://logstor-caravan.dk/vaerksted/er-skaden-sket/",
+      "hvad": "Forsikringsskader, alle mærker",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://logstor-caravan.dk/campingvogne/salg-af-vogne-i-kommision/",
+      "hvad": "Kommissionssalg",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://logstor-caravan.dk/teltvogne/trigano-prisliste-og-katalog/",
+      "hvad": "Trigano-teltvogne",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.proff.dk/branches%C3%B8g?q=L%C3%B8gst%C3%B8r%20Caravan%20Center",
+      "hvad": "CVR",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

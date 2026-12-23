@@ -1,0 +1,85 @@
+{
+  "slug": "stenseby-biler-campingvogne",
+  "navn": "Stenseby Biler & Campingvogne",
+  "adresse": "Vangsbovej 8",
+  "postnr": "3730",
+  "by": "Nexø",
+  "region": "Hovedstaden",
+  "breddegrad": 55.04231,
+  "laengdegrad": 15.06224,
+  "telefon": "56 48 83 65",
+  "email": "biler@stenseby.dk",
+  "hjemmeside": "https://www.stenseby.dk/",
+  "aabningstider": {
+    "mandag": "09:00-16:30",
+    "tirsdag": "09:00-16:30",
+    "onsdag": "09:00-16:30",
+    "torsdag": "09:00-16:30",
+    "fredag": "09:00-16:30",
+    "loerdag": "09:00-12:00",
+    "soendag": "lukket",
+    "helligdage": null,
+    "note": null
+  },
+  "aabningstiderVaerksted": {
+    "mandag": "07:00-15:30",
+    "tirsdag": "07:00-15:30",
+    "onsdag": "07:00-15:30",
+    "torsdag": "07:00-15:30",
+    "fredag": "07:00-12:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "helligdage": null,
+    "note": null
+  },
+  "perioder": [],
+  "nyeMaerkerCampingvogne": null,
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": null,
+  "saelgerBrugte": null,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "forsikringsskader",
+    "service alle mærker"
+  ],
+  "priser": [],
+  "prisNote": null,
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "88453212",
+  "etableret": null,
+  "sammeFirma": null,
+  "beskrivelse": "Bilforhandler på Bornholm med værksted til campingvogne. Laver service og reparationer på alle mærker og takserer og reparerer skader. Hjemmesiden viser kun biler til salg.",
+  "kilder": [
+    {
+      "url": "https://www.stenseby.dk/",
+      "hvad": "Adresse, telefon, e-mail, CVR",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.stenseby.dk/kontakt-os/",
+      "hvad": "Åbningstider for salg og værksted",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.stenseby.dk/eftermarked/campingvogne/",
+      "hvad": "Service og skader på campingvogne",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.stenseby.dk/eftermarked/vaerksted/",
+      "hvad": "Værksted og skader",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

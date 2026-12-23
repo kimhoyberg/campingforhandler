@@ -1,0 +1,123 @@
+{
+  "slug": "servicevognen",
+  "navn": "Servicevognen",
+  "adresse": "Åsager 2C",
+  "postnr": "2680",
+  "by": "Solrød Strand",
+  "region": "Sjælland",
+  "breddegrad": 55.52239,
+  "laengdegrad": 12.19181,
+  "telefon": "28 40 15 28",
+  "email": "arne@servicevognen.dk",
+  "hjemmeside": "https://servicevognen.dk/",
+  "aabningstider": {
+    "mandag": "08:30-16:00",
+    "tirsdag": "08:30-16:00",
+    "onsdag": "08:30-16:00",
+    "torsdag": "08:30-16:00",
+    "fredag": "08:30-16:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "helligdage": null,
+    "note": "Ring før besøg: værksted og butik er kun åbne efter aftale. Telefontid mandag–fredag 9.30–11.30 og 13–16."
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-18",
+      "til": "2027-01-04",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
+  "nyeMaerkerCampingvogne": [],
+  "nyeMaerkerAutocampere": [],
+  "teltvogne": [],
+  "saelgerBrugte": null,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "mover-montering",
+    "montering af ekstraudstyr",
+    "bremseeftersyn",
+    "udekørende service",
+    "Truma-service"
+  ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 800,
+      "kilde": "https://servicevognen.dk/priser/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 800,
+      "kilde": "https://servicevognen.dk/priser/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 750,
+      "kilde": "https://servicevognen.dk/priser/",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "prisNote": "Gas- og fugttest sammen: 1.500 kr.",
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "32706029",
+  "etableret": 2010,
+  "sammeFirma": null,
+  "beskrivelse": "Værksted i Solrød Strand med servicevogne, der kører ud på hele Sjælland. Laver gas- og fugttest, reparationer og forsikringsskader og monterer movere. Kaldes også Køge Bugt Caravan Service.",
+  "kilder": [
+    {
+      "url": "https://servicevognen.dk/",
+      "hvad": "Adresse, telefon, e-mail, CVR, åbningstider, juleferie",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://servicevognen.dk/priser/",
+      "hvad": "Priser, lukket i weekenden",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://servicevognen.dk/vi-tilbyder/servicevaerksted/",
+      "hvad": "Kun åbent efter aftale, ydelser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://servicevognen.dk/vi-tilbyder/mobilt-caravan-service/",
+      "hvad": "Service ude, Truma-service",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://servicevognen.dk/vi-tilbyder/forsikringsskader/",
+      "hvad": "Forsikringsskader",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://servicevognen.dk/priser/mover/",
+      "hvad": "Movere",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://servicevognen.dk/om-os/",
+      "hvad": "Etableret",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

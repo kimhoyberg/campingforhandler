@@ -173,8 +173,8 @@ Campingunivers.dk har en oversigt over campingforhandlere (WordPress-kategorien 
 - **Sydsjællands Campingcenter**, Præstø, er pr. 1. september 2026 solgt til Skyttemarkens Autolakering i Vordingborg, som fortsætter som skade- og serviceværksted uden vognsalg.
 - **Himmerlands Campingsalg**, Nørager, og **Sørens Camping**, Herning: hjemmesiderne svarede ikke.
 - **DanCamper**, **TJ Camper**, **PB Scandi-Mobil** og **Fritidsbiler** sælger autocampere.
-- Holsted Biler, Campinggården Favrskov, IA Camping, Steens MC-Center, Kulba.dk (importør), Anton's Camping Center og Løgstør Caravan Center: ingen hjemmeside fundet, eller kun telte og udstyr.
-- Campingunivers' kategori "campingservice" (ca. 30 værksteder) er ikke gennemgået.
+- Holsted Biler, Campinggården Favrskov, Kulba.dk (importør) og Anton's Camping Center: ingen hjemmeside fundet, eller kun telte og udstyr.
+- Campingunivers' kategori "campingservice" (ca. 30 værksteder) er gennemgået i runde 9.
 
 **Nye mærker:** Hero Camper, Trigano, Carbontear, Kulba, Autostar, Eura Mobil, Frankia og Morelo. Producentland står kun, hvor det er sikkert.
 
@@ -187,8 +187,7 @@ Fundet undervejs, men ikke tjekket eller tilføjet endnu:
 - **Vendelbo Vans**, Tårs, **Jels Autoværksted**, Rødding, og **Autocamp**, Låsby, sælger kun autocampere og er ikke taget med.
 - **Intercamp** (Vejen og Lunderskov) står hos Knaus Tabbert, men hjemmesiden indlæses kun med script og kunne ikke læses.
 - **Antoncamp**, Videbæk, står hos Knaus Tabbert, men hjemmesiden svarer ikke.
-- Klarup Caravan og Steens MC-Center (Esbjerg) er set i søgeresultater, men kunne ikke bekræftes.
-- **Hovedstaden** har nu Bijé og Fredensborg Camping Center. Heller ikke Knaus Tabberts liste har nogen forhandler i Hovedstaden. JP Caravan i Hedehusene er nævnt som lukket i en ældre oversigt. Ingen af de seks producenters lister (Knaus Tabbert/Weinsberg, Hobby, Fendt, Adria, Kabe, Dethleffs) har andre forhandlere i regionen. Tilbage er Krak og De Gule Sider, som blokerer robotter, og manuel søgning.
+- **Hovedstaden** har nu Bijé, Fredensborg Camping Center, Campingservice i Hillerød (værksted) og Stenseby på Bornholm (værksted). Heller ikke Knaus Tabberts liste har nogen forhandler i Hovedstaden. JP Caravan i Hedehusene er nævnt som lukket i en ældre oversigt. Ingen af de seks producenters lister (Knaus Tabbert/Weinsberg, Hobby, Fendt, Adria, Kabe, Dethleffs) har andre forhandlere i regionen. Tilbage er Krak og De Gule Sider, som blokerer robotter, og manuel søgning.
 
 Når nye mærker tilføjes i `maerker.json`, melder kildetjekket én gang, at mærket er "nyt" på sider, der allerede nævnte det (fx Tabbert hos Østsjællands Camping Center). Det er ikke en ændring hos forhandleren.
 
@@ -208,7 +207,7 @@ Alle 52 virksomheder, der har campingvogne til salg som forhandler på DBA, er g
 - **Caravan-Eksperten**: Egen side skriver 8382 Hinnerup uden vejnavn, DBA skriver Mødalvej 15 B, 8471 Sabro. Adressen er ikke sikker. Åbent efter aftale.
 - **Campingeksport**, Viborg: opkøber vogne til eksport og sælger ikke til private.
 - **Vestfyns Caravan v/Ellebæk Group**: hjemmesiden handler om biler og veteranbiler, ikke campingvogne.
-- **IA Camping** (Haderup), **Storstrøms Camping Service** (Nørre Alslev), **Damholthandel** (Ikast) og **DMCT** (Brørup): ingen egen hjemmeside på DBA-profilen. Kan tages med, hvis de får en, eller hvis forhandleren selv bekræfter oplysningerne.
+- **Damholthandel** (Ikast): ingen egen hjemmeside på DBA-profilen. Kan tages med, hvis de får en, eller hvis forhandleren selv bekræfter oplysningerne. IA Camping, Storstrøms Camping Service og DMCT har hjemmesider og kom med i runde 9.
 
 ## Runde 8: ferier og priser (22. december 2026)
 
@@ -223,3 +222,33 @@ Alle 52 virksomheder, der har campingvogne til salg som forhandler på DBA, er g
 - **Vestjysk Camping Center** oplyser kun tider for 16. august – 25. oktober. Resten af sæsonen er ukendt.
 
 **Priser:** fundet hos 23 værksteder. Ingen gas- eller fugttestpris på hjemmesiden hos Hvalsø, KG, Holbæk, Juels, Brønderslev, Campinggården, Kronjylland, Lunderskov, Møllegården (kun servicepakker), Jyderup og Sørens. LKC skriver 400 kr. plus moms, som er vist som 500 kr. Hjørring har dyrere garantitest for Adria og Knaus; den almindelige test er brugt.
+
+## Runde 9: flere forhandlere og værksteder (23. december 2026)
+
+Navnene kommer fra Campingunivers' lister, tidligere kandidater og målrettet søgning. Alt er tjekket på firmaets egen side. CVR er fra Proff, når det ikke står på siden.
+
+| Forhandler | Region | Type | Bemærkning |
+|---|---|---|---|
+| Løgstør Caravan Center | Nordjylland | Forhandler | Caravelair og Trigano-teltvogne. Vognlisten indlæses med script og kunne ikke læses. |
+| Storstrøms Camping Service, Nørre Alslev | Sjælland | Forhandler | Caravelair og brugte vogne. Campingunivers skriver Nykøbingvej 48; egen side og Proff skriver 58. |
+| IA Camping, Haderup | Midtjylland | Forhandler | Forsiden skriver "nye og brugte", men "Om os" nævner kun brugte, og ingen nye mærker er nævnt. |
+| DMCT, Brørup | Syddanmark | Værksted, brugte vogne | Ingen åbningstider. |
+| CampingRep, Sakskøbing | Sjælland | Værksted | Hedder også Camping & Maskin Service. |
+| Servicevognen, Solrød Strand | Sjælland | Værksted | Skriver både faste tider og "kun åben efter aftale". Begge dele er vist. |
+| Campingservice, Hillerød | Hovedstaden | Værksted | Hedder også Kvistgaard Caravan. |
+| Varde Caravan Service | Syddanmark | Værksted | Forsiden skriver gastest fra 695 kr., prislisten 698 kr. Prislisten er brugt. Ingen åbningstider. |
+| Holmegaard Caravan Service, Skjern | Midtjylland | Værksted | Julelukket står kun i et billede. Ingen åbningstider. |
+| FB Camping Service, Skodborg | Syddanmark | Værksted | Ingen priser og intet om fugttest. |
+| Stenseby Biler & Campingvogne, Nexø | Hovedstaden | Værksted | Bilforhandler og den første på Bornholm. Kun biler til salg på siden. |
+
+**Juleferie:** IA Camping er lukket "til 4 januar" og Servicevognen "til den 4/1". Begge er regnet med 4. januar som sidste lukkedag, ligesom i runde 8.
+
+**Ikke taget med:**
+- **Hviids Caravanservice**, Rønde: hjemmesidens certifikat er udstedt til et andet domæne, så siden kan ikke åbnes sikkert.
+- **Klarup Caravan Center**: certifikatet er udløbet, og Aalborg-portalen skriver "ikke længere aktiv".
+- **Kattinge Caravan Center**, Roskilde: under konkurs ifølge Proff.
+- **Caravan-Eksperten**, Hinnerup: siden har stadig ikke noget vejnavn.
+- Ingen hjemmeside fundet: Camp-Tech (Vejen), BM Caravanservice (Galten), P.G. Camping Service (Aabybro), HJ Camping Service (Fredericia), Mobil Campingservice (Kværndrup), Camping & Outdoor Center Brohallen (Nykøbing F). Himmerlands Campingsalg (Nørager) har en side, men certifikatet fejler.
+- Kun eller mest autocampere: Camper Teknik/TJ Camper (Hedensted), Camperservice (Låsby), Sydfyns Autocamper.
+
+**Kortet:** Bornholm vises i en ramme øverst til højre, fordi øen ligger uden for udsnittet.

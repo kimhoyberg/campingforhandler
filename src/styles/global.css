@@ -1494,6 +1494,16 @@ table.sammenlign {
   stroke-width: 1.5;
 }
 
+.kort .ramme {
+  fill: none;
+  stroke: var(--tag-line);
+}
+
+.kort .ramme-tekst {
+  fill: var(--text);
+  font-size: 15px;
+}
+
 .kort circle {
   fill: var(--accent);
   stroke: var(--surface);

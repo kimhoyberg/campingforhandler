@@ -1,0 +1,107 @@
+{
+  "slug": "campingrep",
+  "navn": "CampingRep",
+  "adresse": "Teglvej 2",
+  "postnr": "4990",
+  "by": "Sakskøbing",
+  "region": "Sjælland",
+  "breddegrad": 54.79815,
+  "laengdegrad": 11.61343,
+  "telefon": "40 77 84 66",
+  "email": "info@campingrep.dk",
+  "hjemmeside": "https://campingrep.dk/",
+  "aabningstider": {
+    "mandag": "08:00-12:00",
+    "tirsdag": null,
+    "onsdag": "08:00-12:00",
+    "torsdag": null,
+    "fredag": "08:00-12:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "helligdage": null,
+    "note": "Tirsdag og torsdag efter aftale. Telefontid mandag–fredag 8–17."
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-19",
+      "til": "2027-01-03",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
+  "nyeMaerkerCampingvogne": [],
+  "nyeMaerkerAutocampere": [],
+  "teltvogne": [],
+  "saelgerBrugte": null,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "mover-montering",
+    "montering af ekstraudstyr",
+    "bremseeftersyn",
+    "udekørende service"
+  ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 800,
+      "kilde": "https://campingrep.dk/nye-priser/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 800,
+      "kilde": "https://campingrep.dk/nye-priser/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 625,
+      "kilde": "https://campingrep.dk/nye-priser/",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "prisNote": null,
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "38068326",
+  "etableret": 2016,
+  "sammeFirma": null,
+  "beskrivelse": "Lille værksted i Sakskøbing på Lolland, som reparerer campingvogne, trailere og skurvogne. Kommer også ud til kunden. Hedder også Camping & Maskin Service.",
+  "kilder": [
+    {
+      "url": "https://campingrep.dk/",
+      "hvad": "Åbningstider, telefontid, juleferie, CVR",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://campingrep.dk/Kontakt/",
+      "hvad": "Adresse, telefon, e-mail",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://campingrep.dk/nye-priser/",
+      "hvad": "Priser og ydelser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://campingrep.dk/about_us/",
+      "hvad": "Start i 2016, forsikringsskader, service ude",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

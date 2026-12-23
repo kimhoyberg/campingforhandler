@@ -1,0 +1,97 @@
+{
+  "slug": "campingservice-hilleroed",
+  "navn": "Campingservice (Kvistgaard Caravan)",
+  "adresse": "Høgevej 7",
+  "postnr": "3400",
+  "by": "Hillerød",
+  "region": "Hovedstaden",
+  "breddegrad": 55.94835,
+  "laengdegrad": 12.26017,
+  "telefon": "48 20 09 25",
+  "email": "henrik@kvistgaardcaravan.dk",
+  "hjemmeside": "https://kvistgaardcaravan.dk/",
+  "aabningstider": {
+    "mandag": "08:00-17:00",
+    "tirsdag": "08:00-17:00",
+    "onsdag": "08:00-17:00",
+    "torsdag": "08:00-17:00",
+    "fredag": "08:00-16:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "helligdage": null,
+    "note": null
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [],
+  "nyeMaerkerCampingvogne": [],
+  "nyeMaerkerAutocampere": [],
+  "teltvogne": [],
+  "saelgerBrugte": null,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "service alle mærker",
+    "bremseeftersyn"
+  ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 1100,
+      "kilde": "https://kvistgaardcaravan.dk/vores-priser/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 1000,
+      "kilde": "https://kvistgaardcaravan.dk/vores-priser/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 950,
+      "kilde": "https://kvistgaardcaravan.dk/vores-priser/",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "prisNote": "Uden reservedele.",
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "41810610",
+  "etableret": 2009,
+  "sammeFirma": null,
+  "beskrivelse": "Værksted i Hillerød til campingvogne, autocampere og trailere i alle mærker. Laver service, gas- og fugttest, fugtskader og forsikringsskader. Begyndte i Kvistgård og hedder derfor også Kvistgaard Caravan.",
+  "kilder": [
+    {
+      "url": "https://kvistgaardcaravan.dk/",
+      "hvad": "Adresse, telefon, e-mail, CVR, åbningstider",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://kvistgaardcaravan.dk/vores-priser/",
+      "hvad": "Priser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://kvistgaardcaravan.dk/vi-tilbyder/",
+      "hvad": "Ydelser, alle mærker",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://kvistgaardcaravan.dk/om-os/",
+      "hvad": "Etableret",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

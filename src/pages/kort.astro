@@ -4,7 +4,7 @@ import KlikStat from '../components/KlikStat.astro';
 import { forhandlere, regioner, forhandlereForRegion, telefonHref } from '../lib/data';
 import { itemListLd } from '../lib/seo';
 import { tidData } from '../lib/tid';
-import { DANMARK, KORT, punktPaaKort } from '../lib/danmark';
+import { BORNHOLM, BORNHOLM_RAMME as RAMME, DANMARK, KORT, punktPaaKort } from '../lib/danmark';
 
 const title = 'Kort over campingforhandlere i Danmark';
 const description = `Se ${forhandlere.length} forhandlere af campingvogne på kortet, og find dem, der ligger nærmest dig.`;
@@ -23,6 +23,9 @@ const punkter = forhandlere.map((d) => ({ d, ...punktPaaKort(d.breddegrad, d.lae
   <div class="kort-side">
     <svg class="kort" id="kort" viewBox={`0 0 ${KORT.bredde} ${KORT.hoejde}`} role="group" aria-label="Danmarkskort med forhandlere">
       <path class="land" d={DANMARK}></path>
+      <rect class="ramme" x={RAMME.x} y={RAMME.y} width={RAMME.bredde} height={RAMME.hoejde} rx="6"></rect>
+      <path class="land" d={BORNHOLM}></path>
+      <text class="ramme-tekst" x={RAMME.x + RAMME.bredde / 2} y={RAMME.y + RAMME.hoejde - 9} text-anchor="middle" aria-hidden="true">Bornholm</text>
       {
         punkter.map(({ d, x, y }) => (
           <a href={`/forhandler/${d.slug}/`} data-slug={d.slug} aria-label={`${d.navn}, ${d.by}`}>
@@ -61,9 +64,10 @@ const punkter = forhandlere.map((d) => ({ d, ...punktPaaKort(d.breddegrad, d.lae
       }
     </div>
   </div>
-  <p class="small">Omridset er forenklet og kommer fra Natural Earth. Punkterne er sat efter forhandlernes adresser.</p>
+  <p class="small">Omridset er forenklet og kommer fra Natural Earth. Bornholm er flyttet op i rammen. Punkterne er sat efter forhandlernes adresser.</p>
 
   <script>
+    import { BORNHOLM_RAMME as RAMME } from '../lib/danmark';
     import { opdaterStatus } from '../scripts/status';
     opdaterStatus();
 
@@ -82,7 +86,9 @@ const punkter = forhandlere.map((d) => ({ d, ...punktPaaKort(d.breddegrad, d.lae
       e.preventDefault();
       const m = kort.getScreenCTM()!.inverse();
       const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(m);
-      const naer = [...punkter].sort((q, r) => Math.hypot(q.x - p.x, q.y - p.y) - Math.hypot(r.x - p.x, r.y - p.y)).slice(0, 3);
+      // Bornholms ramme ligger på kortet tæt på Nordjylland, men ikke i virkeligheden.
+      const iRamme = (q: { x: number; y: number }) => q.x >= RAMME.x && q.y <= RAMME.y + RAMME.hoejde;
+      const naer = punkter.filter((q) => iRamme(q) === iRamme(p)).sort((q, r) => Math.hypot(q.x - p.x, q.y - p.y) - Math.hypot(r.x - p.x, r.y - p.y)).slice(0, 3);
       for (const q of punkter) q.a.classList.toggle('valgt', naer.includes(q));
       ud.replaceChildren(
         ...naer.map((q) => {

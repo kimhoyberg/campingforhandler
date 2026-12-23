@@ -1,0 +1,105 @@
+{
+  "slug": "varde-caravan-service",
+  "navn": "Varde Caravan Service",
+  "adresse": "Nordre Boulevard 86",
+  "postnr": "6800",
+  "by": "Varde",
+  "region": "Syddanmark",
+  "breddegrad": 55.63245,
+  "laengdegrad": 8.480735,
+  "telefon": "40 26 25 75",
+  "email": "post@vardecaravanservice.dk",
+  "hjemmeside": "https://vardecaravanservice.dk/",
+  "aabningstider": {
+    "mandag": null,
+    "tirsdag": null,
+    "onsdag": null,
+    "torsdag": null,
+    "fredag": null,
+    "loerdag": null,
+    "soendag": null,
+    "helligdage": null,
+    "note": "Ingen åbningstider på hjemmesiden. Ring og aftal tid."
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [],
+  "nyeMaerkerCampingvogne": [],
+  "nyeMaerkerAutocampere": [],
+  "teltvogne": [],
+  "saelgerBrugte": null,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "mover-montering",
+    "service alle mærker",
+    "montering af ekstraudstyr",
+    "bremseeftersyn",
+    "udekørende service"
+  ],
+  "priser": [
+    {
+      "ydelse": "gastest",
+      "kr": 698,
+      "kilde": "https://vardecaravanservice.dk/service-vaerksted/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "fugttest",
+      "kr": 798,
+      "kilde": "https://vardecaravanservice.dk/service-vaerksted/",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "ydelse": "timepris",
+      "kr": 699,
+      "kilde": "https://vardecaravanservice.dk/service-vaerksted/",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "prisNote": "Uden materialer og miljøgebyr. Fugttest koster 300 kr. ekstra, hvis vognen ikke er tømt.",
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": null,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "27114784",
+  "etableret": null,
+  "sammeFirma": null,
+  "beskrivelse": "Værksted i Varde til campingvogne, autocampere og trailere. Laver gas- og fugttest, forsikringsskader og glasfiberarbejde. En servicebil kører ud til campingpladser i Syd- og Sønderjylland.",
+  "kilder": [
+    {
+      "url": "https://vardecaravanservice.dk/",
+      "hvad": "Adresse, telefon, e-mail",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://vardecaravanservice.dk/service-vaerksted/",
+      "hvad": "Priser, ydelser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://vardecaravanservice.dk/forsikrings-skader/",
+      "hvad": "Forsikringsskader",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://vardecaravanservice.dk/service-bilen/",
+      "hvad": "Service ude",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.proff.dk/branches%C3%B8g?q=Varde%20Caravan%20Service",
+      "hvad": "CVR",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}

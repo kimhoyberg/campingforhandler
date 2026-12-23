@@ -1,0 +1,83 @@
+{
+  "slug": "storstroems-camping-service",
+  "navn": "Storstrøms Camping Service",
+  "adresse": "Nykøbingvej 58",
+  "postnr": "4840",
+  "by": "Nørre Alslev",
+  "region": "Sjælland",
+  "breddegrad": 54.88992,
+  "laengdegrad": 11.8594,
+  "telefon": "21 60 00 35",
+  "email": "service@camping-service.dk",
+  "hjemmeside": "https://camping-service.dk/",
+  "aabningstider": {
+    "mandag": "10:00-17:00",
+    "tirsdag": "10:00-17:00",
+    "onsdag": "10:00-17:00",
+    "torsdag": "10:00-17:00",
+    "fredag": "10:00-16:00",
+    "loerdag": "lukket",
+    "soendag": "lukket",
+    "helligdage": null,
+    "note": null
+  },
+  "aabningstiderVaerksted": null,
+  "perioder": [
+    {
+      "fra": "2026-12-12",
+      "til": "2027-01-10",
+      "navn": "Juleferie",
+      "afdeling": "alle",
+      "tider": "lukket"
+    }
+  ],
+  "nyeMaerkerCampingvogne": [
+    "Caravelair"
+  ],
+  "nyeMaerkerAutocampere": null,
+  "teltvogne": null,
+  "saelgerBrugte": true,
+  "saelgerAutocampere": null,
+  "vaerksted": true,
+  "ydelser": [
+    "gastest",
+    "fugttest",
+    "forsikringsskader",
+    "service alle mærker",
+    "montering af ekstraudstyr"
+  ],
+  "priser": [],
+  "prisNote": null,
+  "dcuTestcenter": false,
+  "udlejning": null,
+  "opbevaring": true,
+  "webshop": null,
+  "brancheforening": null,
+  "cvr": "29083843",
+  "etableret": null,
+  "sammeFirma": null,
+  "beskrivelse": "Forhandler på Falster med nye Caravelair-vogne og brugte vogne i mange mærker. Butikken har fortelte fra Inaca og Isabella samt udstyr. Værkstedet servicerer alle mærker, og du kan få vognen opbevaret.",
+  "kilder": [
+    {
+      "url": "https://camping-service.dk/",
+      "hvad": "Mærke, brugte vogne, adresse, telefon, e-mail, åbningstider, juleferie, opbevaring",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://camping-service.dk/vaerksted-2",
+      "hvad": "Værkstedets ydelser",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.proff.dk/branches%C3%B8g?q=Storstr%C3%B8ms%20Camping%20Service",
+      "hvad": "CVR",
+      "tjekketDato": "2026-12-23"
+    },
+    {
+      "url": "https://www.dcu.dk/da/medlemsfordele/dcu-servicecentre",
+      "hvad": "Står ikke på DCU's liste over servicecentre",
+      "tjekketDato": "2026-12-23"
+    }
+  ],
+  "sidstTjekket": "2026-12-23"
+}
